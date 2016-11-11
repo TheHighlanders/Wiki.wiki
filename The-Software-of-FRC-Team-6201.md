@@ -4,7 +4,7 @@ David Matthews
 # The Software of FRC team 6201 
 ## Table of Contents 
 
-{{TOC}}
+[TOC]
 ## Current state + Brief History
 In the 2016 FRC Build Season, no-one on our team was familiar with the software of FRC.
 Three members of our team (David Matthews, Max Nadaeu, and Adriana Massie) together were able to create software to drive our robot with a joystick and send a camera feed to the driving computer.
