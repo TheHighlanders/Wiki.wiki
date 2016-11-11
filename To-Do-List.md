@@ -16,3 +16,6 @@
     - Beginning with the abstract.
 - Design Ping Pong ball collector
     - Beginning with the abstract. 
+
+## Wiki
+- Finish Git page
