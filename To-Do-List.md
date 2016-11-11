@@ -29,3 +29,5 @@
 ## Wiki
 - Finish first draft of Git page
 - Finish first draft of Introduction to FRC Software page
+- Work on vision page
+- Add drawings to the ppbl sub pages
