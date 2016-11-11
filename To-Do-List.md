@@ -3,6 +3,7 @@
 ## Building
 - Build old vision targets
     - Ask David if interested.
+
 ## Misc.
 - Organize our stuff
 - Inventory our stuff // after organization
@@ -32,4 +33,3 @@
 - Finish first draft of Sensors page. *Needs lots of work*
 - Work on vision page
 - Add drawings to the ppbl sub pages
-- 
