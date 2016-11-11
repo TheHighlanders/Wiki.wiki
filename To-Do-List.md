@@ -5,7 +5,7 @@
     - Ask David if interested.
 
 ## Misc.
-- Organize our stuff
+- Organize our cabinet
 - Inventory our stuff // after organization
 - Label our stuff with location and "SHS Robotics --  FRC 6201"
 - Finish the SOLIDWORKS Application
@@ -20,6 +20,7 @@
 ## Safety
 - Learn what is dangerous around us
 - Learn and teach the team how we can be safe around and using the dangerous items
+- Implement a Tag System.
 
 ## Sponsors
 - Talk with Thomas about what SpacePark can donate, and talk with team what we should ask for.
