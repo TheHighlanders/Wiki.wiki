@@ -22,29 +22,16 @@ With Linux:
 
 ### Getting our FRC software on your computer
 
-Windows 7:
+Windows:
 
 * Here is a quick video showing how to do this: 
 
 
 [![FRC 6201 Software Development Environment](http://img.youtube.com/vi/GHth6qCBZ5g/0.jpg)](https://youtu.be/GHth6qCBZ5g "FRC 6201")
 
-
-
-Windows 8:
-
-* A video has not yet been created for this. Please refer to Windows 7 on how to do this; OR email dmatthewsshs@gmail.com for help.
-
-Windows 10:
-
-* A video has not yet been created for this. Please refer to Windows 7 on how to do this; OR email dmatthewsshs@gmail.com for help.
-
 Mac:
 
-* A video has not yet been created for this. Please refer to Windows 7 on how to do this; OR email dmatthewsshs@gmail.com for help.
+* Please refer to Windows on how to do this; OR email dmatthewsshs@gmail.com for help.
 
 #### Notes
-
-* We are also likely to switch to [bitbucket.org](https://www.bitbucket.org) as our main [remote git repository](https://www.github.com/SHSSRobotics/Wiki/wiki/Git).
-This will add a few nice features, and will not harm any of what we have been learning about git; the only things on your computer that will change are the account you use to authorize git push and the url to push and fetch from
 * If you can record your screen, it would be great to get operating specific videos.
