@@ -16,6 +16,15 @@
     - Beginning with the abstract.
 - Design Ping Pong ball collector
     - Beginning with the abstract. 
+## Safety
+- Learn what is dangerous around us
+- Learn and teach the team how we can be safe around and using the dangerous items
 
+## Sponsors
+- Talk with Thomas about what SpacePark can donate, and talk with team what we should ask for.
+- Look into local companies
+- Work on writing up first correspondence
+- Work on presentation
+ 
 ## Wiki
 - Finish Git page
