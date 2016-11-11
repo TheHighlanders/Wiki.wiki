@@ -6,7 +6,7 @@ To edit this wiki, you can:
 
 - Clone the git repository; then push changes to make them appear here.
 The git repository can be found at:
-[https://www.bitbucket.org/shsrobotics/initialrobot.git/wiki](https://www.bitbucket.org/shsrobotics/initialrobot.git/wiki)
+[https://www.github.com/SHSSRobotics/Wiki/wiki.git](https://www.github.com/SHSSRobotics/Wiki/wiki.git)
 
 
 - Click the edit button and edit the markdown online.
