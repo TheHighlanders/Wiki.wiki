@@ -6,7 +6,7 @@ There are two abstract elements of this project; reliably finding the target fro
 ## Possible objectives for finding the target. // listed in no particular order.
 ### Local computation during Auto part
 - We want this piece of software to be as efficient as possible because during autonomous communications are limited.
-Likely this software will run on a raspberry Pi, but other small computation machines do exist (Ex. Intel NUC).
+Likely this software will run on a raspberry Pi, but we could get something more powerful (Ex. Intel NUC).
 ### Please refer to picking up game pieces:
 
 - If we can identify the game pieces then we can autonomously pick them up.
@@ -16,7 +16,7 @@ In FRC 2016, we often struggled to pick up balls; missing aligning them which ca
 ## Possible objectives for reacting to this information // listed from easiest to hardest.
 ### Picking up game pieces
 - FRC 2016 had balls on the field. If we could pick them up reliably and efficiently then we would have more time to traverse obstacles and score.
-- Keep in mind that because FRC 2016 had balls it is not very likely that FRC 2017 will have them too, but this would still be a cool exercise that is easier than driving to a low goal and scoring
+- Keep in mind that because FRC 2016 had balls it is not very likely that FRC 2017 will have them too, but this would still be a cool exercise that moderately easy.
 ### Throwing a projectile
 Two main ideas of how to use the data from the camera;
 
