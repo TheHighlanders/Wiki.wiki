@@ -2,7 +2,6 @@
 David Matthews  
 03 October 2016
 # The Software of FRC team 6201 
-## Table of Contents 
 
 ## Current state + Brief History
 In the 2016 FRC Build Season, no-one on our team was familiar with the software of FRC.
