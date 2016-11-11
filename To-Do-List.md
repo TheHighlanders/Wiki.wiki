@@ -10,13 +10,14 @@
 - Label our stuff with location and "SHS Robotics --  FRC 6201"
 - Finish the SOLIDWORKS Application
 
-## Engineering
+## Ping Pong Ball launchers
 - Prototype Ping Pong ball launchers
     - First we need to concretely define what materials we plan to use.
 - Design Ping Pong ball loader
     - Beginning with the abstract.
 - Design Ping Pong ball collector
     - Beginning with the abstract. 
+
 ## Safety
 - Learn what is dangerous around us
 - Learn and teach the team how we can be safe around and using the dangerous items
