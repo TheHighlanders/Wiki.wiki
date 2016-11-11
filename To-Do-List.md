@@ -7,6 +7,7 @@
 - Organize our stuff
 - Inventory our stuff // after organization
 - Label our stuff with location and "SHS Robotics --  FRC 6201"
+- Finish the SOLIDWORKS Application
 
 ## Engineering
 - Prototype Ping Pong ball launchers
