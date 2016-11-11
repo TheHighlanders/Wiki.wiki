@@ -1,6 +1,6 @@
 # Details on applying: see [shopping list](https://docs.google.com/spreadsheets/d/1fBSi7rDxhvggG9ccOVAkuvkSME-u1OtrqnnCxpKx7Ho/edit?usp=sharing)
 # Application page 1.
-*\*Required*
+**Required*
 
 1. *What contest are you participating in?
 FIRST Robotics Team (FRC, FTC, FLL)  
