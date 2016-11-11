@@ -19,15 +19,13 @@ These floors have much lower friction than the rugs of the competition field.
 At our second competition, we discovered the value of cameras and the value of having a git repository.
 The crashes that we experienced when our robot was booting up from the build season came back.
 Our robot did not move.
-We suspected that some of the new software we had written since the last competition had caused the errors, but the cameras were   also not appearing correctly in the roboRIO’s webpage.
+We suspected that some of the new software we had written since the last competition had caused the errors, but the cameras were also not appearing correctly in the roboRIO’s webpage.
 After spending many matches trying to determine what was causing our crashes, we were able to revert back to some software we had been using reliably in the past.
 After disabling the cameras as well, we had a moveable robot.
 Without our cameras, we really struggled to cross the obstacles, and we struggled to score balls in the tower.
 
 Despite the many issues we had, our software worked very well for being a first year team.
-We created a control system that optimized both slow fine movements, and high speed travel.
+We created a control system that optimized both slow and fine movements, as well as high speed travel.
 This control system was very intuitive to drive and was a major asset to our robot.
 Although our cameras failed on us, we were able to get a video stream to the driving computer which enabled us to get a better sense of where we were on the field.
 We also were able to experiment with pneumatics control, and sensors.
-
-As we begin the FRC 2017 pre-season, we can learn from our mistakes to function more fluidly.
