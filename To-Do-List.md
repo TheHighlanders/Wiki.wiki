@@ -1,8 +1,10 @@
 # Things that need to be done:
 
 ## Building
-- Build old vision targets
-    - Ask David if interested.
+- Build past competition vision targets // Ask David For details.
+
+## Electrical 
+- Make lights that can be controlled by the robot. // Ask David for details
 
 ## Misc.
 - Organize our cabinet
