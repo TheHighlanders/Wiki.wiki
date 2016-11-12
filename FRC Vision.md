@@ -8,6 +8,6 @@ I will flesh this page out later. Some initial links are as follows:
 
 There are two parts to FRC Vision.
 
-1. Detection -- Some of the detection will be made really easy to due [retroflection](https://www.github.com/SHSSRobotics/Wiki/wiki/Retoreflective)
+1. Detection -- Some of the detection will be made really easy to due [retroflection](Retoreflective)
 2. Acting
 

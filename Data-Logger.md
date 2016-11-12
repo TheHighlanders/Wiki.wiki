@@ -5,8 +5,8 @@
 Logging data is probably the single most important software project for our team.
 This project will enable us to better analyze our robot and improve all aspects of it: mechanically, electrically, and with software.
 
-As mentioned before, at our first competition we were attempting to draw too much power from our robot and caused [brownouts](https://www.github.com/SHSSRobotics/Wiki/wiki/Brownouts).
-When the [roboRIO](https://www.github.com/SHSSRobotics/Wiki/wiki/roboRIO) shuts off due to a brownout, it takes at least 30 seconds for it to power back on.
+As mentioned before, at our first competition we were attempting to draw too much power from our robot and caused [brownouts](Brownouts).
+When the [roboRIO](roboRIO) shuts off due to a brownout, it takes at least 30 seconds for it to power back on.
 To this date we do not know what causes these brownouts.
 To help us pinpoint exactly what is causing our brownouts it would be helpful if we could record data points such as:
 
@@ -68,7 +68,7 @@ The roboRIO software will have two parts; collecting the data in static fields o
 
 #### External // raspberry Pi
 The raspberry pi is a good place to store our data.
-They are a fairly cheap credit card sized fully functional computer that is easy to learn [linux](https://www.github.com/SHSSRobotics/Wiki/wiki/raspberryPi) on.
+They are a fairly cheap credit card sized fully functional computer that is easy to learn [linux](raspberryPi) on.
 All of their information is stored on a micro SD card which means that they are very easy to revert back to previous copies of the code through git.
 They are also powered via 5v, which will not cut off even if the RoboRIO has a brownout.
 

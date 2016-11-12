@@ -1,6 +1,6 @@
 # How To Edit this Wiki.
 
-This wiki is a [git repository](https://www.github.com/SHSSRobotics/Wiki/wiki/Git), which allows us the ability to revert back to previous versions, and practice using git.
+This wiki is a [git repository](Git), which allows us the ability to revert back to previous versions, and practice using git.
 
 To edit this wiki, you can:
 

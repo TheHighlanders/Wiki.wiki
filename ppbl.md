@@ -17,9 +17,9 @@ By designing a ping pong ball launcher, we will be able to practice designing, p
 [![Projectile Montage](http://img.youtube.com/vi/PEtfsFa9qdc/1.jpg)](https://youtu.be/PEtfsFa9qdc "FRC 6201")
 
 ## Current Designs
-- [Fly wheel](https://www.github.com/SHSSRobotics/Wiki/wiki/ppblflywheel)
-- [Pneumatic Launcher](https://www.github.com/SHSSRobotics/Wiki/wiki/ppblPneumaticArm)
-- [Cross Bow](https://www.github.com/SHSSRobotics/Wiki/wiki/ppblCrossBow)
+- [Fly wheel](ppblflywheel)
+- [Pneumatic Launcher](ppblPneumaticArm)
+- [Cross Bow](ppblCrossBow)
 
 ## Next steps:
 Concretely defining what materials we will use for each of these designs.

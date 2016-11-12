@@ -7,7 +7,7 @@ Throughout the build season, our robot would occasionally fail to start up, comp
 We were not quite sure of the cause and because it was infrequent we ignored it.
 
 At our first competition, our robot had some issues.
-Our robot’s battery would mysteriously drop to very low voltages and the robot would [reboot](https://www.github.com/SHSSRobotics/Wiki/wiki/Brownouts) during the matches.
+Our robot’s battery would mysteriously drop to very low voltages and the robot would [reboot](Brownouts) during the matches.
 After one of the veteran teams helped us investigate why this was occurring, we discovered that our motors were drawing a ton of current.
 We were able to hack together a solution by disabling half of our motors. 
 This eliminated our brownouts, but made our robot have a harder time crossing obstacles.

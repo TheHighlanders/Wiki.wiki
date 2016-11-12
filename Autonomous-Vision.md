@@ -1,6 +1,6 @@
-# Vision for gameplay // Email dmatthewsshs@gmail.com if you want to work on this
+# Vision for gameplay / Email dmatthewsshs@gmail.com if you want to work on this
 
-For the past 4+ yrs, FRC has had [retroreflective](https://www.github.com/SHSSRobotics/Wiki/wiki/Retoreflective) vision targets.
+For the past 4+ yrs, FRC has had [retroreflective](Retoreflective) vision targets.
 
 There are two abstract elements of this project; reliably finding the target from a video feed, and determining how the robot should react to this information.
 ## Possible objectives for finding the target. // listed in no particular order.

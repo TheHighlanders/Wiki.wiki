@@ -24,7 +24,7 @@ This is a space to help facilitate our collaboration.
         - [Cross Bow](ppblCrossBow)
 
 - Software
-    - [History of Software On Our Team](https://www.github.com/SHSSRobotics/Wiki/wiki/History%20of%20Team%206201)
+    - [History of Software On Our Team](History%20of%20Team%206201)
     - Projects:
-        - [Data Logger](https://www.github.com/SHSSRobotics/Wiki/wiki/Data Logger)
-        - [Autonomous Vision](https://www.github.com/SHSSRobotics/Wiki/wiki/Autonomous Vision)
+        - [Data Logger](Data Logger)
+        - [Autonomous Vision](Autonomous Vision)

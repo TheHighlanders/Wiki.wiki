@@ -70,7 +70,7 @@ Our guessing algorithm would then think we have turned right when in reality we 
 We can solve this issue by sampling our rate of turning a very high rate.
 
 This is what our robot does.
-This is not immune to drift, but it provides a fairly good approximation of our [yaw](https://www.github.com/SHSSRobotics/Wiki/wiki/Axes).
+This is not immune to drift, but it provides a fairly good approximation of our [yaw](Axes).
 
 
 * Accelerometer

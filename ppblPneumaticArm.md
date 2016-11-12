@@ -1,3 +1,3 @@
 # Drawings
 
-![Pnumatic1](https://www.github.com/SHSSRobotics/Wiki/wiki/ppblImages/Pnumatic01.jpg)
+![Pnumatic1](ppblImages/Pnumatic01.jpg)
