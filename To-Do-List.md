@@ -8,7 +8,6 @@
 - Organize our cabinet
 - Inventory our stuff // after organization
 - Label our stuff with location and "SHS Robotics --  FRC 6201"
-- Finish the SOLIDWORKS Application
 
 ## Ping Pong Ball launchers
 - Prototype Ping Pong ball launchers
@@ -24,6 +23,8 @@
 - Implement a Tag System.
 
 ## Sponsors
+- Finish the SOLIDWORKS Application
+- Look into [MyTimeStation.com](https://www.MyTimeStation.com) and contact Support@MyTimeStation.com to ask for free account.
 - Talk with Thomas about what SpacePark can donate, and talk with team what we should ask for.
 - Look into local companies
 - Work on writing up first correspondence
