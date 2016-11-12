@@ -8,20 +8,20 @@
 
 This wiki follows wikipedia's model of: **Be Bold!**
 
-***Go for it!*** If you are in doubt of whether you should make a [change](https://www.github.com/SHSSRobotics/Wiki/wiki/How%20To%20Edit%20This%20Wiki); make the change.
+***Go for it!*** If you are in doubt of whether you should make a [change](How%20To%20Edit%20This%20Wiki); make the change.
 Your input is very valuable!
 Our best ideas have come from collaboration!
 This is a space to help facilitate our collaboration.
 
-## [Tutorials](https://www.github.com/SHSSRobotics/Wiki/wiki/Tutorials)
+## [Tutorials](Tutorials)
 
 ## 2017 Steamworks Preseason
-- [SOLIDWORKS Application for Licenses](https://www.github.com/SHSSRobotics/Wiki/wiki/solidworksapplication)
+- [SOLIDWORKS Application for Licenses](solidworksapplication)
 - Mechanical engineering
-    - [Ping pong ball launcher](https://www.github.com/SHSSRobotics/Wiki/wiki/ppbl)
-        - [Fly wheel](https://www.github.com/SHSSRobotics/Wiki/wiki/ppblflywheel)
-        - [Pneumatic arm](https://www.github.com/SHSSRobotics/Wiki/wiki/ppblPneumaticArm)
-        - [Cross Bow](https://github.com/SHSSRobotics/Wiki/wiki/ppblCrossBow)
+    - [Ping pong ball launcher](ppbl)
+        - [Fly wheel](ppblflywheel)
+        - [Pneumatic arm](ppblPneumaticArm)
+        - [Cross Bow](ppblCrossBow)
 
 - Software
     - [History of Software On Our Team](https://www.github.com/SHSSRobotics/Wiki/wiki/History%20of%20Team%206201)
