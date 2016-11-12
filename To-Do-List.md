@@ -24,6 +24,9 @@
 - Learn and teach the team how we can be safe around and using the dangerous items
 - Implement a Tag System.
 
+## Software
+- Check to see if motor safety is enabled.
+
 ## Sponsors
 - Finish the SOLIDWORKS Application
 - Look into [MyTimeStation.com](https://www.MyTimeStation.com) and contact Support@MyTimeStation.com to ask for free account.
