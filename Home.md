@@ -21,6 +21,7 @@ This is a space to help facilitate our collaboration.
     - [Ping pong ball launcher](https://www.github.com/SHSSRobotics/Wiki/wiki/ppbl)
         - [Fly wheel](https://www.github.com/SHSSRobotics/Wiki/wiki/ppblflywheel)
         - [Pneumatic arm](https://www.github.com/SHSSRobotics/Wiki/wiki/ppblPneumaticArm)
+        - [Cross Bow](https://github.com/SHSSRobotics/Wiki/wiki/ppblCrossBow)
 
 - Software
     - [History of Software On Our Team](https://www.github.com/SHSSRobotics/Wiki/wiki/History%20of%20Team%206201)
