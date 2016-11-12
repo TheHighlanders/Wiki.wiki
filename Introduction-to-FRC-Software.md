@@ -1,10 +1,9 @@
-# Introduction to FRC Software
 
 There are two main types of classes that we use on our robot; commands and subsystems.
 
-## Subsystems
+### Subsystems
 
-Subsystems provide a framework for generic actions. These are typically reading values from sensors and other inputs, and writing output values to motors and other outputs such as lights.
+Subsystems provide a framework for generic actions. These are typically reading values from [sensors](Sensors) and other inputs, and writing output values to motors and other outputs such as lights.
 
 
  
