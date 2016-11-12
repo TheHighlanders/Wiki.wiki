@@ -1,4 +1,5 @@
 [Home](https://www.bit.ly/FRC6201wiki)  
+[About Us](https://www.github.com/SHSSRobotics/Wiki/wiki/About Us)  
   
 [Attendence](https://www.bit.ly/FRC6201A)  
 [To do List](https://www.github.com/SHSSRobotics/Wiki/wiki/To Do List)  
