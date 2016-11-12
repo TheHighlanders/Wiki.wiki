@@ -25,8 +25,7 @@ This is where the logic of the command is.
 After running the execute() method, the robot runs the isFinished() method.
 If this returns true, the robot runs the end() method and does not re-run the execute() method.
 
-#### Example Command -- Drive Time Command
-
+#### (Example Command -- Drive Time)[DriveTime.java]
 
 ### Command groups
 
@@ -36,4 +35,4 @@ Command groups are simply a few commands chained to run in series or parallel.
 
  
 
-For a detailed overview, please see [FRC Java Programing.pdf](FRC_Java_Programming.pdf)
+For a detailed overview, please see [FRC Java Programing.pdf](FRC_Java_Programming.pdf>)
