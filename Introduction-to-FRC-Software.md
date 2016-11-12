@@ -25,7 +25,7 @@ This is where the logic of the command is.
 After running the execute() method, the robot runs the isFinished() method.
 If this returns true, the robot runs the end() method and does not re-run the execute() method.
 
-#### (Example Command--Drive Time)[https://www.github.com/SHSSRobotics/Wiki/wiki/DriveTimeCmd.java]
+#### (Example Command)[https://www.github.com/SHSSRobotics/Wiki/wiki/DriveTimeCmd.java]
 
 ### Command groups
 
