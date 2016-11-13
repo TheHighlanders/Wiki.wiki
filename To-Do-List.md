@@ -37,7 +37,6 @@
  
 ## Wiki
 - Finish first draft of Git page
-- Finish first draft of Introduction to FRC Software page
 - Finish first draft of Sensors page. *Needs lots of work*
 - Work on vision page
 - Add drawings to the ppbl sub pages
