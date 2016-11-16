@@ -8,7 +8,7 @@ FIRST Robotics Team (FRC, FTC, FLL)
 2. If FIRST team, please give us your team #: FRC ####, FTC ####, FLL ####  
     2.1. FRC 6201  
 3. *How many members are on your team?  
-    3.1.  
+    3.1.  20
 4. *Short project description and overview  
     4.1. We plan to use SOLIDWORKS in the preseason to practice designing, prototyping, and testing of robotic systems such as a ping pong ball launcher. This will to quickly share and test our ideas during the fast paced environment of the build season.  
 5. Faculty advisor name  
@@ -20,7 +20,7 @@ FIRST Robotics Team (FRC, FTC, FLL)
 8. Team website  
     8.1. Should we use our wiki or leave this blank? If we apply for this later we can use our shsrobotics.github.io page  
 9. *Team Contact Email. This email will receive the download instructions  
-    9.1. 
+    9.1. Frc6201@gmail.com
 10. *Faculty Advisor Email. This email will receive the download instructions. Please do not enter the same address as above.  
     10.1. mfriedman@k12.somerville.ma.us  
 11. *Describe your school level. (High school or other.)  
