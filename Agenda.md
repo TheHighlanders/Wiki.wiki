@@ -1,6 +1,8 @@
 # The Agenda for next week's introduction meeting
 
 * What should our github group be called?
+    * HighlanderRobotics
+    * RoboticsSHS
 * Create a github account and about page for everyone
 * Talk about next steps in research of ping pong ball launchers and prototyping.
 * Talk about the website
