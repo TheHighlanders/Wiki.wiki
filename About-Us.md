@@ -5,3 +5,5 @@ We are FRC 6201
 [Laura Clervil](About Laura Clervil)
 
 [dominic Sampson](About dominic Sampson)
+
+[Harmanpreet Kaur](About Harmanpreet Kaur)
