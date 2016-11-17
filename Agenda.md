@@ -3,7 +3,7 @@
 * What should our github group be called?
 * Create a github account and about page for everyone
 * Talk about next steps in research of ping pong ball launchers and prototyping.
-
+* Talk about the website
 
 # Other Things to discuss.
 * SOLIDWORKS final draft and send
