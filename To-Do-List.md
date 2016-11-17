@@ -28,7 +28,6 @@
 - Check to see if motor safety is enabled.
 
 ## Sponsors
-- Finish the SOLIDWORKS Application
 - Look into [MyTimeStation.com](https://www.MyTimeStation.com) and contact Support@MyTimeStation.com to ask for free account.
 - Talk with Thomas about what SpacePark can donate, and talk with team what we should ask for.
 - Look into local companies
