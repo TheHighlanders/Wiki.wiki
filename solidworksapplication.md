@@ -7,7 +7,7 @@ FIRST Robotics Team (FRC, FTC, FLL)
     1.1. FRC  
 2. If FIRST team, please give us your team #: FRC ####, FTC ####, FLL ####  
     2.1. FRC 6201  
-3. *How many members are on your team?  
+3. ***How many members are on your team?** // this number needs to be confirmed.
     3.1.  20
 4. *Short project description and overview  
     4.1. We plan to use SOLIDWORKS in the preseason to practice designing, prototyping, and testing of robotic systems such as a ping pong ball launcher. This will to quickly share and test our ideas during the fast paced environment of the build season.  
