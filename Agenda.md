@@ -10,6 +10,7 @@
     * different font
     * artwork by us. 
     * drop down window easier to read
+    * about us on the side
 
 
 # Other Things to discuss.
