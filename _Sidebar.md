@@ -8,3 +8,4 @@
 [Inventory](https://docs.google.com/spreadsheets/d/1ilOZSiKY5RrEdcTdyp1y_Tb27wYxfljrAcip4ZuIBJY/edit?usp=sharing)    
 
 [About Us](About Us)  
+[Costumes](Costumes)
