@@ -13,7 +13,7 @@ FIRST Robotics Team (FRC, FTC, FLL)
     4.0. Our high school recently created a maker space that has 3d printers, a laser cutter and some cnc mills. SOLIDWORKS will help us to use these tools to help us design parts for our robot. Currently we are working on a custom camera mount, a ping ping ball launcher. We also plan to use SOLIDWORKS to help facilitate designing and testing prototypes of different parts and systems during the build season.  
     4.1. We plan to use SOLIDWORKS in the preseason to practice designing, prototyping, and testing of robotic systems such as a ping pong ball launcher. This will to quickly share and test our ideas during the fast paced environment of the build season.  
 5. Faculty advisor name  
-    5.1.  Mr. Friedman, and Mr. Petriv.  
+    5.1.  Michael Friedman, and Yuri Petriv.  
 6. *Educational Institution Name - Full name of your school  
     6.1. Somerville High School  
 7. *School address  
