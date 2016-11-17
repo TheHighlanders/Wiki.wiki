@@ -25,7 +25,7 @@ FIRST Robotics Team (FRC, FTC, FLL)
     10.1. mfriedman@k12.somerville.ma.us  
 11. *Describe your school level. (High school or other.)  
     11.1. High School  
-12. ***Describe why your team chose SOLIDWORKS for your design** // needs editing
+12. ***Describe why your team chose SOLIDWORKS for your design** // needs editing  
     12.1. One of our mentors, Mr. Bendel, is very familiar with using SOLIDWORKS in his Architectural Design and Engineering classes.  
 13. *What CAD software is used at your school? 
     13.1. SOLIDWORKS 2016, and CREO Parametric 2.0.  
