@@ -1,19 +1,25 @@
 # The Agenda for next week's introduction meeting
 
+## Beginning meeting
+
+* Discuss Leo's and cons of each
+    * lets research what has been done in the past. This will give us advice on what does and does not work, and can give us advice on what materials to use. 
+
+## Misc. 
+
+* Thomas about SpacePark
+* FabVille
+
+# Continuing topics, OR details to be filed away into other pages
+
+## 2016.11.17
+
 * What should our github group be called?
     * HighlanderRobotics
     * RoboticsSHS
-* Create a github account and about page for everyone
-* Talk about next steps in research of ping pong ball launchers and prototyping.
 * Talk about the website
     * images larger
     * different font
     * artwork by us. 
     * drop down window easier to read
-    * about us on the side
-
-
-# Other Things to discuss.
-* SOLIDWORKS final draft and send
-* Thomas about SpacePark
-* FabVille 
+    * about us on the side 
