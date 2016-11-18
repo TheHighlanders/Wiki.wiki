@@ -1,3 +1,10 @@
-Hi I'm david.
+# Overview  
+Hi I'm David Matthews. I go by David.  
+I joined this team in 2015 and my first competition was STRONGHOLD.
 
-here is alittle about me...
+
+*work in progress I'm going to bed soon*
+# Interests 
+## Technology 
+## outdoors
+## other
