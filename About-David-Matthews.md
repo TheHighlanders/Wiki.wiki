@@ -6,5 +6,13 @@ I joined this team in 2015 and my first competition was STRONGHOLD.
 *work in progress I'm going to bed soon*
 # Interests 
 ## Technology 
-## outdoors
+* 
+## Outdoors
+* Hiking
+* Macro photography
+* Wildlife photography
+* Biking
+* Camping
+* Snow!
+
 ## other
