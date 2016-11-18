@@ -2,7 +2,7 @@
 
 ## Beginning meeting
 
-* Discuss Leo's and cons of each
+* Discuss pros and cons of each ping pong ball launcher
     * lets research what has been done in the past. This will give us advice on what does and does not work, and can give us advice on what materials to use. 
 * Update on SOLIDWORKS
 * Update on the time logger (see to-do>>sponsors for details)
