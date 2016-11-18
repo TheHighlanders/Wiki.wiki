@@ -5,9 +5,18 @@ I joined this team in 2015 and my first competition was STRONGHOLD.
 
 *work in progress I'm going to bed soon*
 # Interests 
-## Technology 
-* 
+## Computer related...
+
+* Vision processing
+* 3D modeling and ray tracing
+* Artificial intelligence
+* Linux virtual machines, and raspberryPi
+* Photography
+* Video production
+* Reading
+
 ## Outdoors
+
 * Hiking
 * Macro photography
 * Wildlife photography
@@ -15,4 +24,4 @@ I joined this team in 2015 and my first competition was STRONGHOLD.
 * Camping
 * Snow!
 
-## other
+## Other
