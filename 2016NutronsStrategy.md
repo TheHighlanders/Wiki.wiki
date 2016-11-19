@@ -299,5 +299,4 @@ Teach other members
 * “Mechanical Design” & “Strategy & Game Analysis” by Mike Corsetto
 * “Game Analysis and Strategic Design” by Rahul Yarla
 
- kahl.bailey@gmail.com
 
