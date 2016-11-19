@@ -13,18 +13,17 @@
 
 **Swerve Drive**
 
-	A lot of freedom when moving around
-	Difficult to make and difficult to learn how to drive 
-	360 degrees wheels 
+*A lot of freedom when moving around
+*Difficult to make and difficult to learn how to drive 
+*360 degrees wheels 
 
 **Material Options**
 
 	**Kit Bot**
-
-		What almost all teams have
-		Very nice for low resources (money or experience teams)
-		Limiting
-		Comes with registration
+* What almost all teams have
+* Very nice for low resources (money or experience teams)
+* Limiting
+* Comes with registration
 
 	**Raw materials** 
 
@@ -63,6 +62,7 @@ May not be as powerful or flexible as other methods
 		Can also be used as treads
 		Good when you know what you want
 		Don’t stretch a lot 
+
 **Chains**
 
 	        Stretch more than belts!!
@@ -85,13 +85,13 @@ Designing
 
 **Constrains**
  
-•	Terrain
-•	Role of the robot
-•	Size (Width, Height)
-•	Weight
-•	Speed
-•	Wheels
-•	Type
+* Terrain
+* Role of the robot
+* Size (Width, Height)
+* Weight
+* Speed
+* Wheels
+* Type
 
 **Gear 2D drawings**
 
