@@ -2,10 +2,10 @@
 
 		—Component Layouts—		
 
-**Removable electronics**
+* **Removable electronics**
 	Pro: Easy to take out separate pieces and work on them
 	Con: Easier for parts to be damaged while the robot is in use
-**Stacked Electronics**
+* **Stacked Electronics**
 	Sacrificing free space in height
 	Could get messy
 **Belly Pan Layout**
