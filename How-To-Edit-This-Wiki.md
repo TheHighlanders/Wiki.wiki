@@ -31,6 +31,8 @@ The git repository can be found at:
 ### Embedding stuff.
 ![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)  `![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)`
 
+### You can embed an image as the facade of a link
+![![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)]()
 # Learn More
 
 [http://daringfireball.net/projects/markdown/](http://www.daringfireball.net/projects/markdown/)
