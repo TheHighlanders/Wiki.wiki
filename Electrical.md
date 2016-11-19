@@ -3,21 +3,29 @@
 		—Component Layouts—		
 
 **Removable electronics**
+
      Pro: Easy to take out separate pieces and work on them
      Con: Easier for parts to be damaged while the robot is in use
+
 **Stacked Electronics**
+
      Sacrificing free space in height
      Could get messy
+
 **Belly Pan Layout**
+
      Depends on design of robot
      Everything laid out on one flat area (what we did)
      Components are all connected, Organization is key
+
 **Good Habits; Practice these habits**
+
      Neat wiring; can contribute to heating and cooling
      Labels; know where everything goes and what everything is
      Extra Space; just a given, always good to have. Do not put things too close together
 
 **DO**
+
      Keep good wiring practices in mind
      Start with base component, then build off from there. Do not do randomly, have stages
      Neat wires mean easy debugging. If neat wiring isn’t possible, labels are key
