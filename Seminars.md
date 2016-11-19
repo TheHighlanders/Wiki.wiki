@@ -6,5 +6,7 @@
 
 [Electrical] (Electrical)
 
+[Pneumatics] (Pneumatics)
+
 [Awards](Awards)
-[Team Communication](TeamCommunication)
+[Team Communication](Team Communication)
