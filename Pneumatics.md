@@ -1,9 +1,9 @@
 Utilizing Pneumatics;
 
-Pneumatics are not scary, despite common belief
-They are the easiest way to add motion; huge difference maker between teams who constantly perform well and teams who have highlights and lowlights
-Using a motor is way more complicated compared to what pneumatics can do for simple situations
-Basic, simple, using compressed air to do work; covering air pressure to mechanical energy
+     Pneumatics are not scary, despite common belief
+     They are the easiest way to add motion; huge difference maker between teams who constantly perform well and    teams who have highlights and lowlights
+     Using a motor is way more complicated compared to what pneumatics can do for simple situations
+     Basic, simple, using compressed air to do work; covering air pressure to mechanical energy
 
 -Three components:
 
