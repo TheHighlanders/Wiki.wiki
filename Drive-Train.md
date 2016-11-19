@@ -13,18 +13,17 @@
 
 **Swerve Drive**
 
-	A lot of freedom when moving around
-	Difficult to make and difficult to learn how to drive 
-	360 degrees wheels 
+*A lot of freedom when moving around
+*Difficult to make and difficult to learn how to drive 
+*360 degrees wheels 
 
 **Material Options**
 
 	**Kit Bot**
-
-		What almost all teams have
-		Very nice for low resources (money or experience teams)
-		Limiting
-		Comes with registration
+* What almost all teams have
+* Very nice for low resources (money or experience teams)
+* Limiting
+* Comes with registration
 
 	**Raw materials** 
 
