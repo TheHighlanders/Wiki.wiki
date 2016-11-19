@@ -29,7 +29,7 @@ The git repository can be found at:
 [Stuff to appear on wiki](https://www.google.com)  `[Stuff to appear on wiki](https://www.google.com)`
 
 ### Embedding stuff.
-![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)
+![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)  `![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)`
 
 # Learn More
 
