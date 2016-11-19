@@ -76,5 +76,15 @@ Spreadsheet of what tools were used. To help determine what to pack for the comp
 * Green polos
 * separate judges
 
+# People in the pit should be able to talk to the judges they will need to
+* Practice practice practice
+
+
+# have a team resume.
+* Robot function
+* Team outreach.
+
+
+
 
 
