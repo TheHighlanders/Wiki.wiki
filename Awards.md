@@ -62,8 +62,19 @@ Spreadsheet of what tools were used. To help determine what to pack for the comp
 * “Can fit in the trunk of a civic”
 
 
+
+# compare statistics to last year
  have statistics for how the team has effected the team
+ 
+ Some awards are not based completely on not how the robot does on the field // about 5-6
+* ex.
+	* how many women have joined our team in the past few years
+	* What are our demographics of culture and language?
+	* Mentors hours
+	* Mentors from FIRST
 ## Safety Awards
 * Green polos
 * separate judges
+
+
 
