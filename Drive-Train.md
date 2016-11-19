@@ -29,12 +29,12 @@
 		Materials are cheaper 
 		Can control weight, size etc 
 
-Wheels 
+**Wheels** 
 	Tank drive: Traction wheels 
 	Omni wheels: used in H drive. Allows to you move side to side
 	Mecanum wheels: Used in Mecanum drive
 	Treads 
-Motors
+**Motors**
 	CIM are the most commonly used in FIRST 
 	Work well. Sealed motor, great for stall conditions 
 	Plenty of COTS gearboxes 
@@ -45,24 +45,29 @@ Fastest way to get running
 May not be as powerful or flexible as other methods 
 *Making a practice gear box is a good idea for preseason*
 
-Power Transfer 
-Belts 
+**Power Transfer** 
+ 
+**Belts** 
 		More efficient than chains 
 		Requires precision/ tensioning	
 		Can also be used as treads
 		Good when you know what you want
 		Don’t stretch a lot 
-Chains
+**Chains**
+
 	Stretch more than belts!!
 	More flexible than belts 
 	Works will with kit box 
-	Great for prototypes 
-Direct Drive
+	Great for prototypes
+ 
+**Direct Drive**
+
 	Very Common
 	Not the best idea. A lot of down sides
 	Hurts your robot
 
 You can get materials from 
+
 •	Andy Mark,
 •	BaneBots, 
 •	VEXpro
@@ -71,10 +76,12 @@ o	Motor controls
 o	Wheels
 o	Gear Boxes
 o	Bearing 
+
 These places will gives you CAD for a lot of the parts. Take the CAD. Make sure it fits into your robot. These places are good places. They are FIRST. Buy quickly. They sell out quick. 
 Designing
-When design a drive train think about… 
-	Constrains 
+
+**Constrains**
+ 
 •	Terrain
 •	Role of the robot
 •	Size (Width, Height)
@@ -82,7 +89,9 @@ When design a drive train think about…
 •	Speed
 •	Wheels
 •	Type
-Gear 2D drawings
+
+**Gear 2D drawings**
+
 Make sure the inside gear dimeter will fit in the shafts
 Look at the outside diameter to replace gears and make sure it fits 
 Most common FIRST gear is 200P
