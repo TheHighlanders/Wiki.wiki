@@ -13,3 +13,5 @@
 [Team Communication](Team Communication)
 
 [Drive Train] (Drive Train)
+
+[Scouting] (Scouting)
