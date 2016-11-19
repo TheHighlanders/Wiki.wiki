@@ -1,24 +1,18 @@
 Computer Vision 
-	Open CV: A big library with a lot of algorithms that helps with visions 
-	
-	Run vision code on RoboRio, on a Drive station laptop, on a co-processer. 
-		RP was mentioned. It was also mentioned that it was used to use Vision. 
-GRIP 
-Computer vision engine
+Open CV: A big library with a lot of algorithms that helps with visions 
+You can run vision code on RoboRio, on a Drive station laptop, on a co-processer.  Some people used a raspberry Pi to use Vision.  
+
+GRIP: A computer vision engine
 Is now an  open source project on Github
 	It has:  Image Sources, Operations palettes, pipeline and image preview 
 	It is also click and Drag 
-	You can remove noise
-
-	You adjust sliders instead of writing code. 
-		You can write code but it takes longer
-	You can get the images after kick off
-	Java based??
-
+	You adjust sliders instead of writing code. You can write code but it takes longer
+	
+A quick run down of the steps 
 1. Add a camera
 2. add the URL
 3. add a threshold 
-	rgb 
+	 rgb is a good threshold 
 4. Use sliders to identify object (Which is most likely a fancy light tape)  
 5. erdoe gets rid of noise	
 	Dilate is like the opposite of erdoe. Increases the size of the object after the erode shrinks it
