@@ -7,4 +7,4 @@
 [Electrical] (Electrical)
 
 [Awards](Awards)
-[Team Communication](Team Communication)
+[Team Communication](TeamCommunication)
