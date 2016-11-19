@@ -1,5 +1,4 @@
 # Things that need to be done:
-
 ## Building
 - Build past competition vision targets // Ask David For details.
 
@@ -7,6 +6,8 @@
 - Make lights that can be controlled by the robot. // Ask David for details
 
 ## Misc.
+- How fast does our robot turn around?
+- How fast can it move forward?
 - Organize our cabinet
 - Inventory our stuff // after organization
 - Label our stuff with location and "SHS Robotics --  FRC 6201"
