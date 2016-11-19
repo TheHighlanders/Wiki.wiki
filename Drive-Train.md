@@ -18,28 +18,38 @@
 	360 degrees wheels 
 
 **Material Options**
+
 	**Kit Bot**
+
 		What almost all teams have
 		Very nice for low resources (money or experience teams)
 		Limiting
 		Comes with registration
+
 	**Raw materials** 
+
 		Can be alumni or plastic or wood 
 		Good for advance team 
 		Materials are cheaper 
 		Can control weight, size etc 
 
 **Wheels** 
+
 	Tank drive: Traction wheels 
 	Omni wheels: used in H drive. Allows to you move side to side
 	Mecanum wheels: Used in Mecanum drive
 	Treads 
+
 **Motors**
+
 	CIM are the most commonly used in FIRST 
 	Work well. Sealed motor, great for stall conditions 
 	Plenty of COTS gearboxes 
+
 The data that comes with it is important. It’s called motor curves. It can give you a lot of information.  Learning about the motor curves is a great idea. It will be helpful in the long run. 
-Gearing
+
+**Gearing**
+
 A simple pair of gearbox will be in the kit
 Fastest way to get running
 May not be as powerful or flexible as other methods 
