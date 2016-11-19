@@ -1,5 +1,8 @@
 [Home](https://www.bit.ly/FRC6201wiki)  
-[Announcements](Announcements)  
+[Announcements](Announcements)
+    
+[Tutorials](Tutorials)
+[Seminars](Seminars)  
   
 [Attendence](https://www.bit.ly/FRC6201A)  
 [Next Week's Agenda](Agenda)  
