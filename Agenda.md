@@ -5,7 +5,8 @@
     * lets research what has been done in the past. This will give us advice on what does and does not work, and can give us advice on what materials to use. 
 * Update on SOLIDWORKS
 * Update on the time logger (see to-do>>sponsors for details)
-
+* Talk about what the website is for and how we use it. 
+* Ex: would sponsors use this, should we have a calendar, how often should we update etc
 
 ## Misc. 
 
