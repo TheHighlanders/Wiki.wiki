@@ -1,28 +1,29 @@
-Drive Trains
+**Drive Trains**
 
-H-Drive
+**H-Drive**
 
      Move forward and backwards
      Easy to turn 
 
-Mecanum Drive
+**Mecanum Drive**
 
 	Slated rollers
 	Basic drive 
 	A lot more degrees of freedom 
 
-Swerve Drive
+**Swerve Drive**
 
 	A lot of freedom when moving around
 	Difficult to make and difficult to learn how to drive 
 	360 degrees wheels 
-Material Options
-	Kit Bot
+
+**Material Options**
+	**Kit Bot**
 		What almost all teams have
 		Very nice for low resources (money or experience teams)
 		Limiting
 		Comes with registration
-	Raw materials 
+	**Raw materials** 
 		Can be alumni or plastic or wood 
 		Good for advance team 
 		Materials are cheaper 
