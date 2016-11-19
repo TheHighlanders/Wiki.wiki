@@ -7,7 +7,12 @@
 * Get newcomers up to speed
 
 
-NUTRONS meet’s twice a week
+NUTRONS meet’s twice a week and in summers.
+
+* Pre season // training
+* Post season // veterans, other fun projects.
+
+
 
 ## What is Success? // today’s focus is On-Field Success
 * Inspiration is a goal of all FIRST teams.
@@ -269,10 +274,7 @@ Teach other members
 	* Very well practiced.
 * Added features as the season progressed.
 * Added a simple 10 point climber
-
-# Analyzing your capabilities.
 * 
-
 # Common Themes
 * Focus on core aspects:
 	* Simple
