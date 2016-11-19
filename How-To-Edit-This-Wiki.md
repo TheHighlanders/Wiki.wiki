@@ -32,7 +32,7 @@ The git repository can be found at:
 ![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)  `![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)`
 
 ### You can embed an image as the facade of a link
-![![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)](Home)  `![![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)](Home)`
+![[embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)](Home)  `![![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)](Home)`
 
 # Learn More
 
