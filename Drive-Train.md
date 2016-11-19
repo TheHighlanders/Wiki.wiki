@@ -65,10 +65,10 @@ May not be as powerful or flexible as other methods
 		Don’t stretch a lot 
 **Chains**
 
-	Stretch more than belts!!
-	More flexible than belts 
-	Works will with kit box 
-	Great for prototypes
+	        Stretch more than belts!!
+	        More flexible than belts 
+	        Works will with kit box 
+	        Great for prototypes
  
 **Direct Drive**
 
