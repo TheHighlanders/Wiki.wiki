@@ -1,15 +1,15 @@
-**Drive Trains**
+# Drive Trains
 
 **H-Drive**
 
-     Move forward and backwards
-     Easy to turn 
+* Move forward and backwards
+* Easy to turn 
 
 **Mecanum Drive**
 
-	Slated rollers
-	Basic drive 
-	A lot more degrees of freedom 
+* Slated rollers
+* Basic drive 
+* A lot more degrees of freedom 
 
 **Swerve Drive**
 
