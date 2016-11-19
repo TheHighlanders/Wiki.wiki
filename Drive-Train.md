@@ -13,9 +13,9 @@
 
 **Swerve Drive**
 
-*A lot of freedom when moving around
-*Difficult to make and difficult to learn how to drive 
-*360 degrees wheels 
+* A lot of freedom when moving around
+* Difficult to make and difficult to learn how to drive 
+* 360 degrees wheels 
 
 **Material Options**
 
