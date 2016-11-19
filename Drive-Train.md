@@ -1,13 +1,18 @@
 Drive Trains
 
 H-Drive
+
      Move forward and backwards
      Easy to turn 
+
 Mecanum Drive
+
 	Slated rollers
 	Basic drive 
 	A lot more degrees of freedom 
+
 Swerve Drive
+
 	A lot of freedom when moving around
 	Difficult to make and difficult to learn how to drive 
 	360 degrees wheels 
