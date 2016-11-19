@@ -10,4 +10,8 @@
 
 [Awards](Awards)
 
-[Team Communication](Team Communication)
+[Team Communication](TeamCommunication)
+
+[Drive Train] (Drive Train)
+
+[Scouting] (Scouting)

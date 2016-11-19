@@ -1,17 +1,17 @@
-Utilizing Pneumatics;
+**Utilizing Pneumatics;**
 
-Pneumatics are not scary, despite common belief
-They are the easiest way to add motion; huge difference maker between teams who constantly perform well and teams who have highlights and lowlights
-Using a motor is way more complicated compared to what pneumatics can do for simple situations
-Basic, simple, using compressed air to do work; covering air pressure to mechanical energy
+     Pneumatics are not scary, despite common belief
+     They are the easiest way to add motion; huge difference maker between teams who constantly perform well and    teams who have highlights and lowlights
+     Using a motor is way more complicated compared to what pneumatics can do for simple situations
+     Basic, simple, using compressed air to do work; covering air pressure to mechanical energy
 
--Three components:
+**Three components:**
 
 	Storage
 	Solenoids - controls
 	Actuators - do work
 
-—Full system
+**Full system**
 
 	High pressure, Low pressure, Lowest pressure
 	[Insert system overview slide, David]
@@ -19,7 +19,7 @@ Basic, simple, using compressed air to do work; covering air pressure to mechani
 	good idea to create similar system before build season; good practice and good 	 prototype for testing, getting the hang of pneumatics
 	
 
-—Starting with the air
+**Starting with the air**
 
 	All air used comes from a compressor
 	A compressor can be either on board or off the robot
@@ -28,7 +28,7 @@ Basic, simple, using compressed air to do work; covering air pressure to mechani
 			-1.05 cam (cfm metric for how much air can be pushed through at a certain time)
 	These specs must be followed, whether the compressor is on-board or off
 	
-—Potential options for a compressor
+**Potential options for a compressor**
 
 	2010 KOP and Earlier
 		-Thomas Compressor
@@ -37,7 +37,7 @@ Basic, simple, using compressed air to do work; covering air pressure to mechani
 		-Viair Compressor
 		-VIAIR 00090
 
-—High pressure and storage
+**High pressure and storage**
 	
 	Air is stored at 120psi	
 	Air can be stored in any pressure Vessel rated for 125psi Working Pressure
@@ -45,14 +45,14 @@ Basic, simple, using compressed air to do work; covering air pressure to mechani
 	
 
 
-—More on Storage
+**More on Storage**
 
 	Greater storage generally means less time the compressor runs
 	Consider how many cylinders and size
 	More storage on the robot, more air you can keep and the less you have to run to compressor
 	Don’t be afraid of running compressor, but it’s good to not be using it all the time
 
-—Dump valve, pressure reg., and blow-off valve
+**Dump valve, pressure reg., and blow-off valve**
 	
 	Commonly assembled inline with brass
 	All have to be on high pressure side before 60psi regulator
@@ -60,19 +60,19 @@ Basic, simple, using compressed air to do work; covering air pressure to mechani
 	Have it be easily accessible
 	One of the refs has to be able to see it and interact with it easily, if they can’t, considered illegal
 	
-—Low pressure side
+**Low pressure side**
 	
 	Starts at 60psi regulator
 	can be 60psi or lower
 		Too low a pressure can cause solenoids to not trigger
-—Solenoids
+**Solenoids**
 
 	Essentially an on/off switch for air
 	Inputs and outputs based on signals
 	[Insert 3 photos of solenoids from slideshow David]
 	Work great with prototyping/testing, programming not required; easily activated with a button push.
 	
-—Things to consider when choosing a solenoid
+**Things to consider when choosing a solenoid**
 
 	Voltage: 24V vs 12V?
 	Single vs double?
@@ -80,7 +80,7 @@ Basic, simple, using compressed air to do work; covering air pressure to mechani
 	Does it stay within FIRST rules? <— important
 	Make sure to plan ahead
 
-—Cylinders
+**Cylinders**
 	
 	Bimba gives teams 3 free cylinders 
 	Things to consider when selecting a cylinder
@@ -91,17 +91,17 @@ Basic, simple, using compressed air to do work; covering air pressure to mechani
 	One directional; follow the air flow
 	Slightest bend or scratch can affect how air goes into the cylinder
 
-—How to calculate the force of a cylinder
+**How to calculate the force of a cylinder**
 
 	Take your working pressure, WP, in psi
 	Bore of cylinder, B in in^2
 	For extension force = WP*B
 
-—Cylinder Length
+**Cylinder Length**
 
 	Stroke: Distance from cylinders shaft will extend from its starting point
 
-—Control System
+**Control System**
 
 	Much simpler
 	All components to one module
@@ -109,7 +109,7 @@ Basic, simple, using compressed air to do work; covering air pressure to mechani
 	CAN controlled
 	“plug and play”
 
-—How to effectively use Pneumatics
+**How to effectively use Pneumatics**
 	
 	Ensure a Pneumatic cylinder is best suited for the application
 	Remember cylinders are “digital”
@@ -128,23 +128,23 @@ Mistake everyone does
 	Cut it longer than needed first, then trim it down
 	Air leaks cause a pneumatics system to quickly fall apart
 
-—Examples of bad setups
+**Examples of bad setups**
 
 	“spaghetti” 
 	Make sure everything is neat and laid out, similar to clean wiring, labels may be applicable
 	
-—‘Okay’ setup
+**‘Okay’ setup**
 
 	Tubing is great, everything is contained
 	Wiring is unkempt
 	Closed box means difficult troubleshooting
 
-—‘good’ setup
+**‘good’ setup**
 	
 	Clean, everything has it’s own place
 	Organized
 
-—At the competition
+**At the competition**
 	
 	Inspection
 		Let the inspector do their job
@@ -157,7 +157,7 @@ Mistake everyone does
 	See a worrisome leak, ADDRESS IT
 	Dab soapy water onto connections. If you see more bubbles, that means leakage
 
-—Hints and tips
+**Hints and tips**
 	
 	Little things that make life easy
 		Always cut tubing so it has square ends
@@ -169,7 +169,7 @@ Mistake everyone does
 			make sure bought tubing is legal
 		Building robots, not building a house, weight matters
 
-—Should you use pneumatics?
+**Should you use pneumatics?**
 	
 	Pneumatics is simple, but there are other ways
 	they add a lot of weight
@@ -178,7 +178,7 @@ Mistake everyone does
 	force/springiness
 	space required
 
-—Useful resources:
+**Useful resources:**
 
 	www.bimba.com
 	
