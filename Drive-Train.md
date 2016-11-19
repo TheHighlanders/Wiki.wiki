@@ -66,16 +66,9 @@ May not be as powerful or flexible as other methods
 	Not the best idea. A lot of down sides
 	Hurts your robot
 
-You can get materials from 
+You can get materials from Andy Mark,BaneBots, VEXpro
 
-•	Andy Mark,
-•	BaneBots, 
-•	VEXpro
-o	Motors
-o	Motor controls
-o	Wheels
-o	Gear Boxes
-o	Bearing 
+VEXpro can give you Motors, Motor controls,  Wheels, Gear Boxes,Bearing 
 
 These places will gives you CAD for a lot of the parts. Take the CAD. Make sure it fits into your robot. These places are good places. They are FIRST. Buy quickly. They sell out quick. 
 Designing
