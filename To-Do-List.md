@@ -34,6 +34,7 @@
 - Look into local companies
 - Work on writing up first correspondence
 - Work on presentation
+- Find out about FRC night at flatbread.
  
 ## Wiki
 - Finish first draft of Sensors page. *Needs lots of work*
