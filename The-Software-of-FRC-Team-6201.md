@@ -1,4 +1,5 @@
-*The below document was the first draft of the content for the wiki. Kept for archival purposes*
+*The below document was the first draft of the content for the wiki. Kept for archival purposes*  
+*Please see the [home page](Home) for updated information*
 
 David Matthews  
 03 October 2016
