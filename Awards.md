@@ -78,13 +78,21 @@ Spreadsheet of what tools were used. To help determine what to pack for the comp
 
 # People in the pit should be able to talk to the judges they will need to
 * Practice practice practice
+	* don’t memorize.
+	* Everyone in pits will be talking to the judges at some point or another.
+* have 2+ kids talking to the judges at once.
+	* It is more like a conversation
+* have prototypes and visuals  / other
+	* more important for technical awards
+* thank the judges for the time
+* Ask them what they do?
+	* they are often in the industry
+	* is this their first event? how they got involved, etc.
+	* This can lead to cool conversations
 
 
 # have a team resume.
 * Robot function
 * Team outreach.
-
-
-
 
 
