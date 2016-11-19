@@ -20,13 +20,13 @@ class Webcrawler
     public static void printStuff (File f)
     {
         try {
-            File ff = new File ("SiteMap.txt");
+            File ff = new File ("SiteMap.md");
             FileWriter fw = new FileWriter(ff, true);
             if (f.isDirectory() && f.canRead())
             {
                 for (File subF : f.listFiles()){
                   
-                    fw.append("https://www.github.com/SHSSRobotics/Wiki/wiki/" + subF.getName() + "\n");
+                    fw.append("[" + subF.getName() + "](" + subF.getName() + ")\n");
                 }
             }
             else {
