@@ -1,11 +1,13 @@
 # Strategy Overview
 
-## Introduction to Design and Competition Strategies
-## Expand our knowledge base // new resources, technology, and strategy.
-## Expand our capabilities // technology, etc.
-## Jumpstart our build season
-## Get newcomers up to speed
-* Nutrons meet’s twice a week
+* Introduction to Design and Competition Strategies
+* Expand our knowledge base // new resources, technology, and strategy.
+* Expand our capabilities // technology, etc.
+* Jumpstart our build season
+* Get newcomers up to speed
+
+
+NUTRONS meet’s twice a week
 
 ## What is Success? // today’s focus is On-Field Success
 * Inspiration is a goal of all FIRST teams.
@@ -131,7 +133,8 @@ Can we actually achieve the things our robot is required to do?
 ## Weighted Objective Tables
 * Also called Decision Matrices
 * A tool to help take the human opinion out of decision making.
-![Nutrons 2011 Table](Strategy/NUTRONS2011.png)
+![Nutrons 2011 Table](Strategy/NUTRONS2011.png)  
+
 ## Design for Simplicity
 * Utility Mechanisms
 	* One mechanism, Multiple uses
