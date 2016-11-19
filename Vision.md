@@ -9,6 +9,7 @@ Is now an  open source project on Github
 	You adjust sliders instead of writing code. You can write code but it takes longer
 	
 A quick run down of the steps 
+
 1. Add a camera
 2. add the URL
 3. add a threshold 
