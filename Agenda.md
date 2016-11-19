@@ -1,7 +1,6 @@
 # The Agenda for next week's introduction meeting
 
 ## Beginning meeting
-
 * Discuss pros and cons of each ping pong ball launcher
     * lets research what has been done in the past. This will give us advice on what does and does not work, and can give us advice on what materials to use. 
 * Update on SOLIDWORKS
