@@ -19,31 +19,32 @@
 
 **Material Options**
 
-	**Kit Bot**
+**Kit Bot**
+
 * What almost all teams have
 * Very nice for low resources (money or experience teams)
 * Limiting
 * Comes with registration
 
-	**Raw materials** 
+**Raw materials** 
 
-		Can be alumni or plastic or wood 
-		Good for advance team 
-		Materials are cheaper 
-		Can control weight, size etc 
+* Can be alumni or plastic or wood 
+* Good for advance team 
+* Materials are cheaper 
+* Can control weight, size etc 
 
 **Wheels** 
 
-	Tank drive: Traction wheels 
-	Omni wheels: used in H drive. Allows to you move side to side
-	Mecanum wheels: Used in Mecanum drive
-	Treads 
+* Tank drive: Traction wheels 
+* Omni wheels: used in H drive. Allows to you move side to side
+* Mecanum wheels: Used in Mecanum drive
+* Treads 
 
 **Motors**
 
-	CIM are the most commonly used in FIRST 
-	Work well. Sealed motor, great for stall conditions 
-	Plenty of COTS gearboxes 
+* CIM are the most commonly used in FIRST 
+* Work well. Sealed motor, great for stall conditions 
+* Plenty of COTS gearboxes 
 
 The data that comes with it is important. It’s called motor curves. It can give you a lot of information.  Learning about the motor curves is a great idea. It will be helpful in the long run. 
 
@@ -52,29 +53,30 @@ The data that comes with it is important. It’s called motor curves. It can giv
 A simple pair of gearbox will be in the kit
 Fastest way to get running
 May not be as powerful or flexible as other methods 
-*Making a practice gear box is a good idea for preseason*
+Making a practice gear box is a good idea for preseason
 
 **Power Transfer** 
  
-**Belts** 
-		More efficient than chains 
-		Requires precision/ tensioning	
-		Can also be used as treads
-		Good when you know what you want
-		Don’t stretch a lot 
+**Belts**
+
+* More efficient than chains 
+* Requires precision/ tensioning	
+* Can also be used as treads
+* Good when you know what you want
+* Don’t stretch a lot 
 
 **Chains**
 
-	        Stretch more than belts!!
-	        More flexible than belts 
-	        Works will with kit box 
-	        Great for prototypes
+* Stretch more than belts!!
+* More flexible than belts 
+* Works will with kit box 
+* Great for prototypes
  
 **Direct Drive**
 
-	Very Common
-	Not the best idea. A lot of down sides
-	Hurts your robot
+* Very Common
+* Not the best idea. A lot of down sides
+* Hurts your robot
 
 You can get materials from Andy Mark,BaneBots, VEXpro
 
