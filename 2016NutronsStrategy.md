@@ -214,5 +214,87 @@ Good Strategy+Good Robot= WIN
 		* Update every 5 - 10 seconds.
 	* Know your “playbook”
 	* Be prepared to change the strategy and communicate it.
-* 
+		* if an alliance team does not break the rock wall. Tell your driver, “Do the rock wall“
+
+## Post - Match
+* Debrief!
+	* If you have a match video right away, watch it!
+	* Focus on both good & bad
+	* Always look for ways to improve
+* Stay hydrated and healthy
+* Take advantage of breaks
+	* Albeit short ones...
+* Get ready to repeat.
+
+
+## Drive team selection
+Don’t be on both robot repair and drive team if at all possible.  
+Teach other members
  
+
+
+## Take-aways
+* Set well-founded goals for your team
+* Be honest with yourselves
+* Establish a growth plan
+	* Rome wasn’t built in a year!
+* Simplify approach wherever possible
+* Be** really really good** at some things, not **okay** at everything
+* Use COTS items as a method to simplify and add reliability to your designs 
+* The “Easy“ approach may require the most “Conjones”
+
+
+# FRC No.4334 (2012)
+* Could play some defense, and feed high goal for other teams.
+
+# FRC No.1114 (2008)
+* Very simple robot!
+* Best ball handler
+* Fastest robot
+ - - -
+* Got here from design analysis.
+	* Very few costume parts.
+	* Few things could break.
+	* Finished 2 weeks early in build season.
+		* A simple robot can be amazing.
+
+
+# FRC No.610 (2013)
+* Average looking robot.
+* Extremely well driven
+	* 7 cycles // 30 disks in regionals.
+	* Very well practiced.
+* Added features as the season progressed.
+* Added a simple 10 point climber
+
+# Analyzing your capabilities.
+* 
+
+# Common Themes
+* Focus on core aspects:
+	* Simple
+	* Reliable
+* Understood the game to exceptional levels
+* Focused on COTS items where possible
+	* Used custom parts to enhance features
+* Well driven
+	* Practice! Practice! Practice!
+	* Robots need to be done with enough time to allow practice
+* Minimize the useless wasted time,
+	* Have homework, Good communication, and get the homework done!
+	* Don’t meet everyday
+* Have a minimalist robot for software
+	* A plywood drivetrain?
+		* For practice on the robot + vision
+
+
+
+# Other Resources
+* “Effective FIRST Strategies” by Karthik Kanagasabapathy
+* “From Design Requirements to Robot Design” by Aren Hill
+* “To Compete Consistently and Effectively” by Logan Farrell
+* “Mechanical Design” & “Strategy & Game Analysis” by Mike Corsetto
+* “Game Analysis and Strategic Design” by Rahul Yarla
+
+ kahl.bailey@gmail.com
+

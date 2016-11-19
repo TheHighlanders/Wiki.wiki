@@ -5,3 +5,7 @@
 * [FIRST NEMO](http://www.firstnemo.org/)  
 * [Chief Delphi](https://www.chiefdelphi.com/forums/portal.php)  
 * [The Blue Alliance](https://www.thebluealliance.com/)  
+
+
+## Strategy
+
