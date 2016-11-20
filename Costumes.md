@@ -7,4 +7,4 @@ These are ideas of costumes for the upcoming FIRST Steam works!! (Steam Punks)
 
 ## Examples
 
-![](http://morriscountynj.gov/wp-content/uploads/2016/03/steampunk-51760-lg.jpg)
+![Example #1](http://morriscountynj.gov/wp-content/uploads/2016/03/steampunk-51760-lg.jpg)
