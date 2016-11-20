@@ -1,4 +1,4 @@
-# ScoutLanders Development Page
+# Development Page
 
 **Requirements for what the app should do**
 
