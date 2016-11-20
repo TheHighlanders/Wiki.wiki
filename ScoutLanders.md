@@ -1,7 +1,7 @@
 # Development Page
 
 
-## What does [success](DefiningSuccess) look like and how does this project best accomplish that goal?
+### What does [success](DefiningSuccess) look like? How does this project best accomplish that goal?
 
 
 **Requirements for what the app should do**
