@@ -29,10 +29,10 @@ The git repository can be found at:
 [Stuff to appear on wiki](https://www.google.com)  `[Stuff to appear on wiki](https://www.google.com)`
 
 ### Embedding stuff.
-![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)  `![embedded stuff to appear on wiki](How-To-Edit-This-Wiki/EmbeddedExample.png)`
+![embedded stuff to appear on wiki](How-To-Edit-This-Wiki/EmbeddedExample.png)  `![embedded stuff to appear on wiki](How-To-Edit-This-Wiki/EmbeddedExample.png)`
 
 ### You can embed an image as the facade of a link
-[![embedded stuff to appear on wiki](Strategy/NUTRONS2011.png)](Home)  `![![embedded stuff to appear on wiki](How-To-Edit-This-Wiki/EmbeddedExample.png)](Home)`
+[![embedded stuff to appear on wiki](How-To-Edit-This-Wiki/EmbeddedExample.png)](Home)  `![![embedded stuff to appear on wiki](How-To-Edit-This-Wiki/EmbeddedExample.png)](Home)`
 
 # Learn More
 
