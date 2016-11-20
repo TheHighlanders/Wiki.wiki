@@ -6,7 +6,16 @@
 * Update on SOLIDWORKS
 * Update on the time logger (see to-do>>sponsors for details)
 * Talk about what the website is for and how we use it. 
-* Ex: would sponsors use this, should we have a calendar, how often should we update etc
+    * Ex:
+        * would sponsors use this,
+        * should we have a calendar,
+        * how often should we update etc
+* What should our github group be called?
+    * HighlanderRobotics // already used in FRC community
+    * RoboticsSHS // already used in FRC community [https://twitter.com/RoboticsShs](https://twitter.com/RoboticsShs)
+    * RoboVillens // Can't find use of in FRC community
+    * Other options?
+
 
 ## Misc. 
 
@@ -17,9 +26,7 @@
 
 ## 2016.11.17
 
-* What should our github group be called?
-    * HighlanderRobotics
-    * RoboticsSHS
+
 * Talk about the website
     * images larger
     * different font
