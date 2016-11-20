@@ -18,7 +18,7 @@ For a long while, I have been wanting to open up space on the robot by modifying
 For this project, *success* is having a robot that uses the FRC control system (roboRIO) and is an easy to use test bed for software and prototypes of mechanical systems.
 
 
-### Other projects.
+### A Potentially better project...
 
 At the NUTRON's University Day, I saw a robot that was about 1.5' x 1.5', and weighed about 30lbs.
 This robot is a much better path to achieve success on this project.
