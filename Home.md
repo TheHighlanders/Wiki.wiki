@@ -13,9 +13,6 @@ Your input is very valuable!
 Our best ideas have come from collaboration!
 This is a space to help facilitate our collaboration.
 
-## [Tutorials](Tutorials)
-
-## [Seminars](Seminars)
 ## 2017 Steamworks Preseason
 - [SOLIDWORKS Application for Licenses](solidworksapplication)
 - Mechanical engineering
