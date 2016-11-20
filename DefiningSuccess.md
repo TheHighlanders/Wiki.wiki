@@ -4,7 +4,7 @@ When all is said and done, what will be achieved?
 
 This is important to consider for *all* projects because often times one of the following happens:
 
-* The project does not achieve the desired success.
+* The project does not achieve the desired goal.
 * There is another project that achieves the same thing and is easier.
 * There is another project that is equal in difficulty and achieves greater success.
 
