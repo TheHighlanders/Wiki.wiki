@@ -12,7 +12,7 @@ This is important to consider for *all* projects because often times one of the 
 ## Examples
 
 ### Project
-For a long while, I have been wanting to open up space on the robot, and organize the electronics.
+For a long while, I have been wanting to open up space on the robot by modifying or removing the ball handler, and organize the electronics.
 
 ### Success
 For this project, *success* is having a FRC control system (roboRIO) robot that is an easy to use test bed for software and prototypes of mechanical systems.
