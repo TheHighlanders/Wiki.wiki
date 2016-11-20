@@ -7,4 +7,3 @@ These are ideas of costumes for the upcoming FIRST Steam works!! (Steam Punks)
 
 ## Examples
 
-![](https://fast.clickbooq.com/4be000-401/steampunk-51760-lg.jpg)
