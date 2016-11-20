@@ -12,8 +12,7 @@
 [Inventory](https://docs.google.com/spreadsheets/d/1ilOZSiKY5RrEdcTdyp1y_Tb27wYxfljrAcip4ZuIBJY/edit?usp=sharing)
     
 [ScoutLanders] (ScoutLanders)
-
-[Costumes](Costumes) 
+[Costumes] (Costumes) 
 
 [About Us](About Us)   
 [Useful Links](Useful Links)  
