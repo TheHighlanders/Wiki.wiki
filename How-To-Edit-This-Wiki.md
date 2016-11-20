@@ -31,7 +31,7 @@ The git repository can be found at:
 ### Embedding stuff.
 ![embedded stuff to appear on wiki](How-To-Edit-This-Wiki-Images/EmbeddedExample.png)  `![embedded stuff to appear on wiki](How-To-Edit-This-Wiki-Images/EmbeddedExample.png)`
 
-### You can embed an image as the facade of a link
+### You can embed an image as the facade of a link. Click the image below.
 [![embedded stuff to appear on wiki](How-To-Edit-This-Wiki-Images/EmbeddedExample.png)](Home)  `![![embedded stuff to appear on wiki](How-To-Edit-This-Wiki-Images/EmbeddedExample.png)](Home)`
 
 # Learn More
