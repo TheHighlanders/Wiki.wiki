@@ -2,8 +2,9 @@
 
 
 ## What does [success](DefiningSuccess) look like? How does this project best accomplish that goal?
-**Example of what this might look like**
+**Example of what this might look like**  
 Scouting has a few key aspects:
+
 * Collecting numerical data on the ability of different teams' robots
 * Collecting pictures to help corroborate this data
 * Collecting data from matches to help determine the performance of their robot and if they are trustworthy
