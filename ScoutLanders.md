@@ -7,11 +7,16 @@
 **Requirements for what the app should do**
 
 * Allow scouting information to be accessible anywhere
-* Have information of our team??? ¯\_(ツ)_/¯
-* Be awesome
 * Add more requirements here
+* Changeable list for what teams we most likely want to have in an alliance
 
 **Requests that are not mandatory but would be nice to make the experience better for the users (ScoutLanders).**
+
+* Have information of our team??? ¯\_(ツ)_/¯
+* Be awesome
+* Show when the next match is
+
+
 
 ### Head out to the [Daily Log] (Daily Log) to see the progress of our new (and only) app!
 
