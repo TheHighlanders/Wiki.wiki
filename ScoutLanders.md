@@ -10,4 +10,6 @@
 * Have information of our team??? ¯\_(ツ)_/¯
 * Be awesome
 
-### Head out to the [Daily Log] (Daily Log) to see the progress of our new (and only) app!
+### Head out to the [Daily Log] (Dail Log) to see the progress of our new (and only) app!
+
+### Look at the app's code and history live at it's git
