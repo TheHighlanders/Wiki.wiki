@@ -11,7 +11,7 @@
 * Be awesome
 * Add more requirements here
 
-**Requests that are not mandatory but would be nice to make the experience better for the ScoutLanders**
+**Requests that are not mandatory but would be nice to make the experience better for the users (ScoutLanders)**
 
 ### Head out to the [Daily Log] (Daily Log) to see the progress of our new (and only) app!
 
