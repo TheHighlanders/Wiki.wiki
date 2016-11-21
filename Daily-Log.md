@@ -4,4 +4,4 @@
 
 ## Day 1 (Nov. 19, 2016)
 
-* At the Neutrons day event we started the app out, made a name and started on the main menu view controller**
+* At the Neutrons day event we started the app out, made a name and started on the main menu view controller.
