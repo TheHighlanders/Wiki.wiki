@@ -1,7 +1,7 @@
 # Development Page
 
 
-### What does [success](DefiningSuccess) look like? How does this project best accomplish that goal?
+## What does [success](DefiningSuccess) look like? How does this project best accomplish that goal?
 
 
 **Requirements for what the app should do**
@@ -10,4 +10,4 @@
 * Have information of our team??? ¯\_(ツ)_/¯
 * Be awesome
 
-## Head out to the [Daily Log] (Daily Log) to see the progress of our new (and only) app!
+### Head out to the [Daily Log] (Daily Log) to see the progress of our new (and only) app!
