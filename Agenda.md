@@ -14,6 +14,7 @@
     * HighlanderRobotics // already used in FRC community
     * RoboticsSHS // already used in FRC community [https://twitter.com/RoboticsShs](https://twitter.com/RoboticsShs)
     * RoboVillens // Can't find use of in FRC community
+    * SomervilleHighRobotics // also can't find if it is used in the FRC commuinty 
     * Other options?
 
 
