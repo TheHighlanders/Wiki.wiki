@@ -10,4 +10,4 @@
 * Have information of our team??? ¯\_(ツ)_/¯
 * Be awesome
 
-[Daily Log] (Daily Log)
+Head out to the ## [Daily Log] (Daily Log) to see the progress of our new app!
