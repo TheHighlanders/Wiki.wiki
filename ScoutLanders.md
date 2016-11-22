@@ -34,4 +34,4 @@ This app will provide the simplest user interface and a great way to track singl
 
 ### Head out to the [Daily Log] (Daily Log) to see the progress of our new (and only) app!
 
-### Look at the app's code and history live at it's [git page](https://github.com/Danmister/Scout-Landers).
+### Look at the app's code and history live at it's [git page](https://github.com/Danmister/ScoutLanders).
