@@ -1,6 +1,7 @@
 ## Day 3 (Nov. 21, 2016)
 
 * Problems occurred that the navigation bar would crash the app when building. Has been fixed and added view controllers for viewing scouting info and adding scouting info. 
+
 *Build time crashes have been fixed.
 
 ## Day 2 (Nov. 20, 2016)
