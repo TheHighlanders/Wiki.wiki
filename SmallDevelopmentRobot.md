@@ -8,6 +8,7 @@
 * 4 drivetrain motors // $ We have 4 throttle motors (window motors)
 * 120A breaker // $ 30
 * Battery (Lead Acid 12v) // Shared
+* 4 Mecanum Wheels // $80
 
 # Design ideas
 
