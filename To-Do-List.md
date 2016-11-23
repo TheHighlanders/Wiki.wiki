@@ -7,6 +7,8 @@
 ## Building
 
 - Build past competition vision targets // Ask David For details.
+- Battery cart w/ voltage meters, and lights to indicate charged
+    - raspberry pi to monitor this?
 
 ## Electrical 
 
