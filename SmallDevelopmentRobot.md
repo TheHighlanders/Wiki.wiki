@@ -6,6 +6,6 @@
 * 100Mb+ switch
 * 4 drivetrain motors
 * 120A breaker
-* Battery ()
+* Battery (Lead Acid 12v)
 
 # Design ideas
