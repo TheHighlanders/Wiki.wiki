@@ -1,6 +1,7 @@
 
 There are two main types of classes that we use on our robot; commands and subsystems.  
-The other three classes that we use will be discussed [below](Introduction-to-FRC-Software#Other).
+The other classes that we use on our robot will be discussed [below](Introduction-to-FRC-Software#Other).
+
 ## Main
 ### Subsystems
 
@@ -29,6 +30,39 @@ If this returns true, the robot runs the end() method and does not re-run the ex
 #### [Example Command](DriveTimeCmd.java)
 
 ## Other
+Along with subsystems, and commands, we also use a:
+
+* Robot class
+* OI class 
+* RobotMap class
+* Command Groups
+
+### Robot class
+
+Of all the software that we write, this class will be called first. It is used to construct objects for each of the subsystems, initialize the robot for each part of the game (auto, teleop, disabled, test, etc.), and call the commands that should be running every ~20ms.
+
+### OI class
+
+This class stands for Operator Interface. It is how we get the state of the joysticks which are attached to the [DriverStation](DriverStation). This class can also be used to start commands when certain events happen on buttons:
+
+* When pressed,
+* While pressed,
+* When released,
+* Etc. (I don't remember them all.)
+
+
+### RobotMap class
+
+This class should be used to store constants for the subsystems that relate to the physical wiring of the robot. 
+
+Currently we are also using this class for other data that changes throughout the match, and for data not relating to the physical wiring of our robot.
+We should try and clean up our old code to fix this. Talk to David if you are interested in working on this.
+
+#### Ex. 
+
+We currently are controlling our motors using PWM. For each of our 5 motor controllers, we have to tell our software which of the ports on the roboRIO they are plugged into. 
+
+
 ### Command groups
 
 Command groups are simply a few commands chained to run in series or parallel.
