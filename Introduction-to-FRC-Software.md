@@ -1,6 +1,6 @@
 
 There are two main types of classes that we use on our robot; commands and subsystems.  
-The other classes that we use on our robot will be discussed [below](https://github.com/SHSSRobotics/Wiki/wiki/Introduction-to-FRC-Software#Other-Classes).
+The other classes that we use on our robot will be discussed [below](Introduction-to-FRC-Software#other-classes).
 
 ## Main Classes
 ### Subsystems
