@@ -1,5 +1,6 @@
 
 There are two main types of classes that we use on our robot; commands and subsystems.
+The other three classes that we use will be discussed below.
 
 ### Subsystems
 
