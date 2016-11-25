@@ -1,8 +1,8 @@
 
 There are two main types of classes that we use on our robot; commands and subsystems.  
-The other classes that we use on our robot will be discussed [below](https://github.com/SHSSRobotics/Wiki/wiki/Introduction-to-FRC-Software#other).
+The other classes that we use on our robot will be discussed [below](https://github.com/SHSSRobotics/Wiki/wiki/Introduction-to-FRC-Software#Other-Classes).
 
-## Main
+## Main Classes
 ### Subsystems
 
 Subsystems provide a framework for generic actions. These are typically reading values from [sensors](Sensors) and other inputs, and writing output values to motors and other outputs such as pneumatic cylinders. 
@@ -29,7 +29,7 @@ If this returns true, the robot runs the end() method and does not re-run the ex
 
 #### [Example Command](DriveTimeCmd.java)
 
-## Other
+## Other-Classes
 Along with subsystems, and commands, we also use a:
 
 * Robot class
