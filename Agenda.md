@@ -1,6 +1,6 @@
 # The Agenda for next week's introduction meeting
 
-## Beginning meeting / we will meet in Fabville
+## Beginning meeting / we will meet in Fabville. Directions will be posted soon.
 * Talk about team name / github name
     * We already have a name from last year.
         * HighlanderRobotics6201 // already used in FRC community
