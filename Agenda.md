@@ -1,6 +1,6 @@
 # The Agenda for next week's introduction meeting
 
-## Beginning meeting
+## Beginning meeting / we will meet in Fabville
 * Talk about team name / github name
     * We already have a name from last year.
         * HighlanderRobotics6201 // already used in FRC community
@@ -8,9 +8,10 @@
 * Discuss pros and cons of each ping pong ball launcher design
     * Bring video examples (ex from youtube) that demonstrate one of these mechanisms working
         * This will give us advice on what does and does not work, and can give us advice on what materials to use. 
+* Work on building a prototype.
 
- 
-* Update on SOLIDWORKS
+* Update on SOLIDWORKS // we have keys :) -- Only for personal computers though :(
+
 * Talk about what the website is for and how we use it. 
     * Ex:
         * would sponsors use this,
