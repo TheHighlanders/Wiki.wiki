@@ -17,7 +17,8 @@ By designing a ping pong ball launcher, we will be able to practice designing, p
 [![Projectile Montage](http://img.youtube.com/vi/PEtfsFa9qdc/1.jpg)](https://youtu.be/PEtfsFa9qdc "FRC 6201")
 
 ## Videos to help us evaluate which design we want to go with
-* https://www.youtube.com/watch?v=DOMH4TDYwG4
+* https://www.youtube.com/watch?v=DOMH4TDYwG4 // Flywheel
+* https://www.youtube.com/watch?v=rrAKZWfhzrE // high accuracy using elastic potential energy
 * 
 
 ## Current Designs
