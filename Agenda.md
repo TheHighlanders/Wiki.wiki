@@ -5,6 +5,7 @@
 * Talk about team name / github name
     * We already have a name from last year.
         * HighlanderRobotics6201 // already used in FRC community
+        * 
 * Talk about using SLACK
 * Discuss pros and cons of each ping pong ball launcher design
     * Bring video examples (ex from youtube) that demonstrate one of these mechanisms working
