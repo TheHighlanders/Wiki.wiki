@@ -23,3 +23,7 @@ As of now, The website has
      * Other
 
 The email is on the home page. Along with a place for social media 
+
+## Ideas
+
+* Add our site to the Somerville High School club page 
