@@ -9,3 +9,5 @@ We are FRC 6201
 [Harmanpreet Kaur](About Harmanpreet Kaur)
 
 [Daniel Correa] (About Daniel Correa)
+
+[Adriana Massie] (Adriana Massie) 
