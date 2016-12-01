@@ -17,8 +17,8 @@ As of now, The website has
         * About Us 
         * About FRC
      * Competitions
-        *2015-2016
-        *2016-2017
+        * 2015-2016
+        * 2016-2017
      * Sponsors 
      * Other
 
