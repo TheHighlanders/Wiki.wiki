@@ -14,12 +14,12 @@ As of now, The website has
 * Slide shows on home page and on the 2015-2016 drop down link.  
 * Different tabs  
      * About
-        *About Us 
-        *About FRC
+        * About Us 
+        * About FRC
      * Competitions
         *2015-2016
         *2016-2017
      * Sponsors 
      * Other
 
-*The email is on the home page. Along with a place for social media 
+The email is on the home page. Along with a place for social media 
