@@ -19,7 +19,7 @@ By designing a ping pong ball launcher, we will be able to practice designing, p
 ## Videos to help us evaluate which design we want to go with
 * https://www.youtube.com/watch?v=DOMH4TDYwG4 // Flywheel
 * https://www.youtube.com/watch?v=rrAKZWfhzrE // high accuracy using elastic potential energy
-* 
+* http://www.popsci.com/build-300-mph-pingpong-cannon // cool site 
 
 ## Current Designs
 - [Fly wheel](ppblflywheel)
