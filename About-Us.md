@@ -10,4 +10,4 @@ We are FRC 6201
 
 [Daniel Correa] (About Daniel Correa)
 
-[Adriana Massie] (Adriana Massie) 
+[Adriana Massie] (About Adriana Massie) 
