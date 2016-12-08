@@ -1,1 +1,0 @@
-Freshmen at the SHS. Recently joined the SHS Robotics Clubs.
