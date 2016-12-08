@@ -1,5 +1,5 @@
 # About Me 
-I'm a freshmen at the SHS. Recently joined Robotics club. 
+I'm a freshmen at the SHS. Recently joined Robotics club (December 8th, 2016). 
 
 # Interests
 ##Movies:
