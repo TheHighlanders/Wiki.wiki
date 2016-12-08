@@ -6,7 +6,7 @@ Practicing prototyping will greatly help prepare us for the coming competition.
 In the last 5 years 4 of the FRC competitions involved projectiles.
 By designing a ping pong ball launcher, we will be able to practice designing, prototyping, and testing, as well as possibly create systems that can be almost directly transferred to our Steamworks robot
 
-## Things to consider
+## Things to consider 
 - Accuracy // targets are often not much larger than the projectiles.
 - Distance // often need to fire 10 - 50 ft.
 - Amiability // in some competition fields it may hard to have the robot fire from a consistent location 
