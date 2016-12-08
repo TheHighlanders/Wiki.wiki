@@ -2,7 +2,7 @@
 I'm a freshmen at the SHS. Recently joined Robotics club. 
 
 # Interests
-Movies:
+##Movies:
 WALL-E 
 
 ****STOP: this page is in construction. 
