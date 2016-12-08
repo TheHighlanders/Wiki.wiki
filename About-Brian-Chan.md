@@ -3,6 +3,13 @@ I'm a freshmen at the SHS. Recently joined Robotics club.
 
 # Interests
 ##Movies:
-WALL-E 
+WALL-E by Disney
+STAR WARS (Episodes I-VI) by Lucusfilms- except VII The Force Awakens 
+
+###Movie Characters
+Wall-e
+3-CPO
+R2-D2 
+General Grevious (NOTE: Not 100% ROBOT)
 
 ****STOP: this page is in construction. 
