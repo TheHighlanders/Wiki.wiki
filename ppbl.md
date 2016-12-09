@@ -7,7 +7,7 @@ In the last 5 years 4 of the FRC competitions involved projectiles.
 By designing a ping pong ball launcher, we will be able to practice designing, prototyping, and testing, as well as possibly create systems that can be almost directly transferred to our Steamworks robot
 
 
-## Below is a link to our Design Matrix.
+## Below is a link to our [Design Matrix](DesignMatrix)
 https://docs.google.com/spreadsheets/d/1P3hIpyRMD0Eh05T_v2ZZSfBjn6CVDx0b1D_OWGIG1pw/edit#gid=0
 
 ## Things to consider 
