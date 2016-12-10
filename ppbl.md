@@ -10,6 +10,15 @@ By designing a ping pong ball launcher, we will be able to practice designing, p
 ## Below is a link to our [Design Matrix](DesignMatrix)
 https://docs.google.com/spreadsheets/d/1P3hIpyRMD0Eh05T_v2ZZSfBjn6CVDx0b1D_OWGIG1pw/edit#gid=0
 
+## The Design Matrix
+| **Design Name**        | **Cost(Can Veto)**| **Range**  |
+| ---------------------- |:-----------------:| ----------:|
+| **Importance/Weight**  |                 1 |          2 |
+| **Crossbow**           |                 3 |          3 |
+| **Flywheel**           |                 3 |          2 |
+| **Pneumatic Cylinder** |                 3 |          1 |
+| **Direct Air**         |                 3 |          1 |
+
 ## Things to consider 
 - Accuracy // targets are often not much larger than the projectiles.
 - Distance // often need to fire 10 - 50 ft.
