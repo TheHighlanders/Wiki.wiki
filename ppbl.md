@@ -11,13 +11,13 @@ By designing a ping pong ball launcher, we will be able to practice designing, p
 https://docs.google.com/spreadsheets/d/1P3hIpyRMD0Eh05T_v2ZZSfBjn6CVDx0b1D_OWGIG1pw/edit#gid=0
 
 ## The Design Matrix
-| **Design Name**        | **Cost(Can Veto)**| **Range**  |
-| ---------------------- |:-----------------:| ----------:|
-| **Importance/Weight**  |                 1 |          2 |
-| **Crossbow**           |                 3 |          3 |
-| **Flywheel**           |                 3 |          2 |
-| **Pneumatic Cylinder** |                 3 |          1 |
-| **Direct Air**         |                 3 |          1 |
+|  **1=:(         3=:)** | **Cost(Can Veto)** | **Range** | **Precision** | **Breaking** | **Jamming** | **Reload Time** | **Production Time** | **Design TIme** | **Testing Time** | **Integration /w Software** | **Scaleibility** | **Total Score** |
+|  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+|  **Importance/Weight** | 1 | 2 | 2 | 3 | 3 | 1 | 3 | 3 | 3 | 1 | 2 |  |
+|  **Crossbow** | 3 | 3 | 3 | 2 | 1 | 1 | 2 | 3 | 2 | 3 | 3 | 55 |
+|  **Flywheel** | 3 | 2 | 3 | 2 | 3 | 3 | 2 | 3 | 3 | 3 | 2 | 62 |
+|  **Pneumatic Cylinder** | 3 | 1 | 3 | 3 | 2 | 2 | 3 | 2 | 2 | 3 | 1 | 54 |
+|  **Direct Air** | 3 | 1 | 3 | 3 | 3 | 1 | 2 | 2 | 2 | 3 | 1 | 53 |
 
 ## Things to consider 
 - Accuracy // targets are often not much larger than the projectiles.
