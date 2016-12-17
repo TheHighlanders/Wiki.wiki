@@ -9,3 +9,5 @@
 
 ## Strategy
 
+## Mechanical Design
+* [Motor Comparison](https://blog.thebluealliance.com/2015/07/28/a-look-into-robot-components-part-1-motors/)
