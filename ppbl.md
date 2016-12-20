@@ -1,11 +1,8 @@
 # Ping Pong Ball Launcher
 
-Last year in FIRST Stronghold we spent a lot of time designing and prototyping our robot.
-Practicing prototyping will greatly help prepare us for the coming competition.
-
-In the last 5 years 4 of the FRC competitions involved projectiles.
-By designing a ping pong ball launcher, we will be able to practice designing, prototyping, and testing, as well as possibly create systems that can be almost directly transferred to our Steamworks robot
-
+## Update // [Flywheel Design](ppblflywheel)
+We have chosen to go forward with prototyping and building a flywheel based ping pong ball shooter.
+Below is how we came to this decision.
 ## The Design Decision Matrix
 |  **1=:(         3=:)** | **Cost(Can Veto)** | **Range** | **Precision** | **Breaking** | **Jamming** | **Reload Time** | **Production Time** | **Design TIme** | **Testing Time** | **Integration /w Software** | **Scaleibility** | **Total Score** |
 |  ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
@@ -14,6 +11,15 @@ By designing a ping pong ball launcher, we will be able to practice designing, p
 |  **Flywheel** | 3 | 2 | 3 | 2 | 3 | 3 | 2 | 3 | 3 | 3 | 2 | 62 |
 |  **Pneumatic Cylinder** | 3 | 1 | 3 | 3 | 2 | 2 | 3 | 2 | 2 | 3 | 1 | 54 |
 |  **Direct Air** | 3 | 1 | 3 | 3 | 3 | 1 | 2 | 2 | 2 | 3 | 1 | 53 |
+
+# The below is preserved as a record of the history of this project
+
+Last year in FIRST Stronghold we spent a lot of time designing and prototyping our robot.
+Practicing prototyping will greatly help prepare us for the coming competition.
+
+In the last 5 years 4 of the FRC competitions involved projectiles.
+By designing a ping pong ball launcher, we will be able to practice designing, prototyping, and testing, as well as possibly create systems that can be almost directly transferred to our Steamworks robot
+
 
 ## Things to consider 
 - Accuracy // targets are often not much larger than the projectiles.
