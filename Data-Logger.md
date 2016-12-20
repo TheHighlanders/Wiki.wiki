@@ -1,5 +1,4 @@
 # Data Logger
-[TOC]
 
 ## Why we need it
 Logging data is probably the single most important software project for our team.
