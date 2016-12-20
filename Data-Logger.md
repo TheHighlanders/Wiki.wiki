@@ -1,4 +1,4 @@
-# Data Logger -- *I'm looking into using LiveWindow because the DriverStation has some form of data logger which we might be able to extend*
+# Data Logger
 [TOC]
 
 ## Why we need it
