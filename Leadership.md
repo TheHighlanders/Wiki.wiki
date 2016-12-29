@@ -10,7 +10,7 @@ Have people use a google form to apply. Select people at an admin meeting?
 * Why want to be head?
 * What would you be a good fit?
 * Grade?
-* What other Commitments do you have that might interfere?
+* What other commitments do you have that might interfere?
 
 #### Tentatively:
 
