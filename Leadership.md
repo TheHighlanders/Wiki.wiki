@@ -3,7 +3,11 @@
 ### Admin group
 * Open to anyone
 * Discussed goals for each meeting on slack and / or in person after each meeting
-* Sometimes has Admin Meetings where the Admin Group meets in person / via calls.
+* Sometimes has Admin Meetings where the Admin Group meets in person / via calls
+* If we need help meeting our goals, this group can elect a president
+* Admin group will elect / dismiss all other positions
+* Any changes to the powers of the Admin Group must be approved by 2/3 mentors
+
 
 ### Heads of Each sub-group
 #### Selection process
