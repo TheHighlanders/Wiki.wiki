@@ -5,13 +5,13 @@
 * Discussed goals for each meeting on slack and / or in person after each meeting
 
 ### Heads of Each sub-group
-
+#### Selection process
 Have people use a google form to apply. Select people at an admin meeting?
-
 * Why want to be head?
 * What would you be a good fit?
-* Age, grade.
-Tentatively:
+* Age, grade
+
+#### Tentatively:
 
 * Mechanical
    *
