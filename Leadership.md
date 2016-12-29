@@ -6,10 +6,19 @@
 
 ### Heads of Each sub-group
 
+Have people use a google form to apply. Select people at an admin meeting?
+
+* Why want to be head?
+* What would you be a good fit?
+* Age, grade.
 Tentatively:
+
 * Mechanical
+   *
 * Electrical
+   *
 * Software
+   *
 
 ### Safety captain
 
