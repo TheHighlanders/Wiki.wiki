@@ -12,11 +12,22 @@ Have people use a google form to apply. Select people at an admin meeting?
 * Grade?
 * What other commitments do you have that might interfere?
 
+
+#### Requirements of head
+* Train people who are interested
+* Keep track of projects and progress
+* Communicate with entire team about the capabilities of the sub team as a whole
+* 
+
 #### Tentatively:
 
+
 * Mechanical
+    *
 * Electrical
+    *
 * Software
+    *
 
 ### Safety captain
 
