@@ -3,6 +3,7 @@
 ### Admin group
 * Open to anyone
 * Discussed goals for each meeting on slack and / or in person after each meeting
+* Sometimes has Admin Meetings where the Admin Group meets in person / via calls.
 
 ### Heads of Each sub-group
 #### Selection process
