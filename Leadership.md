@@ -17,7 +17,8 @@ Have people use a google form to apply. Select people at an admin meeting?
 * Train people who are interested
 * Keep track of projects and progress
 * Communicate with entire team about the capabilities of the sub team as a whole
-* 
+* Report at admin meetings about progress 
+* Report at the beginning of each day's meetings
 
 #### Tentatively:
 
