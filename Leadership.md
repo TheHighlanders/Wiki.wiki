@@ -33,6 +33,10 @@ Have people use a google form to apply. Select people at an admin meeting?
 
 ### Safety captain
 
-Train the team how to act safe and remind us when we make mistakes. Keep track of all injuries
+* Train the team how to act safe
+* Remind us when we make mistakes
+* Keep track of all injuries
 
 ### Drive team
+
+* Will be done later. 1-2 weeks into build season. 
