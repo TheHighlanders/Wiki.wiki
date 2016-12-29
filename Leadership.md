@@ -25,11 +25,11 @@ Have people use a google form to apply. Select people at an admin meeting?
 
 
 * Mechanical
-    *
 * Electrical
-    *
 * Software
-    *
+* Sponsors
+* Social Media
+* Community Image
 
 ### Safety captain
 
