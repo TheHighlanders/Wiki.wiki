@@ -36,7 +36,13 @@ Have people use a google form to apply. Select people at an admin meeting?
 * Community Image
 
 ### Safety captain
+Have people use a google form to apply. Select people at an admin meeting?
+* Why want to be Safety Captain?
+* What would you be a good fit?
+* Grade?
+* What other commitments do you have that might interfere?
 
+#### Requirements of safety Captain
 * Train the team how to act safe
 * Remind us when we make mistakes
 * Keep track of all injuries
