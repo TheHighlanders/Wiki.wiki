@@ -3,8 +3,7 @@
 This page details our software both as an archive of past years, and as a set of projects for the current year.
 
 
-
-- Projects:
+### Current Projects
     - [Data Logger](Data Logger)
     - [Autonomous Vision](Autonomous Vision)
 
