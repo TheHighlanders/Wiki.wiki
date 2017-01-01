@@ -4,9 +4,11 @@ This page details our software both as an archive of past years, and as a set of
 
 
 ### Current Projects
-    - [Data Logger](Data Logger)
-    - [Autonomous Vision](Autonomous Vision)
+
+- [Data Logger](Data Logger)
+- [Autonomous Vision](Autonomous Vision)
 
 
 ### Archive
+
 - [History of Software On Our Team - 2016 Stronghold](History%20of%20Team%206201)
