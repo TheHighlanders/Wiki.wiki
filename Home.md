@@ -23,8 +23,5 @@ This is a space to help facilitate our collaboration.
         - [Cross Bow](ppblCrossBow)
     - [Types of Drives](https://seamonsters-2605.github.io/sketches/mecanum/)
 
-- Software
-    - [History of Software On Our Team](History%20of%20Team%206201)
-    - Projects:
-        - [Data Logger](Data Logger)
-        - [Autonomous Vision](Autonomous Vision)
+- [Software](Software)
+    
