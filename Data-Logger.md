@@ -1,4 +1,6 @@
 # Data Logger
+## The below is saved as an archive. 
+- - - 
 
 ## Why we need it
 Logging data is probably the single most important software project for our team.
