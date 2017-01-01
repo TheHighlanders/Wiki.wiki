@@ -1,5 +1,18 @@
 # Data Logger
-## The below is saved as an archive. 
+### Location of Code:
+Software currently located in initialROBOT on the DataLoggerDavid branch. Will be soon tested on the robot and moved to CompetitionReady and then following onto RustyComms.
+
+
+### Overview of framework
+
+There are 3 parts of the Data Logger: collection of up-to-date data, sending that data off the robot to prevent dataloss due to stage 3 [brownouts](brownouts), and recording of data that is on the network.
+
+* Collection
+* Sending
+* Recording
+
+
+### The below is saved for archival purposes
 - - - 
 
 ## Why we need it
