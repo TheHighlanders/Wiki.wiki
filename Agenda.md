@@ -1,7 +1,12 @@
 # The Agenda for next week's introduction meeting
 
 ## Beginning meeting
-* Decide on a team Logo
+
+* Permission Slips!
+* Work on [sponsors](Sponsors)
+* Flywheel continuing prototyping
+* Continue organizing our cabinet
+* Begin inventory of expensive things
 
 ## Misc. 
 
