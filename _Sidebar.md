@@ -1,7 +1,7 @@
 [Home](https://www.bit.ly/FRC6201wiki)  
 [Announcements](Announcements)
     
-[Software Tutorials](Software Tutorials)  
+[Software Tutorials](SoftwareTutorials)  
 [Seminars](Seminars)  
   
 [Attendence](https://www.bit.ly/FRC6201A)  
