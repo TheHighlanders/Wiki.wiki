@@ -1,4 +1,4 @@
-[Strategy](Strategy)
+[Strategy](StrategySeminar)
 
 [Programming info] (Programming info) 
 

@@ -138,7 +138,7 @@ Can we actually achieve the things our robot is required to do?
 ## Weighted Objective Tables
 * Also called Decision Matrices
 * A tool to help take the human opinion out of decision making.
-![Nutrons 2011 Table](Strategy/NUTRONS2011.png)  
+![Nutrons 2011 Table](StrategySeminar/NUTRONS2011.png)  
 
 ## Design for Simplicity
 * Utility Mechanisms
