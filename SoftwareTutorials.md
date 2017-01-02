@@ -3,7 +3,7 @@
 * [Git](#using-git)
 * [Sensors](#Sensors)
 * [Introduction to FRC Software](#Introduction to FRC Software)
-* [FRC Vision](FRC Vision)
+* [FRC Vision](#FRC Vision)
 
 ### [Setting Up Your Development Environment](Setting%20Up%20Your%20Software%20Development%20Environment)
 Eclipse, Git, WPI FRC Plugins, etc.
