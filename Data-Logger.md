@@ -2,7 +2,7 @@
 
 ### To-Do:
 
-* Add more things to our logger
+* Log more data
     * All errors that are not caught should be logged to a separate file, and some that are caught should also be logged.
     * Shifts between each mode of operation on the robot to all files
         * Teleop to Auto, etc
