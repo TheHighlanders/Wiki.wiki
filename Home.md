@@ -16,7 +16,7 @@ This is a space to help facilitate our collaboration.
 ### [Software](Software)
 Software projects and resources
 ### [Mechanical Eng](MechEng)
-MechEng Projects and resources
+MechEng projects and resources
 ### [Strategy](Strategy)
 Overall FRC Strategy.
 
