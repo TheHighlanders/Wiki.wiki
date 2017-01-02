@@ -20,7 +20,7 @@ The DataLoggerPublisherThread sends Strings over the network via UDP broadcasts.
 
 * Recording
 
-
+The DataLoggerRecorder writes incoming messages to a file created at when the program starts titled with the time and date. When an end message is sent, the recorder closes the file writer and gracefully shutdown. Header messages that are sent when there is already a header in the current file are ignored.
 
 ### Location of Code:
 Software currently located in initialROBOT on the DataLoggerDavid branch. Will be soon tested on the robot and moved to CompetitionReady and then following onto RustyComms.
