@@ -15,10 +15,7 @@ This is a space to help facilitate our collaboration.
 
 ## [Software](Software)
 ## [Mechanical Eng](MechEng)
-
-- [Design Matrices](DesignMatrix)
-- Mechanical engineering
-  
+## [Strategy](Strategy)
 
 
     
