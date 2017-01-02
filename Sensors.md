@@ -1,5 +1,5 @@
 # Sensors -- *This is a work in progress: feel free to add to me!*
-[TOC]
+
 
 Sensors are devices that measure items.
 You have sensors, I have sensors, computers have sensors, and our robot has sensors.
