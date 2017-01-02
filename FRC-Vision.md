@@ -3,6 +3,7 @@
 I will flesh this page out later. 
 
 There are two parts to computer vision in FRC:
+
 1. Finding the targets
 2. Aiming robot
 
