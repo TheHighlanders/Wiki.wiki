@@ -3,12 +3,12 @@
 ### To-Do:
 
 * Log more data
-    * All *errors* that are not caught should be logged to a separate file, and some that are caught should also be logged.
-    * Shifts between each *mode of operation* on the robot to all files
+    * All errors that are not caught should be logged to a separate file, and some that are caught should also be logged.
+    * Shifts between each mode of operation on the robot to all files
         * Teleop to Auto, etc
         * enabled to disabled
-    * Log *metadata from any vision* code we write
-    * Possibly log high quality or low quality *video feeds* for diagnosing vision problems. And or for publication videos.
+    * Log metadata from any vision code we write
+    * Possibly log high quality or low quality video feeds for diagnosing vision problems. And or for publication videos.
 
 
 * Improve the efficiency of the network use.
