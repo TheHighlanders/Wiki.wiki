@@ -2,7 +2,19 @@
 
 ### To-Do:
 
-* Improve the 
+* Add more things to our logger
+    * All errors that are not caught should be logged to a separate file, and some that are caught should also be logged.
+    * Shifts between each mode of operation on the robot to all files
+        * Teleop to Auto, etc
+        * enabled to disabled
+    * Log metadata from any vision code we write
+    * Possibly log high quality or low quality video feeds for diagnosing vision problems. And or for publication videos.
+
+
+* Improve the efficiency of the network use.
+
+Currently we are sending our data as a String this is very inefficient. As we add more and more data fields to log, we may need to use binary encoding to ship the data so we do not saturate the network that the FMS gives us.
+The robot's network is not limited during our testing, but it was by the FMS in 2016 at ~6Mbit. We should ensure that we are not going over our limit. Possibly use iStats? or Wire Shark?
 
 
 
