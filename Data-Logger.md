@@ -5,12 +5,19 @@ Software currently located in initialROBOT on the DataLoggerDavid branch. Will b
 
 ### Overview of framework
 
-There are 3 parts of the Data Logger: collection of up-to-date data, sending that data off the robot to prevent dataloss due to stage 3 [brownouts](brownouts), and recording of data that is on the network.
+There are 3 parts of the Data Logger: 
 
 * Collection
+
+Data Fields that are to be logged are stored in DataField objects which are part of the DataCollator class. Subsystems update these fields periodically.
+
 * Sending
 * Recording
 
+
+### To-Do:
+
+* Improve the 
 
 ### The below is saved for archival purposes
 - - - 
