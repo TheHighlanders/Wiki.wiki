@@ -12,7 +12,11 @@ There are 3 parts of the Data Logger:
 Data Fields that are to be logged are stored in DataField objects which are part of the DataCollator class. Subsystems update these fields periodically.
 
 * Sending
+
+The DataLoggerPublisherThread sends Strings over the network via UDP broadcasts. The first character of the String denotes what type of data is being sent(h for header, d for data, e for end logging). UDP does not guarantee that every packet will arrive in the same order, or arrive at all. A int_32 sequence number is then included to sort the packets later and then the data is sent. Every 100 data messages, a header message is sent. This allows the recorder to either create a new file at this point if desired, or to 
+
 * Recording
+
 
 
 ### To-Do:
