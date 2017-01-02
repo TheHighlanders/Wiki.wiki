@@ -1,6 +1,9 @@
 # Data Logger
-### Location of Code:
-Software currently located in initialROBOT on the DataLoggerDavid branch. Will be soon tested on the robot and moved to CompetitionReady and then following onto RustyComms.
+
+### To-Do:
+
+* Improve the 
+
 
 
 ### Overview of framework
@@ -13,15 +16,16 @@ Data Fields that are to be logged are stored in DataField objects which are part
 
 * Sending
 
-The DataLoggerPublisherThread sends Strings over the network via UDP broadcasts. The first character of the String denotes what type of data is being sent(h for header, d for data, e for end logging). UDP does not guarantee that every packet will arrive in the same order, or arrive at all. A int_32 sequence number is then included to sort the packets later and then the data is sent. Every 100 data messages, a header message is sent. This allows the recorder to either create a new file at this point if desired, or to 
+The DataLoggerPublisherThread sends Strings over the network via UDP broadcasts. The first character of the String denotes what type of data is being sent(h for header, d for data, e for end logging). UDP does not guarantee that every packet will arrive in the same order, or arrive at all. A int_32 sequence number is then included to sort the packets later and then the data is sent. Every 100 data messages, a header message is sent. This allows the recorder to either create a new file or to insert a header into the current file if the previous header message was missed.
 
 * Recording
 
 
 
-### To-Do:
+### Location of Code:
+Software currently located in initialROBOT on the DataLoggerDavid branch. Will be soon tested on the robot and moved to CompetitionReady and then following onto RustyComms.
 
-* Improve the 
+
 
 ### The below is saved for archival purposes
 - - - 
