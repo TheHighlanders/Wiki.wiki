@@ -30,7 +30,7 @@ If this returns true, the robot runs the end() method and does not re-run the ex
 #### [Example Command](DriveTimeCmd.java)
 
 ## Other-Classes
-*The following is an incomplete list. We also use classes for our [Data Logger](DataLogger) project.* 
+*The following is an incomplete list. We also use classes for our [Data Logger](Data Logger) project.* 
 
 Along with subsystems, and commands, we also use:
 
