@@ -1,5 +1,5 @@
 # Data Logger
-
+See below for details about why we need this and other archived writing
 ### To-Do:
 
 * Log more data
