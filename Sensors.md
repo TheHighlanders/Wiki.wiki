@@ -61,8 +61,9 @@ In total you will have gone 205 miles.
 Measuring total rotation from a gyro is very similar.
 Imagine that we can only measure our rate of turning every second.
 We can make the assumption that we are turning at the same rate for 1 whole second and then we can calculate how far we have turned in each leg of our journey.
+ 
 
-Obviously this is susceptible to high frequency noise.
+This is susceptible to high frequency noise.
 Imagine we are rotating back and forth.
 If we only measure every second it is not unreasonable that we will only measure when we are turning right.
 Our guessing algorithm would then think we have turned right when in reality we are just oscillating back and forth.
