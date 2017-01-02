@@ -13,9 +13,9 @@ Your input is very valuable!
 Our best ideas have come from collaboration!
 This is a space to help facilitate our collaboration.
 
-## [Software](Software)
-## [Mechanical Eng](MechEng)
-## [Strategy](Strategy)
+### [Software](Software)
+### [Mechanical Eng](MechEng)
+### [Strategy](Strategy)
 
 
     
