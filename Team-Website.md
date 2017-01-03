@@ -2,6 +2,8 @@
 
 The website is currently being worked on and it is being created with Weebly. 
 
+[Click here to visit our team's website](http://thehighlanders6201.weebly.com/)
+
 Here are so questions about the website that should be discussed as a team. 
 
 * Who are we targeting? 
