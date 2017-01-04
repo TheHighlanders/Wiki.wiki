@@ -9,6 +9,7 @@
 - Build past competition vision targets // Ask David For details.
 - Battery cart w/ voltage meters, and lights to indicate charged
     - raspberry pi to monitor this?
+- Design and build a pit for competitions
 
 ## Electrical 
 
@@ -21,6 +22,7 @@
 - Organize our cabinet
 - Inventory our stuff // after organization
 - Label our stuff with location and "SHS Robotics --  FRC 6201"
+- Work on vision with the Jetson board
 
 ## Ping Pong Ball launchers
 
