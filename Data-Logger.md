@@ -2,13 +2,13 @@
 See [below](#why-we-need-it) for details about why we need this and other archived writing
 ### To-Do:
 
-* Log more data
-    * All errors that are not caught should be logged to a separate file, and some that are caught should also be logged.
-    * Shifts between each mode of operation on the robot to all files
-        * Teleop to Auto, etc
-        * enabled to disabled
-    * Log metadata from any vision code we write
-    * Possibly log high quality or low quality video feeds for diagnosing vision problems. And or for publication videos.
+* Log events
+    * Add a method for the DataCollator class which collects a queue of events that need to be logged at the next available logging slot. 
+        * Ex. init, auto, tele, disabled, enabled, beginning and ends of each command and command group.
+* Log error messages
+    * Add support for logging Error messages to the data logger where the messages go to a separate file from the main datum
+* Log all metadata from any vision software we write.
+    * Does this need a separate file?
 
 * improve RoboRIO code efficiency for the logger. // needs research
 
