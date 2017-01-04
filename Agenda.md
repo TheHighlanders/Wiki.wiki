@@ -3,14 +3,15 @@
 ## Beginning meeting
 
 * Permission Slips!
-* Work on [sponsors](Sponsors)
-* Flywheel continuing prototyping
+* Publish software -- must do!!!
 * Continue organizing our cabinet
 * Begin inventory of expensive things
+* Work on [sponsors](Sponsors)
+* ppbl-Flywheel continuing prototyping
 
 ## Misc. 
 
-* Thomas about SpacePark
+
 
 # Continuing topics, OR details to be filed away into other pages
 
