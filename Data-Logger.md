@@ -10,8 +10,9 @@ See [below](#why-we-need-it) for details about why we need this and other archiv
     * Log metadata from any vision code we write
     * Possibly log high quality or low quality video feeds for diagnosing vision problems. And or for publication videos.
 
+* improve RoboRIO code efficiency. Java is a garbage collected language. Our data logger currently generates a String object for each 
 
-* Improve the efficiency of the network use.
+* Improve the efficiency of the network use. // probably a non-issue
 
 Currently we are sending our data as a String this is very inefficient. As we add more and more data fields to log, we may need to use binary encoding to ship the data so we do not saturate the network that the FMS gives us.
 The robot's network is not limited during our testing, but it was by the FMS in 2016 at ~6Mbit. We should ensure that we are not going over our limit. Possibly use iStats? or Wire Shark?
