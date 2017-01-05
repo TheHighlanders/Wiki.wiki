@@ -9,7 +9,7 @@
 * Begin inventory of expensive things
 * Work on [sponsors](Sponsors)
 * ppbl-Flywheel continuing prototyping
-* Analyze the data we have collected from our logger.
+* Analyze the data we have collected from our data logger.
 
 ## Misc. 
 
