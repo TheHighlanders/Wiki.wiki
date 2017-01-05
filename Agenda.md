@@ -2,12 +2,10 @@
 
 ## Beginning meeting
 
-* Permission Slips!
+* Work on [sponsors](Sponsors)
 * Publish software -- must do!!!
-* What will our leadership look like moving forward?
 * Continue organizing our cabinet
 * Begin inventory of expensive things
-* Work on [sponsors](Sponsors)
 * ppbl-Flywheel continuing prototyping
 * Analyze the data we have collected from our data logger.
 * possible software team meeting -- could be delayed until Sat
