@@ -10,6 +10,7 @@
 * Work on [sponsors](Sponsors)
 * ppbl-Flywheel continuing prototyping
 * Analyze the data we have collected from our data logger.
+* possible software team meeting -- could be delayed until Sat
 
 ## Misc. 
 
