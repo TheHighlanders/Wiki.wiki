@@ -1,5 +1,13 @@
 ## Roles
 
+* Software = David
+* Electrical = Jiahui
+* PR = Daniel
+* Drive Team = Gabe
+* Meche = Owen
+* FInanace = Dessource
+* safety = Adriana
+
 ### Admin group
 
 * Open to anyone
