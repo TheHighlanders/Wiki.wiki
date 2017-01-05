@@ -4,6 +4,7 @@
 
 * Permission Slips!
 * Publish software -- must do!!!
+* What will our leadership look like moving forward?
 * Continue organizing our cabinet
 * Begin inventory of expensive things
 * Work on [sponsors](Sponsors)
