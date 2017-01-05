@@ -1,6 +1,6 @@
 ## Current sponsors
-* Somerville City Hall?
-
+* Somerville City Hall
+* Barrett Technology, LLC
 
 ## Potential sponsors
 
