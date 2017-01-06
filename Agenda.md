@@ -3,7 +3,6 @@
 ## Beginning meeting
 
 * Work on [sponsors](Sponsors)
-* Publish software -- must do!!!
 * Continue organizing our cabinet
 * Begin inventory of expensive things
 * ppbl-Flywheel continuing prototyping
