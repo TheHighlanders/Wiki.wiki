@@ -2,11 +2,11 @@
 
 * Software = David
 * Electrical = Jiahui
-* PR = Daniel
+* Public Relations = Daniel
 * Drive Team = Gabe
-* Meche = Owen
-* FInanace = Dessource
-* safety = Adriana
+* Mechanical = Owen
+* Finance = Dessources
+* Safety = Adriana
 
 ### Admin group
 
