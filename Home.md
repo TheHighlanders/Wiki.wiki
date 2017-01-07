@@ -13,6 +13,8 @@ Your input is very valuable!
 Our best ideas have come from collaboration!
 This is a space to help facilitate our collaboration.
 
+### [Safety](Safety)
+
 ### [Software](Software)
 Software projects and resources
 ### [Mechanical Eng](MechEng)
