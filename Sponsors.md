@@ -9,7 +9,7 @@
 * axis-cameras?
 
 
-## Draft Email
+## Draft Example Email
 
 Dear  Company,  
 I am writing to you on behalf of the Somerville High School FIRST Robotics Team.  FIRST (an acronym for “For Inspiration and Recognition of Science and Technology”) is an international robotics competition founded by inventor Dean Kamen. Teams of High School aged students, working with adult mentors, build a robot which will compete against other teams in a sport-like event. The goal of the FIRST program is to give students hands-on experience working with real engineers, so that engineers and scientists are seen as role models in the same way professional athletes are.  Last year we were the best first-year team at our competition
