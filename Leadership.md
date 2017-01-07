@@ -12,7 +12,7 @@
 
 * Open to anyone
 * Discussed goals for each meeting on slack and / or in person after each meeting
-* shedual use of robot / other resources
+* Schedule use of robot / other resources
 * Sometimes has Admin Meetings where the Admin Group meets in person / via calls
 * If we need help meeting our goals, this group can elect a president
 * Admin group will elect / dismiss all other positions
