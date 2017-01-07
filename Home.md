@@ -20,7 +20,7 @@ MechEng projects and resources
 ### [Strategy](Strategy)
 Overall FRC Strategy.
 ### [Sponsors](Sponsors)
-Details about our sponsors, and how we are working to find them
+Our amazing sponsors and other related resources
 
 
     
