@@ -15,6 +15,7 @@ This is a space to help facilitate our collaboration.
 
 
 ### [Safety](Safety)
+Rules and regulations regarding safety
 ### [Sponsors](Sponsors)
 Our amazing sponsors and other related resources
 ### [Proposals](Proposals)
