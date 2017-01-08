@@ -1,7 +1,5 @@
 # Team Website 
-
-The website is currently being worked on and it is being created with Weebly. 
-
+ 
 [Click here to visit our team's website](http://thehighlanders6201.weebly.com/)
 
 As of now, The website has 
