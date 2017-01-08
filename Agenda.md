@@ -1,7 +1,7 @@
 # The Agenda for next week's introduction meeting
 
 ## Beginning meeting
-* See notes on what todo in the first few days: [Notes from University Day strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
+* The first few days: [Notes from University Day strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
 
 ## Misc. 
 * Work on [sponsors](Sponsors)
