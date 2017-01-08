@@ -1,6 +1,5 @@
 ## Safety during competition 
 
-(The following notes may look messy and weird. It will be fixed soon) 
 
 ### Team 
 
