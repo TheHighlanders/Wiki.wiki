@@ -1,7 +1,9 @@
 # The Agenda for next week's introduction meeting
 
 ## Beginning meeting
+* ensure everything is in the KOP and is not damaged
 * The first few days: [Notes from University Day strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
+* assemble the drive base
 
 ## Misc. 
 * Work on [sponsors](Sponsors)
