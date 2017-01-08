@@ -2,7 +2,7 @@
 
 ## Beginning meeting
 * Ensure everything is in the KOP and is not damaged
-* The first few days: [Notes from University Day strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
+* The first few days: [See notes from University Day Strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
 * Assemble the drive base
 
 ## Misc. 
