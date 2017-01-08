@@ -7,4 +7,6 @@ Traditionally FRC robots are almost always over 50 lbs and often around 120 when
 ## Details
 ## Costs
 * roboRIO
-* 
+* 10-15v battery
+* Wireless access point // We have one from last years robot because they gave us a new one this year
+*
