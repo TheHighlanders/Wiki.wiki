@@ -13,6 +13,9 @@ Your input is very valuable!
 Our best ideas have come from collaboration!
 This is a space to help facilitate our collaboration.
 
+### [Proposals](Proposals)
+Proposals for spending large amounts of money, or starting new projects
+
 ### [Safety](Safety)
 
 ### [Software](Software)
