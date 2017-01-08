@@ -14,16 +14,19 @@ There are a few different designs that we could go with; Roomba, or mini FRC rob
 * Already comes with sensors and motors which can be controlled
 * lightweight and small but large enough to hold roborio, VRM, PDP, a pi, and a Jetson TX1 if stacked.
 * We have an old one that was donated alone with 2 scooba(another irobot product)
+
 #### Cons
 * not large enough for testing very many mechanical devices such as a projectile launcher
 * drives differently than the FRC Robot which will increase the energy spent porting what is learned here to the other robot
 * we have to learn and create a way to have the roboRIO communicate and control the Roomba
+
 ### Mini Bot
 #### Pros
 * Will be very similar to FRC Robot so porting software will require minimal work.
 * large enough to support and test mechanical devices such as a projectile launcher
 * we are familiar with the entire system
 * will be good practice for us building FRC robots
+
 #### Cons
 * More expensive in money and build time
     * requires motors, gearboxes, wheels, frame, motor controllers
