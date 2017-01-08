@@ -13,19 +13,18 @@ Your input is very valuable!
 Our best ideas have come from collaboration!
 This is a space to help facilitate our collaboration.
 
-### [Proposals](Proposals)
-Proposals for spending large amounts of money, or starting new projects
 
 ### [Safety](Safety)
-
+### [Sponsors](Sponsors)
+Our amazing sponsors and other related resources
+### [Proposals](Proposals)
+Proposals for spending large amounts of money, or starting new projects
 ### [Software](Software)
 Software projects and resources
 ### [Mechanical Eng](MechEng)
 MechEng projects and resources
 ### [Strategy](Strategy)
 Overall FRC Strategy.
-### [Sponsors](Sponsors)
-Our amazing sponsors and other related resources
 
 
     
