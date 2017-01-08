@@ -5,6 +5,16 @@ Traditionally FRC robots are almost always over 50 lbs and often around 120 when
 
 
 ## Details
+
+There are a few different designs that we could go with; Roomba, or mini FRC robot.
+
+### Roomba
+#### Pros
+#### Cons
+### Mini 
+#### Pros
+#### Cons
+
 ## Costs
 * roboRIO
 * 10-15v battery
