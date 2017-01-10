@@ -4,18 +4,7 @@
 
 * [Steamworks landing page](Steamworks)
 * The first few days: [See notes from University Day Strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
-## Our priority for each task are as follows: (1: we must have; 5: we don't need)
-|Rope|GearsOffGround|GearsOffGroundAutomated|GearsPlacementAuto|GearsPlacementTeleOp|HighGoal|LowGoal|Driving|Defense|
-|:--|:--|:--|:--|:--|:--|:--|:--|:--|
-|1 |1 | 2| 1|3 | 5| 3| 1| 5|
 
-
-* Sketch out designs for [gear intake](SteamGearIntake)  (floor and loading zones)
-* sketch out designs for [gear deposition](SteamGearDeposition) (loading onto elevator)
-* sketch out designs for [rope climber](SteamRopeClimber)
-* Use a decision matrix to determine which designs to prototype 
-* begin prototyping of designs
-* document progress on wiki
 * Ensure everything is in the KOP and is not damaged
     * missing lazy Susan bearing plate. Request replacement. Be careful; can only fill out this form once!
     * test all things that use electricity (not just things with transistors)
