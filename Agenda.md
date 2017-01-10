@@ -5,14 +5,22 @@
 * [Steamworks landing page](Steamworks)
 * The first few days: [See notes from University Day Strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
 
+### Sketch Designs 
+* Sketch out designs for [gear intake](SteamGearIntake)  (floor and loading zones)
+* sketch out designs for [gear deposition](SteamGearDeposition) (loading onto elevator)
+* sketch out designs for [rope climber](SteamRopeClimber)
+
+### Prototyping
+* Use a decision matrix to determine which designs to prototype if we have more than a few designs.
+* begin prototyping of designs
+
+## Misc.
 * Ensure everything is in the KOP and is not damaged
     * missing lazy Susan bearing plate. Request replacement. Be careful; can only fill out this form once!
     * test all things that use electricity (not just things with transistors)
     * [Grey tote checklist](https://firstfrc.blob.core.windows.net/frc2017/Checklists/2017KOPChecklist-GrayTote.pdf)
 * Assemble the drive base
 * Get some computers setup with 2017 control set software/NI update
-
-## Misc. 
 * build game pieces
     * steamship gear elevator with elevator 
     * add more here 
