@@ -14,12 +14,6 @@ See [below](#why-we-need-it) for details about why we need this and other archiv
 
 Java is a garbage collected language. Our data logger currently generates a String object for each of the rows we log (probably will run at about 10-20Hz). The roboRIO may have to run full garbage collections which would cause our robot to pause for a period of time. We should research how to benchmark how long the garbage collector is running, and then do a benchmark to determine if we need to switch to primitives away from String objects.
 
-* Improve the efficiency of the network use. // needs research
-
-Currently we are sending our data as a String this is very inefficient. As we add more and more data fields to log, we may need to use binary encoding to ship the data so we do not saturate the network that the FMS gives us.
-The robot's network is not limited during our testing, but it was by the FMS in 2016 at ~6Mbit. We should ensure that we are not going over our limit. Possibly use iStats? or Wire Shark?
-
-
 
 ### Overview of framework
 
