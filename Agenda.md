@@ -3,7 +3,6 @@
 ## Beginning meeting
 
 * The first few days: [See notes from University Day Strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
-* Make wiki pages for our subsystems and populate them
 * Sketch out designs for [gear intake](SteamGearIntake)  (floor and loading zones)
 * sketch out designs for [gear deposition](SteamGearDeposition) (loading onto elevator)
 * sketch out designs for [rope climber](SteamRopeClimber)
