@@ -20,6 +20,7 @@
 * build game pieces
     * steamship gear elevator with elevator 
     * add more here 
+* git fetch + git merge from CompetitionReady and ensure code is still working. Update the pen ports for the recently added VictorSP's
 * Work on [sponsors](Sponsors)
 * Continue organizing our cabinet
 * Begin inventory of expensive things
