@@ -6,7 +6,7 @@ There are two abstract elements of this project; reliably finding the target fro
 ## Possible objectives for finding the target. // listed in no particular order.
 ### Local computation during Auto part
 - We want this piece of software to be as efficient as possible because during autonomous communications are limited.
-Likely this software will run on a raspberry Pi, but we could get something more powerful (Ex. Intel NUC).
+Likely this software will run on a raspberry Pi, but we could get something more powerful (Ex. NVIDIA Jetson TX1, Intel NUC).
 ### Please refer to picking up game pieces:
 
 - If we can identify the game pieces then we can autonomously pick them up.
