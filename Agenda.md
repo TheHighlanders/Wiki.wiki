@@ -4,8 +4,9 @@
 
 * The first few days: [See notes from University Day Strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
 * Make wiki pages for our subsystems and populate them
-* Sketch out designs for gear intake  (floor and loading zones)
-* sketch out designs for rope climber
+* Sketch out designs for [gear intake](SteamGearIntake)  (floor and loading zones)
+* sketch out designs for [gear deposition](SteamGearDeposition) (loading onto elevator)
+* sketch out designs for [rope climber](SteamRopeClimber)
     * current designs 
         * winch with comb fingers to get rope started 
         * wishbone; v like device which moves at the rope, and twists to get rope started. 
