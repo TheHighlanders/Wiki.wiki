@@ -1,5 +1,12 @@
-## Safety during competition 
+## Safety during build season
 
+* Wear safety glasses if you are cutting anything. 
+* If you don't know how to use a tool, ask someone who does. Do not try to use a tool you do not know how to use.
+
+
+
+
+## Safety during competition 
 
 ### Team 
 
