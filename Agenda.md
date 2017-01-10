@@ -4,9 +4,9 @@
 
 * The first few days: [See notes from University Day Strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
 ## Our priority for each task are as follows: (1: we must have; 5: we don't need)
-|Rope|GearsOffGround|GearsOffGroundAuto|GearsPlacementAuto|GearsPlacementTeleOp|HighGoal|LowGoal|Driving|Defense|
+|Rope|GearsOffGround|GearsOffGroundAutomated|GearsPlacementAuto|GearsPlacementTeleOp|HighGoal|LowGoal|Driving|Defense|
 |:--|:--|:--|:--|:--|:--|:--|:--|:--|
-|1 |2 | 3| 1|3 | 5| 3| 1| 5|
+|1 |1 | 2| 1|3 | 5| 3| 1| 5|
 
 
 * Sketch out designs for [gear intake](SteamGearIntake)  (floor and loading zones)
