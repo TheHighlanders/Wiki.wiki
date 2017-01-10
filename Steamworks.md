@@ -36,3 +36,9 @@ The following are our list of each of the possible actions we could do, and how 
 
 ## Software
 
+- [Data Logger](Data Logger)
+- [Autonomous Vision](Autonomous Vision)
+    - [Autonomous deliver gears](SteamGearAutoDeliver)
+    - [Autonomous pickup gears](SteamGearAutoPickup)
+
+
