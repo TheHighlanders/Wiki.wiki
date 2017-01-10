@@ -2,6 +2,7 @@
 
 ## Beginning meeting
 
+* [Steamworks landing page](Steamworks)
 * The first few days: [See notes from University Day Strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
 ## Our priority for each task are as follows: (1: we must have; 5: we don't need)
 |Rope|GearsOffGround|GearsOffGroundAutomated|GearsPlacementAuto|GearsPlacementTeleOp|HighGoal|LowGoal|Driving|Defense|
