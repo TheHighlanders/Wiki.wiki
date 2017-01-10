@@ -6,6 +6,9 @@
 * Make wiki pages for our subsystems and populate them
 * Sketch out designs for gear intake  (floor and loading zones)
 * sketch out designs for rope climber
+    * current designs 
+        * winch with comb fingers to get rope started 
+        * wishbone; v like device which moves at the rope, and twists to get rope started. 
 * Use a decision matrix to determine which designs to prototype 
 * begin prototyping of designs
 * document progress on wiki
