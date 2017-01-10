@@ -12,6 +12,9 @@ This page details our software both as an archive of past years, and as a set of
 
 - [Data Logger](Data Logger)
 - [Autonomous Vision](Autonomous Vision)
+    - [Autonomous deliver gears](SteamGearAutoDeliver)
+    - [Autonomous pickup gears](SteamGearAutoPickup)
+
 
 ### Tutorials
 
