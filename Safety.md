@@ -5,7 +5,7 @@
 
 Location of PPE (Personal Protective Equipment)
 
-*Safety glasses: (Will be added later) 
+* Safety glasses: (Will be added later) 
 
 
 ## Safety during competition 
