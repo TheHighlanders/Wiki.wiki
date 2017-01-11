@@ -16,7 +16,7 @@ This page details our software both as an archive of past years, and as a set of
     - [Autonomous pickup gears](SteamGearAutoPickup)
 
 
-### [Tutorials](tutorials)
+### [Tutorials](softwaretutorials)
 
 ### Archive
 
