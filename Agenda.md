@@ -2,7 +2,7 @@
 
 ## Beginning meeting
 
-* [Firstchoicebyandymark.com](Firstchoicebyandymark.com)
+* [Firstchoicebyandymark.com](https://www.Firstchoicebyandymark.com)
 * [Steamworks landing page](Steamworks)
 * The first few days: [See notes from University Day Strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
 
