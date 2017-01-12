@@ -1,6 +1,6 @@
 ## Proposed designs
 ### Table of Contense
-* [Brushes + escalator]()
+* [Brushes + escalator](#brushes--escalator)
 
 
 ### Brushes + escalator
