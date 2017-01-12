@@ -13,6 +13,7 @@ Git was the tool that enabled us to bring our robot back to life relatively quic
 
 We have not yet seen the value of git for parallel workflows.
 This aspect of git will be equally important to us this season.
+Try out this nice [online git tutorial with visualization](http://learngitbranching.js.org) to learn basic and advanced git usage.
 
 The way git tackles parallel development of software can be most easily seen through how it stores data. 
 
