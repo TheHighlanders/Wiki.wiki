@@ -3,6 +3,7 @@
 ## Beginning meeting
 * [Firstchoicebyandymark.com](https://www.Firstchoicebyandymark.com)
 * [Steamworks landing page](Steamworks)
+* [Computer Vision! --  Software](Software)
 
 ### Sketch Designs and start prototyping
 * Sketch out designs for [gear intake](SteamGearIntake)  (floor and loading zones)
