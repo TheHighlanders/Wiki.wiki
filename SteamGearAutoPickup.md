@@ -1,3 +1,5 @@
+Link to [gear intake design](SteamGearIntake)
+
 ## Identifying gears on the floor
 * What material is the floor?
 * Lets try HSV thresholding to not respond to balls. Then pick the closest?
