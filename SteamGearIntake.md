@@ -1,3 +1,5 @@
-## This is needed
-Opponent alliance may drop them all on the floor
+## Proposed designs
+
+### Brushes + escalator
+ Brushes to collect off floor; escalator to move gears into [deposition unit](SteamGearDeposition).
 
