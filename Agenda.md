@@ -1,19 +1,13 @@
 # The Agenda for next week's introduction meeting
 
 ## Beginning meeting
-
 * [Firstchoicebyandymark.com](https://www.Firstchoicebyandymark.com)
 * [Steamworks landing page](Steamworks)
-* The first few days: [See notes from University Day Strategy seminar](StrategySeminar#breaking-down-the-game---day-1)
 
-### Sketch Designs 
+### Sketch Designs and start prototyping
 * Sketch out designs for [gear intake](SteamGearIntake)  (floor and loading zones)
 * sketch out designs for [gear deposition](SteamGearDeposition) (loading onto elevator)
 * sketch out designs for [rope climber](SteamRopeClimber)
-
-### Prototyping
-* Use a decision matrix to determine which designs to prototype if we have more than a few designs.
-* begin prototyping of designs
 
 ## Misc.
 * Ensure everything is in the KOP and is not damaged
@@ -25,15 +19,9 @@
 * build game pieces
     * steamship gear elevator with elevator 
     * add more here 
-* git fetch + git merge from CompetitionReady and ensure code is still working. Update the pen ports for the recently added VictorSP's
 * Work on [sponsors](Sponsors)
 * Continue organizing our cabinet
 * Begin inventory of expensive things
-* proposal for tool li-ion batteries 
-* proposal for building two identical robots. 
-* OR proposal for second robot for testing with same drive train as competition robot
-* proposal for second roboRIO
-* proposal for talon's
 * robot battery cart
 * build a pit
 # Continuing topics, OR details to be filed away into other pages
