@@ -1,0 +1,5 @@
+## Vision
+
+My idea for placing a gear on the hook during autonomous is similar to what you see in video games. In video games, there is a circle that helps you aim at your target so you can shoot it. I was thinking that instead of a circle we could have two digital red boxes that are the same size and distance apart as the two pieces of reflective tape. These digital red boxes can help the robot figure out how far it needs to go in order for it to be at the hook. If the robot is too far away, it will see that the tape isn't the same size as the digital red box. Which means it needs to move forward. As the robot moves towards the tape, it will see the reflective tape getting bigger and closer to the size of the digital red boxes. When the two digital boxes and the two pieces of tape are the same size and line up, the robot will know it is at the hook and place the gear. We can also use something else like a sensor to tell the robot that it is near the hook and it can place the gear.
+
+(I will add a photo to describe what I am taking about later)
