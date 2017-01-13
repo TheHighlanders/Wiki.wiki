@@ -1,5 +1,7 @@
 ## FRC Steamworks Build Season
-
+* [Rope Climber](SteamRopeClimber)
+* [Gear Intake](SteamGearIntake)
+* [Gear Deposition](SteamGearDeposition)
 Update will follow soon.
 
 ## FRC Steamworks Preseason
