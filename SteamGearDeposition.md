@@ -9,15 +9,10 @@ Possibly have a sliding gear loader with camera so that we can use tank drive .
 * The hook is 10 3/4 inches off the ground 
 
 
-## Design One 
+## Designs
 
-(Enter your design here)
+[Placing and loading gears](https://drive.google.com/file/d/0B4cvFcuZE5yHYklpcERGSlZJUVk/view?usp=sharing)
 
-
-
-## Design Two
-
-(Enter your design here)
 
 
 
