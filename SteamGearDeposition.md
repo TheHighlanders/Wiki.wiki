@@ -13,6 +13,7 @@ Possibly have a sliding gear loader with camera so that we can use tank drive .
 
 [Placing and loading gears](https://drive.google.com/file/d/0B4cvFcuZE5yHYklpcERGSlZJUVk/view?usp=sharing)
 
+[Placing gear on hook](https://drive.google.com/file/d/0B4cvFcuZE5yHSG44WFVpaUlPdnc/view?usp=sharing) 
 
 
 
