@@ -14,16 +14,24 @@ Our best ideas have come from collaboration!
 This is a space to help facilitate our collaboration.
 
 
+### [Steamworks!](Steamworks)
+The home page for our Steamworks build season
+
+### [Leadership](Leadership)
+Details about how leadership works on *The Highlanders*
+
 ### [Safety](Safety)
 Rules and regulations regarding safety
+
 ### [Sponsors](Sponsors)
 Our amazing sponsors and other related resources
-### [Proposals](Proposals)
-Proposals for spending large amounts of money, or starting new projects
+
 ### [Software](Software)
 Software projects and resources
+
 ### [Mechanical Eng](MechEng)
 MechEng projects and resources
+
 ### [Strategy](Strategy)
 Overall FRC Strategy.
 
