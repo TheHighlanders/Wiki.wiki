@@ -1,12 +1,14 @@
 [Home](https://www.bit.ly/FRC6201wiki)  
-[Steamworks!](Steamworks)
+[Steamworks!](Steelworks)  
+
+[Meeting Agenda](Agenda)  
     
 [Software](Software)  
 [Seminars](Seminars)  
+
   
 [Attendence](https://www.bit.ly/FRC6201A)  
-[Meeting Agenda](Agenda)  
-[Elections / Leadership](Leadership)  
+
 [To do List](To Do List)  
 [Shopping request form](https://docs.google.com/forms/d/e/1FAIpQLSdR5QuD609lnjdkIJbFv5WDqe_9OcKkF4mnnim4nz57qvfo5Q/viewform)  
 [Shopping list](https://docs.google.com/spreadsheets/d/1fBSi7rDxhvggG9ccOVAkuvkSME-u1OtrqnnCxpKx7Ho/edit?usp=sharing)  
