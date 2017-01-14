@@ -17,14 +17,8 @@ This is a space to help facilitate our collaboration.
 ### [Steamworks!](Steamworks)
 The home page for our Steamworks build season
 
-### [Leadership](Leadership)
-Details about how leadership works on *The Highlanders*
-
 ### [Safety](Safety)
 Rules and regulations regarding safety
-
-### [Sponsors](Sponsors)
-Our amazing sponsors and other related resources
 
 ### [Software](Software)
 Software projects and resources
@@ -32,8 +26,13 @@ Software projects and resources
 ### [Mechanical Eng](MechEng)
 MechEng projects and resources
 
+### [Sponsors](Sponsors)
+Our amazing sponsors and other related resources
+
 ### [Strategy](Strategy)
 Overall FRC Strategy.
 
+### [Leadership](Leadership)
+Details about how leadership works on *The Highlanders*
 
     
