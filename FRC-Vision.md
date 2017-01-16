@@ -44,9 +44,3 @@ To use opencv, you probably will want to use Python or C++. Java does not have a
 * [Ubuntu 16.04](http://www.pyimagesearch.com/2016/10/24/ubuntu-16-04-how-to-install-opencv/) // This has been tested and works
 * [macOS](http://www.pyimagesearch.com/2015/06/15/install-opencv-3-0-and-python-2-7-on-osx/) // Untested
 * [Windows](http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_setup/py_setup_in_windows/py_setup_in_windows.html#install-opencv-python-in-windows) // Untested
-
-## Some Links:
-
-[ball tracking](http://anikettatipamula.blogspot.ro/2012/12/ball-tracking-detection-using-opencv.html)
-
-[opencv](https://www.opencv.org)
