@@ -8,6 +8,8 @@
 * Which drive train size are we doing?
 * Order 2 talon motor controllers
 * Inquire if Fabville will let us cut out a few gear game pieces out of wood
+* possibly start prototyping a winch
+* start prototyping a gear delivery system from robot to lift
 
 
 ### Sketch Designs and start prototyping
