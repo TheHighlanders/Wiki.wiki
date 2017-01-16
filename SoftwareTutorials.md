@@ -1,5 +1,6 @@
 # Software Tutorials
 ## TOC
+* [Setting Up Your Development Environment](#)
 * [Git](#using-git)
 * [Sensors](#sensors)
 * [Introduction to FRC Software](#introduction-to-frc-software)
