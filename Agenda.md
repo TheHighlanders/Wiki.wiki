@@ -7,6 +7,8 @@
 
 * Which drive train size are we doing?
 * Order 2 talon motor controllers
+* Inquire if Fabville will let us cut out a few gear game pieces out of wood
+
 
 ### Sketch Designs and start prototyping
 * Sketch out designs for [gear intake](SteamGearIntake)  (floor and loading zones)
