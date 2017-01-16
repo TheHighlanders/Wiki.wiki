@@ -30,6 +30,21 @@ Data to broadcast:
 
 ## Robot motion
 
+Automated deliver of gears into the ship can be completed during the Auto period during the first 15 seconds of the match, or during the remaining teleOP period. 
+
+If in auto, we can immediately execute the delivery routine.  
+If we are in teleOP then we should indicate to the driver that we have detected the gear lift, and wait for their instruction to deliver the gear.
+
+
+### Routine
+If we are far away from the target and it is detected by camera, we will want to move the robot to be normal to the target and aiming at it.
+
+We can then move the robot forward until it is the correct distance from the target. This can be determined through the camera feed (although distortion will be more of an issue at closer range) or a range finder sensor such as IR or ultrasound or LIDAR.
+
+We can then deposit the gear onto the peg and when a sensor determines that we no longer have a gear; we can move backwards and end the routine. Possibly we could confirm that we correctly loaded the gear by using the camera to detect a gear (although the gear will be pulled up into the ship very quickly.)
+
+
+
 
 ## Vision
 
