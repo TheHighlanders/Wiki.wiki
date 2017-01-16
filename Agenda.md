@@ -1,9 +1,12 @@
 # The Agenda for next week's introduction meeting
 
 ## Beginning meeting
-* [Firstchoicebyandymark.com](https://www.Firstchoicebyandymark.com)
 * [Steamworks landing page](Steamworks)
 * [Computer Vision! --  Software](Software)
+
+
+* Which drive train size are we doing?
+* Order 2 talon motor controllers
 
 ### Sketch Designs and start prototyping
 * Sketch out designs for [gear intake](SteamGearIntake)  (floor and loading zones)
