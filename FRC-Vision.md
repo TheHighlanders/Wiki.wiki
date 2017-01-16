@@ -11,13 +11,25 @@ Our vision repository for finding targets in FRC Steamworks is [RustyCommsVision
 
 [Retroflection](Retroflection) makes this fairly easy. Here is a [video](https://www.youtube.com/watch?v=ZNIlhVzC-4g) by FRC 1261 showing a basic approach.
 
+See [opencv](#opencv) to start working with computer vision.
+
 ## Aiming Robot
 
 Once we know where the target is within our video feed, we need move the robot to interact with the playing field.
 This can either be done by aiming a shooter to fire a projectile at at target, or by moving the robot so that it can fire a projectile in a consistent manner.
 
-In FRC Steamworks, we will be positioning a gear on a spike with this data. This will either be done by a combination of driving the robot, and possibly fine tuning by moving a gear deliver subsystem. Current designs [here](SteamGearDelivery)
+In FRC Steamworks, we will be positioning a gear on a spike with this data. This will either be done by a combination of driving the robot, and possibly fine tuning by moving a gear deliver subsystem. Current designs [here](SteamGearDeposition)
 
+## Opencv
+
+openCV is an open source computer vision library.
+
+To use opencv, you probably will want to use Python or C++. Java does not have a way to easily display images to the screen. This is essential for debugging.
+
+The following are links to get opencv python installed on your computer.
+* [Ubuntu 16.04](http://www.pyimagesearch.com/2016/10/24/ubuntu-16-04-how-to-install-opencv/) // This has been tested and works
+* [macOS](http://www.pyimagesearch.com/2015/06/15/install-opencv-3-0-and-python-2-7-on-osx/) // Untested
+* [Windows](http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_setup/py_setup_in_windows/py_setup_in_windows.html#install-opencv-python-in-windows) // Untested
 
 ## Some Links:
 
