@@ -18,10 +18,6 @@
 * sketch out designs for [rope climber](SteamRopeClimber)
 
 ## Misc.
-* Ensure everything is in the KOP and is not damaged
-    * missing lazy Susan bearing plate. Request replacement. Be careful; can only fill out this form once!
-    * test all things that use electricity (not just things with transistors)
-    * [Grey tote checklist](https://firstfrc.blob.core.windows.net/frc2017/Checklists/2017KOPChecklist-GrayTote.pdf)
 * Assemble the drive base
 * Get some computers setup with 2017 control set software/NI update
 * build game pieces
