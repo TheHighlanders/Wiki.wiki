@@ -1,6 +1,6 @@
 # FRC Vision
 
-## Table of Contense
+## Table of Contents
 * [Introduction](#introduction)
 * [Opencv](#opencv)
     * [Python Documentation](#python-tutorials-and-documentation)
