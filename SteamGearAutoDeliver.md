@@ -10,9 +10,23 @@ See our [RustyCommsVision](https://github.com/TheHighlanders/RustyCommsVision) f
 
 Target detection can be done a few different ways; we will be doing this using contour based analysis. To begin, we want to do some pre-processing on the source image to mostly isolate the target, remove small noise errors, and human placement errors.
 
-We now can hunt for an analyze contours in the image at a higher level. The gear lift target consists of two pieces of retro-reflective tape seen below.
+We now can identify contours in our image, and analyze them at a more abstract level. The gear lift target consists of two pieces of retro-reflective tape seen below.
 
 ![Steamworks Gear Lift Target](SteamGearTarget.png)
+
+Each of the target's pieces should look roughly rectangular, and should roughly be of aspect ratio (width / height = 2/5). I say roughly for both due to distortions from the lens of the camera and due to the positioning of the robot.
+
+From a set of potential targets, we are looking for two that are about the same size, and about the correct distance apart given their heights (being further away will make them appear closer and smaller but the aspect ratio will remain the same.)
+
+It is possible that our program finds more than one target. In this case, we would need to be able to rank each potential full target and pick one to treat as a real target.
+
+We will send the target that we find over UDP broadcast to the roboRIO, which will use this data along with data from other sensors to determine how to move the robot.
+
+Data to broadcast:
+* X, Y position of target
+* Size of target in height and Width.
+* Possibly; probability of being correct.
+
 
 ## Robot motion
 
