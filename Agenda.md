@@ -10,7 +10,6 @@
 * prototype winch
 * post updated image and text descriptions to wiki or slack
 
-
 * Which drive train size are we doing?
 * Order 2 talon motor controllers
 * Inquire if Fabville will let us cut out a few gear game pieces out of wood
