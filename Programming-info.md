@@ -12,7 +12,7 @@ Driving while doing something else like moving arms
 	Term: Threads = two programs happening at the same time  
 		Can cause complicated issues. So probably don't use this. Also really difficult. Avoid this
 
-	Term: Commands: This is a friendly thing. Use these 
+	Term: Commands = This is a friendly thing. Use these 
 			
 Subsystems
 	Def: A java class 
