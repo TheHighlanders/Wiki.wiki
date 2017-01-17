@@ -1,5 +1,5 @@
 ## Proposed designs
-### Table of Contense
+### Table of Contents
 * [Brushes + escalator](#brushes--escalator)
 
 
