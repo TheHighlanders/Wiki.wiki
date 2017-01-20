@@ -44,6 +44,12 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
     * Work with David to make this easy to read and use for debugging; not a muddied mess.
 * Use results from TestCode/AutoGearDelivery and improvements to update the package in the robot code
 
+### Daniel
+* TestCode/AutoGearDeliver
+    * Work with David to make this easy to read and use for debugging; not a muddied mess.
+* Draw and record contours + other visual aids as we auto deliver gears
+    * To show Axis what we are doing with their cameras. Thanks Axis!
+* Possibly overlay a video feed at the driver station with visual aids to help the driver line up the gears for the lift if they need to manually deliver them
 
 ### un-assigned projects/ tasks OR needs more electronics that we don't have.
 
@@ -55,11 +61,6 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 * Implement an acceleration limit on the robot to reduce brownouts.
     * Will be done using a voltage ramp on CAN Talon
     * Possibly also use a current limit?
-
-* Draw and record contours + other visual aids as we auto deliver gears
-    * To show Axis what we are doing with their cameras. Thanks Axis!
-* Possibly overlay a video feed at the driver station with visual aids to help the driver line up the gears for the lift if they need to manually deliver them
-
 
 ### Archive
 
