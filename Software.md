@@ -34,9 +34,6 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 * Possibly use Tableau
 
 #### Baxter
-* for initialROBOT merge CompetitionReady into dataLoggerDavid, confirm still works, merge CompetitionReady again into dataLoggerDavid if changes occurred jump back to the testing, else merge dataLoggerDavid into CompetitionReady
-    * have the main contributor of the Data Logger help test (David)
-
 * init RustyComms.  *Do the previous step first*
     * make a new drivetrain
     * port dataLogger
