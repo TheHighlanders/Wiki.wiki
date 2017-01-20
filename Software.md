@@ -69,6 +69,8 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 
 * Possibly use Tableau
 
+* Add queueing support for state messages so that we don't miss any
+
 
 ### Archive
 
