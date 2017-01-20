@@ -36,7 +36,6 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 #### Baxter
 * init RustyComms.  *Do the previous step first*
     * make a new drivetrain
-    * port dataLogger
     * migrate AutoGearDelivery
 * TestCode/AutoGearDeliver
     * Work with David to make this easy to read and use for debugging; not a muddied mess.
