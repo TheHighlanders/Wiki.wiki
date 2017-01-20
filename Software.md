@@ -47,7 +47,10 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 
 ### un-assigned projects/ tasks OR needs more electronics that we don't have.
 
-
+* Intentionally create a CTREE CAN timeout exception (name not exactly correct), and then attempt to prevent it.
+    * Before doing the below, ask our safety captain if this is safe.
+    * maybe this is because a wire is loose; to test, unplug the PDP from CAN while robot is on?
+    
 * implement updating of data logger state throughout the rest of the robot code (1 liners everywhere)
 * Implement an acceleration limit on the robot to reduce brownouts.
     * Will be done using a voltage ramp on CAN Talon
