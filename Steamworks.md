@@ -40,5 +40,6 @@ The following are our list of each of the possible actions we could do, and how 
 - [Autonomous deliver gears](SteamGearAutoDeliver)
 - [Autonomous pickup gears](SteamGearAutoPickup)
 
+## Other
 
 * [Pneumatic System](https://docs.google.com/spreadsheets/d/1SNN50ejv_rfWxhD4JKFDDHNzHQiOoT6ZQXHo6AcFbFE/edit#gid=0)
