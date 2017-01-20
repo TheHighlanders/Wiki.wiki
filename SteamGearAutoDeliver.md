@@ -1,6 +1,6 @@
 Gear delivery can be broken down into two steps;
-* [Target identification](#target-detection)
-* [Robot motion](#robot-motion)
+* [Target identification // This is working reliably! 3/4 done](#target-detection)
+* [Robot motion // 1/3 done](#robot-motion)
 
 
 
