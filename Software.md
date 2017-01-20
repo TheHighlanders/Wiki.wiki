@@ -65,6 +65,8 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
     
 * implement updating of data logger state throughout the rest of the robot code (1 liners everywhere)
 
+* Interpret logged data and convert to images for analysis
+
 
 ### Archive
 
