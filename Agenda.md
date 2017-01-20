@@ -5,7 +5,7 @@
 * [Computer Vision! --  Software](Software)
 
 - - -
-
+* [See Software ToDo](software#to-do)
 * prototype winch 
 * post updated image and text descriptions to wiki or slack
 * Inquire if Fabville will let us cut out a few gear game pieces out of wood
