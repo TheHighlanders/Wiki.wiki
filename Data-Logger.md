@@ -1,18 +1,15 @@
 # Data Logger
+This project is currently fairly stable but it's functionality needs to be implemented throughout the code.
+
 See [below](#why-we-need-it) for details about why we need this and other archived writing
 ### To-Do:
 
-* Log events
-    * Add a method for the DataCollator class which collects a queue of events that need to be logged at the next available logging slot. 
-        * Ex. init, auto, tele, disabled, enabled, beginning and ends of each command and command group.
+* Implement logging of events; it works!
 * Log error messages
     * Add support for logging Error messages to the data logger where the messages go to a separate file from the main datum
 * Log all metadata from any vision software we write.
-    * Does this need a separate file?
+    * Will be logged to a separate file; UDP broadcast as well
 
-* improve RoboRIO code efficiency for the logger. // needs research
-
-Java is a garbage collected language. Our data logger currently generates a String object for each of the rows we log (probably will run at about 10-20Hz). The roboRIO may have to run full garbage collections which would cause our robot to pause for a period of time. We should research how to benchmark how long the garbage collector is running, and then do a benchmark to determine if we need to switch to primitives away from String objects.
 
 
 ### Overview of framework
