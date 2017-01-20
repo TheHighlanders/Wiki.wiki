@@ -67,6 +67,8 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 
 * Interpret logged data and convert to images for analysis
 
+* Possibly use Tableau
+
 
 ### Archive
 
