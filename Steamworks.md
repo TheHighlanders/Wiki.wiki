@@ -34,7 +34,7 @@ The following are our list of each of the possible actions we could do, and how 
 * [Deliver gears to ship](SteamGearDeposition)
 * [Climb rope](SteamRopeClimber)
 
-## Software
+## [Software](software)
 
 - [Data Logger](Data Logger)
 - [Autonomous deliver gears](SteamGearAutoDeliver)
