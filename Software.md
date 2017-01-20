@@ -22,6 +22,28 @@ To log details about the robot throughout matches to help diagnose issues.
 If our team decides to enable our robot to pick gears up off the floor, this could help us improve the efficiency of our robot's cycles -- the time it takes to get a gear and deliver it.
 
 ## To Do
+### Agenda for next meeting and beyond 
+#### Adriana 
+
+* Confirm that Adriana's python opencv vision code has the right capHeight and capWidth; Probable that cap.get(3) and cap.get(4) are backwards. Observed >1 values from UDP packets recorded from WireShark
+* outline the identified target
+    * draw a rectangle around each bounding rectangle (cntA and cntB)
+    * draw a circle at the calculated position of the lift pin
+* experimentally determine what the threshold for the target should be to minimize false positives.
+* setup Jetson tx1 with python opencv  (investigate CUDA core acceleration in python?) if too slow, install opencv c++ and port python code to c++
+
+#### Baxter
+
+* init RustyComms! 
+    * make a new drivetrain
+    * port dataLogger
+    * migrate AutoGearDelivery
+* TestCode/AutoGearDeliver
+    * Work with David to make this easy to read and use for debugging; not a muddied mess.
+* Use results from TestCode/AutoGearDelivery and improvements to update the package in the robot code
+
+
+### un-assigned projects/ tasks OR needs more electronics that we don't have.
 
 * Implement an acceleration limit on the robot to reduce brownouts.
     * Will be done using a voltage ramp on CAN Talon
@@ -30,7 +52,6 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 * Draw and record contours + other visual aids as we auto deliver gears
     * To show Axis what we are doing with their cameras. Thanks Axis!
 * Possibly overlay a video feed at the driver station with visual aids to help the driver line up the gears for the lift if they need to manually deliver them
-
 
 
 ### Archive
