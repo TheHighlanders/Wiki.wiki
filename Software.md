@@ -31,6 +31,7 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
     * draw a circle at the calculated position of the lift pin
 * experimentally determine what the threshold for the target should be to minimize false positives.
 * setup Jetson tx1 with python opencv  (investigate CUDA core acceleration in python?) if too slow, install opencv c++ and port python code to c++
+* Possibly use Tableau
 
 #### Baxter
 * for initialROBOT merge CompetitionReady into dataLoggerDavid, confirm still works, merge CompetitionReady again into dataLoggerDavid if changes occurred jump back to the testing, else merge dataLoggerDavid into CompetitionReady
@@ -66,8 +67,6 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 * implement updating of data logger state throughout the rest of the robot code (1 liners everywhere)
 
 * Interpret logged data and convert to images for analysis
-
-* Possibly use Tableau
 
 * Add queueing support for state messages so that we don't miss any
 
