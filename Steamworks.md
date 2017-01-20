@@ -5,12 +5,12 @@ The following are our list of each of the possible actions we could do, and how 
 |Task|Rating|
 |:--|:--|
 |Climb Rope| 1|
-| Pickup gears off ground| 1|
-|Autonomously pickup up gears off ground| 2|
 |Place gears on ship| 1|
 |Autonomously place gears on ship|1|
-|Fuel in high goal| 5|
+| Pickup gears off ground| 3|
 |Fuel in low goal |3|
+|Autonomously pickup up gears off ground| 4|
+|Fuel in high goal| 5|
 |Robot can play defensive| 5 |
 
 ### Auto phase actions
