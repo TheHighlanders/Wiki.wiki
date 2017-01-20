@@ -33,8 +33,9 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 * setup Jetson tx1 with python opencv  (investigate CUDA core acceleration in python?) if too slow, install opencv c++ and port python code to c++
 
 #### Baxter
+* for initialROBOT merge CompetitionReady into dataLoggerDavid, confirm still works, merge CompetitionReady again into dataLoggerDavid if changes occurred jump back to the testing, else merge dataLoggerDavid into CompetitionReady
 
-* init RustyComms! 
+* init RustyComms.  *Do the previous step first*
     * make a new drivetrain
     * port dataLogger
     * migrate AutoGearDelivery
@@ -45,6 +46,8 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 
 ### un-assigned projects/ tasks OR needs more electronics that we don't have.
 
+
+* implement updating of data logger state throughout the rest of the robot code (1 liners everywhere)
 * Implement an acceleration limit on the robot to reduce brownouts.
     * Will be done using a voltage ramp on CAN Talon
     * Possibly also use a current limit?
