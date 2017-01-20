@@ -24,9 +24,12 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 ## To Do
 
 * Implement an acceleration limit on the robot to reduce brownouts.
-This can be done by voltage ramping using the Talon motor controllers, or possibly in software by storing past values for Drivetrain.driveLR() and limiting the output values of the left and right motors to not exceed a parabolic curve.
-* Draw and record contours + other visual aids as we auto deliver gears for videos?
-   * voice over with, "target acquired", and other video game / movie words?
+    * Will be done using a voltage ramp on CAN Talon
+    * Possibly also use a current limit?
+
+* Draw and record contours + other visual aids as we auto deliver gears
+    * To show Axis what we are doing with their cameras. Thanks Axis!
+* Possibly overlay a video feed at the driver station with visual aids to help the driver line up the gears for the lift if they need to manually deliver them
 
 
 
