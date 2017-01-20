@@ -17,7 +17,7 @@ The following are our list of each of the possible actions we could do, and how 
 * Deliver gear to ship for 60 pts.
     * Cross baseline and hunt for a gear to pickup
     * drive toward dock to receive another gear at beginning of TeleOp
-* If another member of our alliance is also delivering a gear, we can take another docking port
+* If another member of our alliance is also delivering a gear, we can take another docking port but will not receive a second set of 60 points unless we can get a 3rd gear as an alliance.
     * Cross baseline and hunt for a gear to pickup
     * drive toward dock to receive another gear at beginning of TeleOp
 
