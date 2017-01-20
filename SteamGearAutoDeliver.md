@@ -23,6 +23,8 @@ It is possible that our program finds more than one target. In this case, we wou
 We will send the target that we find over UDP broadcast to the roboRIO, which will use this data along with data from other sensors to determine how to move the robot.
 
 Data to broadcast:
+All values should be from 0 to 1 where for position, 0,0 is upper left. this will ensure that changes to the camera stream size will not effect the motion software unless we also change the camera.
+
 * X, Y position of target
 * Size of target in height and Width.
 * Possibly; probability of being correct.
