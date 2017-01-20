@@ -71,6 +71,12 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 
 * Add queueing support for state messages so that we don't miss any
 
+* Test DriveTimeCmdDavid and merge into CompetitionReady when it works
+
+* Set up Raspberry Pi to auto start/stop data logging at beginning/end of matches
+
+* Set 3-slider to be a gain on the sensitivity of the joystick
+
 
 ### Archive
 
