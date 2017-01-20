@@ -2,10 +2,10 @@
 This page details our software both as an archive of past years, and as a set of projects for the current year.
 
 ## TOC
-* [Tutorials](#Tutorials)
-* [Current Projects](#Current Projects)
-* [To Do](#To Do)
-* [Archive](#Archive)
+* [Tutorials](#tutorials)
+* [Current Projects](#current-projects)
+* [To Do](#to-do)
+* [Archive](#archive)
 
 ### [Tutorials](softwaretutorials)
 Tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
