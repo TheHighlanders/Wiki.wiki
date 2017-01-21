@@ -25,7 +25,7 @@ If our team decides to enable our robot to pick gears up off the floor, this cou
 ### Agenda for next meeting and beyond 
 #### Adriana 
 
-* Confirm that Adriana's python opencv vision code has the right capHeight and capWidth; Probable that cap.get(3) and cap.get(4) are backwards. Observed >1 values from UDP packets recorded from WireShark
+
 * outline the identified target
     * draw a rectangle around each bounding rectangle (cntA and cntB)
     * draw a circle at the calculated position of the lift pin
