@@ -1,18 +1,10 @@
 # The Agenda for next week's introduction meeting
 
-## Beginning meeting
-* [Steamworks landing page](Steamworks)
-* [Computer Vision! --  Software](Software)
+## Beginning meeting. 
 
+See our todo page on the side bar. 
 - - -
 * [See Software ToDo](software#to-do)
-* prototype winch 
-* post updated image and text descriptions to wiki or slack
-* Inquire if Fabville will let us cut out a few gear game pieces out of wood
-* update designs for [rope climber](SteamRopeClimber)
-* update designs for [gear deposition](SteamGearDeposition) (loading onto elevator)
-* update designs for [gear intake](SteamGearIntake)  (floor and loading zones)
-
 
 ## Misc.
 * Assemble the drive base
