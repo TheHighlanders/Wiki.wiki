@@ -1,6 +1,8 @@
 ## Overall Strategy
 
-The following are our list of each of the possible actions we could do, and how important it is to us that our robot is able to do them. 1 means must have; 5 means we don't need:
+The following are our list of each of the possible actions we could do, and how important it is to us that our robot is able to do them. 
+
+1 means must have; 5 means we don't need:
 
 |Task|Rating|
 |:--|:--|
