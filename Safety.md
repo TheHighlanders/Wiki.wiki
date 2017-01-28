@@ -5,12 +5,20 @@
 
 Location of PPE (Personal Protective Equipment)
 
-* Safety glasses: (Will be added later) 
+* Safety glasses: In a box. Usually on the black cart 
 
 
 ## Safety during competition 
 
-### Team 
+### Pit Station Safety 
+
+Keep the pit clean
+
+* Make sure the floor in your pit is clean
+* Use proper tool storage 
+* Take care of your batteries and battery chargers 
+* Clean storage of personal belongings and equipment  
+
 
 Safety glasses and closed toed shoes are required at competitions.  
 
