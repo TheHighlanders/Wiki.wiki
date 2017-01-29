@@ -32,14 +32,14 @@ If the battery does leak...(add later)
 
 ### Robot 
 
-** Build Season **
+**Build Season**
 
 Do not do anything to the robot that might break it, such as removing pieces without approval, or sitting on it.
 If you notice that there are broken pieces on the robot, tell someone. 
 Do not drive the robot without permission. 
 When lifting robot, make sure that it is off. Also when lifting the robot, lift with your legs, not your back.
 
-** Competition **
+**Competition**
  
 Before moving your robot, make sure it is stable on the cart. Always have another person to help you transport your robot. When transporting your robot to the playing field or to your pit, politely tell pedestrians that you are moving your robot. When lifting robot, make sure that it is off. Also when lifting the robot, lift with your legs, not your back.
 
