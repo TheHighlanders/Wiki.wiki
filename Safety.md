@@ -5,14 +5,16 @@ Here is a summary of how to stay safe during the build season and competition. I
 ### Tools
 If you realize that a tool is broken or unsafe, please tell the safety captain or a mentor. Don't use it. 
 
-Proper tool storage. 
+**Proper tool storage** 
+
 Sharp tools: Make sure you cover them when putting them away. Do not leave sharp uncovered tools out in the open. 
 
 Heat tools: After using a heat tool, make sure to turn it off and put it away after it has cooled off. 
 
 Power tools: Provide safety guards for power tools where required. 
 
-Using tools
+**Using tools**
+
 Always use the correct tool for the correct job. Example: Do not use a wrench for a hammer or a screwdriver as a chisel.
 
 Sharp tools: When using sharp tools direct your cutting strokes away from your hand and body and be
@@ -31,17 +33,20 @@ If the battery does leak...(add later)
 ### Robot 
 
 ** Build Season **
+
 Do not do anything to the robot that might break it, such as removing pieces without approval, or sitting on it.
 If you notice that there are broken pieces on the robot, tell someone. 
 Do not drive the robot without permission. 
 When lifting robot, make sure that it is off. Also when lifting the robot, lift with your legs, not your back.
 
-** Competition ** 
+** Competition **
+ 
 Before moving your robot, make sure it is stable on the cart. Always have another person to help you transport your robot. When transporting your robot to the playing field or to your pit, politely tell pedestrians that you are moving your robot. When lifting robot, make sure that it is off. Also when lifting the robot, lift with your legs, not your back.
 
 Wireless robot control is only allowed on the field or practice field. Robots have to be operated by tether when outside the two fields.
 
-Robot Cart
+**Robot Cart**
+
 Do not add music or other sound devices to the cart. 
 To avoid losing your cart, put your team number on it in a visible spot.
 Make sure it will not roll away or cause any harm to other robots or people.
