@@ -1,42 +1,16 @@
-New things
-	New imaging tools
-	Robot simulator
- 
-	
-Programming
-Document online that shows you about the logs, like how to read them.  
-Things are Command based.
-Also nothing is timed. Don't use time. Everything is distanced based.
-	
-Driving while doing something else like moving arms
-	Term: Threads = two programs happening at the same time  
-		Can cause complicated issues. So probably don't use this. Also really difficult. Avoid this
+## Programming
+Document online that shows you about the logs, and how to understand them.  
+When programming, things are Command based.Everything is distanced based.
 
-	Term: Commands = This is a friendly thing. Use these 
+Threads are when two programs are happening at the same time, like driving while moving arms. Threads can cause complicated issues, so avoid using threads. Use commands instead of threads. They are easier.
 			
-Subsystems
-	Def: A java class 
-	Choose independently controllable mechanisms on your robot. 
-			Example: Moving arm 
-	Term: Parallel execution			
-	
-FRC Robot builder
-Every helpful. 
-Google FRC Robot builder and there is a lot of information about it.  
-Visually  shows commands. It's click and drag. 
-		*"Basically a case tool" 
-		* Makes the skeleton (?)
-	Helpful in the sense that you don't need the robot to be 100% finished and you can still program.  
-
-	Prints out wiring table. Helps with making sure that wiring matches program.
-	Generates Java and C++ 
-		 Works with eclipse
-	(?) smart dash board. You can controls things on the robot such as arms with the smart dash board. You can test your robot without having to write test code	
-		use test mode.
-		Smart Dash board has buttons where you can control the robot. 
-Auto groups things into subsystems
-Operator interface
-		Adds controller and buttons
-	
+Subsystems are a java class.
+Choose independently controllable mechanisms on your robot an example is moving an arm 
+Term:Parallel execution			
 CAN ID are given their ID. 
 PID: Use to control motors with sensors. 
+	
+### FRC Robot builder 
+Robot builder visually shows commands. You click and drag commands into place. It is helpful in the sense that you don't need the robot to be 100% finished and you can still program. Robot builder also creates a wiring table. This helps make sure that the wiring matches the code. It generates in Java and C++, works with Eclipse and has a smart dash board. Robot builder also auto groups code into subsystems.
+
+On the smart dash board, you can control pieces of the robot such as arms. You can controls things on the robot such as arms with the smart dash board. You can test your robot without having to write test code.
