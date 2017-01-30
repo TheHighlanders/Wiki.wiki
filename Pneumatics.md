@@ -6,7 +6,9 @@ They are the easiest way to add motion; huge difference maker between teams who 
 **Three components:**
 
 Storage
+
 Solenoids - controls
+
 Actuators - do work
 
 **Full system**
@@ -32,6 +34,7 @@ These specs must be followed, whether the compressor is on-board or off
 
 2011-13 KOP
    -Viair Compressor
+
    -VIAIR 00090
 
 **High pressure and storage**
