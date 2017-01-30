@@ -36,8 +36,8 @@
 
 **Tips: Lights are your friend, know what they indicate**
 
-     Voltmeters to check input or output voltages to check if components are getting   proper power
-     Follow the manual (Really, follow it)
+     Voltmeters to check input or output voltages to check if components are getting 
+     proper power. Follow the manual (Really, follow it)
      Wiring habits are really good in the long run, although they may seem tedious
 	
 
