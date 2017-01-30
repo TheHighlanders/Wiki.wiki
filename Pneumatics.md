@@ -23,16 +23,21 @@ Everything to run pneumatics system is here except for wires to control it good 
 All air used comes from a compressor
 A compressor can be either on board or off the robot
 Any compressor can be used as long as it meets these specs:
+
       -Nominal 12V
+
       -1.05 cam (cfm metric for how much air can be pushed through at a certain time)
+
 These specs must be followed, whether the compressor is on-board or off
 	
 **Potential options for a compressor**
 
 2010 KOP and Earlier
+
    -Thomas Compressor
 
 2011-13 KOP
+
    -Viair Compressor
 
    -VIAIR 00090
@@ -83,9 +88,13 @@ Make sure to plan ahead
 	
 Bimba gives teams 3 free cylinders 
 Things to consider when selecting a cylinder
+
     Force required
+
     Distance device needs to be moved
+
     Space available
+
 Bent cylinders are essentially useless
 One directional; follow the air flow
 Slightest bend or scratch can affect how air goes into the cylinder
