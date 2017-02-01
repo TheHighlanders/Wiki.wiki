@@ -1,6 +1,6 @@
 ## SolidWorks tutorials
 
-Anyone interested in doing CAD in SolidWorks should start with the SolidWorks tutorials. You can find them in the Help menu. 
+Anyone interested in doing CAD in SolidWorks should start with the SolidWorks tutorials. You can find them in Help->Tutorials. 
 
 Before you try to do anything complete the following foundational tutorials:
 * Getting Started
