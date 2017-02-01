@@ -1,14 +1,14 @@
 ## SolidWorks tutorials
 
-Anyone interested in doing CAD in SolidWorks should start with the SolidWorks tutorials. You can find them in the program in Help->Tutorials. 
+Anyone interested in doing CAD in SolidWorks should start with the SolidWorks tutorials. You can find them in the Help menu. 
 
-For designing parts the robot, complete the following:
+Before you try to do anything complete the following foundational tutorials:
 * Getting Started
     * Lesson 1: Parts
     * Lesson 2: Assemblies
     * Lesson 3: Drawings
 
-These are optional, but useful:
+These are optional, but useful for FIRST robot design:
 * Basic Techniques
     * Pattern Features
     * Toolbox
