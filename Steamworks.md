@@ -1,12 +1,14 @@
-# To Do Prior to March 10th
+# To Do Prior to March 10th ordered most important to least important
 * Finish this list
-* Battery Cart
 * Driver Station Board
-* Robot Reveal Video
+* Battery Cart
+* Confirm Auto driving distances
+* Determine positioning space for rope climber and test it
+* Laser Cut Gear Key Chains
 * T Shirts
 * Team standard
-* Laser Cut Gear Key Chains
-* 
+* Robot Reveal Video
+
 
 # To Do in general
 * Update wiki from the lapse during build season
@@ -25,9 +27,9 @@ The following are our list of each of the possible actions we could do, and how 
 |Climb Rope| 1|
 |Place gears on ship| 1|
 |Autonomously place gears on ship|1|
-| Pickup gears off ground| 3|
-|Fuel in low goal |3|
-|Autonomously pickup up gears off ground| 4|
+| Pickup gears off ground| 5|
+|Fuel in low goal |5|
+|Autonomously pickup up gears off ground| 5|
 |Fuel in high goal| 5|
 |Robot can play defensive| 5 |
 
