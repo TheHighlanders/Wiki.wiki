@@ -1,3 +1,19 @@
+# To Do Prior to March 10th
+* Finish this list
+* Battery Cart
+* Driver Station Board
+* Robot Reveal Video
+* T Shirts
+* Team standard
+* Laser Cut Gear Key Chains
+* 
+
+# To Do in general
+* Update wiki from the lapse during build season
+* Plan our collaboration with SpacePark.
+* 
+
+
 ## Overall Strategy
 
 The following are our list of each of the possible actions we could do, and how important it is to us that our robot is able to do them. 
