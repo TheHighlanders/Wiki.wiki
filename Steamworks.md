@@ -1,5 +1,5 @@
 # To Do Prior to March 10th ordered most important to least important
-* Finish this list
+* Bumpers
 * Driver Station Board
 * Battery Cart
 * Confirm Auto driving distances
