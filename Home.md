@@ -15,7 +15,8 @@ This is a space to help facilitate our collaboration.
 
 
 ### [Steamworks!](Steamworks)
-The home page for our Steamworks build season
+The home page for our Steamworks season
+
 
 ### [Safety](Safety)
 Rules and regulations regarding safety
