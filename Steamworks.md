@@ -1,13 +1,16 @@
 # To Do Prior to March 10th ordered most important to least important
+
 * Bumpers
+* Scouting Google Form + Paper form
 * Driver Station Board
-* Battery Cart
 * Confirm Auto driving distances
 * Determine positioning space for rope climber and test it
 * Laser Cut Gear Key Chains
+* Battery Cart
 * T Shirts
 * Team standard
 * Robot Reveal Video
+
 
 
 # To Do in general
