@@ -1,10 +1,17 @@
 # To Do Prior to March 10th ordered most important to least important
 
+## Essential
+
 * Bumpers
 * Scouting Google Form + Paper form
 * Driver Station Board
 * Confirm Auto driving distances
 * Determine positioning space for rope climber and test it
+* Testing Climbing start to finish 
+* Testing gear delivery
+
+## Not essential
+
 * Laser Cut Gear Key Chains
 * Battery Cart
 * T Shirts
