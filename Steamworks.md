@@ -5,14 +5,20 @@
 * Bumpers
 * Scouting Google Form + Paper form
 * Driver Station Board
+* Cost Accounting Worksheet
+* Cut out and tie climbing ropes
 * Determine positioning space for rope climber and test it
 * Testing Climbing start to finish 
 * Testing gear delivery
 * Confirm Auto driving distances
 
 ## First 2 hr block
+* Ensure robot batteries are charged
+* Fit the bumpers
 * tele-op practice gear start to finish
-* climbing start to finish
+* tele-op climbing start to finish
+* Auton debugging (time permitting)
+* Drive practice (time permitting)
 
 
 ## Not essential
@@ -23,6 +29,20 @@
 * Team standard
 * Robot Reveal Video
 
+# Tasks for pit reps (Owen, David M., Gabe)
+* Talk to other team's scouting teams
+* Talk to judges
+* Fix software bugs
+* Fix mechanical things that break
+* Manage Batteries - keep them charged
+
+# Talking Points for Judges
+* SpacePark Collaboration
+* FLL
+* Passive Gear collector
+* Autonomous Gear delivery via vision control
+* Climbing rope acquisition 
+* Diverse team background
 
 
 # To Do in general
