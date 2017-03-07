@@ -5,10 +5,10 @@
 * Bumpers
 * Scouting Google Form + Paper form
 * Driver Station Board
-* Confirm Auto driving distances
 * Determine positioning space for rope climber and test it
 * Testing Climbing start to finish 
 * Testing gear delivery
+* Confirm Auto driving distances
 
 ## Not essential
 
