@@ -2,23 +2,23 @@
 
 ## Essential
 
-* Bumpers
-* Scouting Google Form + Paper form
-* Driver Station Board
-* Cost Accounting Worksheet
-* Cut out and tie climbing ropes
-* Determine positioning space for rope climber and test it
-* Testing Climbing start to finish 
-* Testing gear delivery
-* Confirm Auto driving distances
+* Bumpers (Jhemmyson)
+* Scouting Google Form + Paper form (Unknown)
+* Driver Station Board (Owen)
+* Cost Accounting Worksheet (Adriana)
+* Cut out and tie climbing ropes (Unknown)
+* Determine positioning space for rope climber and test it (Unknown)
+* Testing Climbing start to finish (Gabe)
+* Testing gear delivery (Gabe)
+* Confirm Auto driving distances (David M with anyone who knows trig)
 
 ## First 2 hr block
-* Ensure robot batteries are charged
-* Fit the bumpers
-* tele-op practice gear start to finish
-* tele-op climbing start to finish
-* Auton debugging (time permitting)
-* Drive practice (time permitting)
+* Ensure robot batteries are charged (Mr. Petriv)
+* Fit the bumpers (Jhemmyson)
+* tele-op practice gear start to finish (Gabe)
+* tele-op climbing start to finish (Gabe)
+* Auton debugging (time permitting) (Gabe)
+* Drive practice (time permitting) (Gabe)
 
 
 ## Not essential
