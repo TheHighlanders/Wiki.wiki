@@ -10,6 +10,11 @@
 * Testing gear delivery
 * Confirm Auto driving distances
 
+## First 2 hr block
+* tele-op practice gear start to finish
+* climbing start to finish
+
+
 ## Not essential
 
 * Laser Cut Gear Key Chains
