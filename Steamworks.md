@@ -49,9 +49,17 @@
 # Bring to events // add to me!
 ### Mechanical
 * [ ] 5 Batteries
-* [ ]  2 Makita 18v Impact Drivers
+* [ ] 2 Makita 18v Impact Drivers
 * [ ] 2 Makita 18v Cordless Drills
-
+* [ ] Dual lock 
+* [ ] Clamps
+* [ ] 2 sets of philips and flat head screwdrivers
+* [ ] PLywood
+* [ ] Black tool set
+* [ ] Dremel
+* [ ] Heat GUn
+* [ ] Bench Vice
+* [ ] Taps (Ask Owen for Location)
 
 ### Admin 
 * [ ] **Tag And Bag Fourm**
@@ -62,11 +70,17 @@
 ### Electrical
 * [ ] Soldering iron station
 * [ ] Axis m1054 camera
-
+* [ ] Ethernet cables
+* [ ] Ethernet cable making kit
+* [ ] Power Strips
+* [ ] 3 Port charger, 1 port charger
+* [ ] 4 18v Makita batteries
+* [ ] 2 Makita 18v Chargers
 
 ### Drive Team  
 * [ ] Driver Station
 * [ ] Driver Laptops
+* [ ] Robot Cart
 
 ### Community Outreach 
 * [ ] Camera
@@ -74,28 +88,19 @@
 
 
 
-* [ ] 3 Port charger, 1 port charger
-
-* [ ]  4 18v Makita batteries
-* [ ]  2 Makita 18v Chargers
-* [ ]  2 Deburrers
-* [ ]  2 sets of philips and flat head screwdrivers
-* [ ]  2 sets of allen wreches
-* [ ]  4 80/20 T-Handle wrenches
+* [ ] 2 Deburrers
+* [ ] 2 sets of allen wreches
+* [ ] 4 80/20 T-Handle wrenches
 * [ ] Set of T-Hnadle allen wrennches
 * [ ] 2 automatic center punches
 * [ ] Ryobi batteries and chargers
 * [ ] Ryobi Jigsaw and Circular Saw
-* [ ] Robot Cart
 * [ ] Movers Dolly
-* [ ] PLywood
 * [ ] 80/20 Stock
 * [ ] All yellow/black organizer bins
 * [ ] All yellow and grey totes
 * [ ] Dry Saw
-* [ ] Power Strips
 * [ ] Gear
-* [ ] Black tool set
 * [ ] Hearing Protection
 * [ ] Battery Clean Up Supplies
 * [ ] Spare Gear Handler Assembly
@@ -103,14 +108,7 @@
 * [ ] Broom
 * [ ] Vacuum
 * [ ] All white cardboard bins
-* [ ] Ethernet cables
-* [ ] Ethernet cable making kit
-* [ ] Dremel
-* [ ] Heat GUn
 * [ ] Movels Dolly
-* [ ] Clamps
-* [ ] Bench Vice
-* [ ] Taps (Ask Owen for Location)
 * [ ] Steadicam
 
 
