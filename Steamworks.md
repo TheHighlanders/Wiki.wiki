@@ -57,7 +57,15 @@
 * [ ]  2 Makita 18v Chargers
 * [ ]  2 Deburrers
 * [ ]  2 sets of philips and flat head screwdrivers
-* [ ] 2 sets of 
+* [ ] 2 automatic center punches
+* [ ] Ryobi batteries and chargers
+* [ ] Ryobi Jigsaw and Circular Saw
+* [ ] Robot Cart
+* [ ] Movers Dolly
+* [ ] PLywood
+* [ ] 80/20 Stock
+* [ ] All yellow/black organizer bins
+* [ ] All yellow and grey totes
 
 # To Do in general
 * Update wiki from the lapse during build season
