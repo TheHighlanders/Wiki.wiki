@@ -5,6 +5,7 @@
 * Bumpers (Jhemmyson)
 * Scouting Google Form + Paper form (Adriana)
 * Driver Station Board (Owen)
+* Replace breaker box with one from David L. (David L.) 
 * Cost Accounting Worksheet (Adriana)
 * Cut out and tie climbing ropes (Unknown)
 * Determine positioning space for rope climber and test it (Unknown)
