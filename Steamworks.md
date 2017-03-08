@@ -3,7 +3,7 @@
 ## Essential
 
 * Bumpers (Jhemmyson)
-* Scouting Google Form + Paper form (Unknown)
+* Scouting Google Form + Paper form (Adriana)
 * Driver Station Board (Owen)
 * Cost Accounting Worksheet (Adriana)
 * Cut out and tie climbing ropes (Unknown)
