@@ -45,9 +45,9 @@
 * Diverse team background
 
 
-# Bring to events
-* 5 Batteries
-* 3 Port charger, 1 port charger
+# Bring to events // add to me!
+* [ ] 5 Batteries
+* [ ] 3 Port charger, 1 port charger
 * 2 Makita 18v Impact Drivers
 * 2 Makita 18v Cordless Drills
 * 4 18v Makita batteries
