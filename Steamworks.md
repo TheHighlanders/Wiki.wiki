@@ -93,6 +93,8 @@
 * [ ] Taps (Ask Owen for Location)
 * [ ] Camera
 * [ ] Steadicam
+* [x] Soldering iron station
+* [x] Axis m1054 camera
 
 
 
