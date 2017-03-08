@@ -60,6 +60,16 @@
 * [ ] Heat GUn
 * [ ] Bench Vice
 * [ ] Taps (Ask Owen for Location)
+* [ ] 2 sets of allen wreches
+* [ ] 4 80/20 T-Handle wrenches
+* [ ] Set of T-Hnadle allen wrennches
+* [ ] 2 Deburrers
+* [ ] Ryobi Jigsaw and Circular Saw
+* [ ] 80/20 Stock
+* [ ] Dry Saw
+* [ ] Spare Gear Handler Assembly
+* [ ] Movers Dolly
+* [ ] Movels Dolly
 
 ### Admin 
 * [ ] **Tag And Bag Fourm**
@@ -76,42 +86,30 @@
 * [ ] 3 Port charger, 1 port charger
 * [ ] 4 18v Makita batteries
 * [ ] 2 Makita 18v Chargers
+* [ ] 2 automatic center punches
+* [ ] Ryobi batteries and chargers
+* [ ] All yellow/black organizer bins
+* [ ] All yellow and grey totes
+* [ ] Compressed Air
+
 
 ### Drive Team  
 * [ ] Driver Station
 * [ ] Driver Laptops
 * [ ] Robot Cart
+* [ ] All white cardboard bins
+* [ ] Gear
 
 ### Community Outreach 
 * [ ] Camera
+* [ ] Steadicam
+* [ ] Go-Pro Camera 
 
-
-
-
-* [ ] 2 Deburrers
-* [ ] 2 sets of allen wreches
-* [ ] 4 80/20 T-Handle wrenches
-* [ ] Set of T-Hnadle allen wrennches
-* [ ] 2 automatic center punches
-* [ ] Ryobi batteries and chargers
-* [ ] Ryobi Jigsaw and Circular Saw
-* [ ] Movers Dolly
-* [ ] 80/20 Stock
-* [ ] All yellow/black organizer bins
-* [ ] All yellow and grey totes
-* [ ] Dry Saw
-* [ ] Gear
+### safety 
 * [ ] Hearing Protection
 * [ ] Battery Clean Up Supplies
-* [ ] Spare Gear Handler Assembly
-* [ ] Compressed Air
 * [ ] Broom
 * [ ] Vacuum
-* [ ] All white cardboard bins
-* [ ] Movels Dolly
-* [ ] Steadicam
-
-
 
 
 # To Do in general
