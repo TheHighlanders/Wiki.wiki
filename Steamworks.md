@@ -58,6 +58,9 @@
 * [ ]  2 Makita 18v Chargers
 * [ ]  2 Deburrers
 * [ ]  2 sets of philips and flat head screwdrivers
+* [ ]  2 sets of allen wreches
+* [ ]  4 80/20 T-Handle wrenches
+* [ ] Set of T-Hnadle allen wrennches
 * [ ] 2 automatic center punches
 * [ ] Ryobi batteries and chargers
 * [ ] Ryobi Jigsaw and Circular Saw
@@ -67,6 +70,31 @@
 * [ ] 80/20 Stock
 * [ ] All yellow/black organizer bins
 * [ ] All yellow and grey totes
+* [ ]  Dry Saw
+* [ ] Driver Station
+* [ ] Driver Laptops
+* [ ] Power Strips
+* [ ] Gear
+* [ ] Black tool set
+* [ ] Hearing Protection
+* [ ] Battery Clean Up Supplies
+* [ ] Spare Gear Handler Assembly
+* [ ] Compressed Air
+* [ ] Broom
+* [ ] Vacuum
+* [ ] All white cardboard bins
+* [ ] Ethernet cables
+* [ ] Ethernet cable making kit
+* [ ] Dremel
+* [ ] Heat GUn
+* [ ] Movels Dolly
+* [ ] Clamps
+* [ ] Bench Vice
+* [ ] Taps (Ask Owen for Location)
+* [ ] Camera
+* [ ] Steadicam
+
+
 
 # To Do in general
 * Update wiki from the lapse during build season
