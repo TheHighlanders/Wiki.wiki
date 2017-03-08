@@ -46,6 +46,9 @@
 
 
 # Bring to events // add to me!
+* [ ] **Tag And Bag Fourm**
+* [ ] Spare robot bag
+* [ ] Game manuals
 * [ ] 5 Batteries
 * [ ] 3 Port charger, 1 port charger
 * [ ]  2 Makita 18v Impact Drivers
