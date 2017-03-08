@@ -47,15 +47,36 @@
 
 
 # Bring to events // add to me!
+### Mechanical
+* [ ] 5 Batteries
+* [ ]  2 Makita 18v Impact Drivers
+* [ ] 2 Makita 18v Cordless Drills
+
+
+### Admin 
 * [ ] **Tag And Bag Fourm**
 * [ ] **Completed CAW**
 * [ ] Spare robot bag
 * [ ] Game manuals
-* [ ] 5 Batteries
+
+### Electrical
+* [ ] Soldering iron station
+* [ ] Axis m1054 camera
+
+
+### Drive Team  
+* [ ] Driver Station
+* [ ] Driver Laptops
+
+### Community Outreach 
+* [ ] Camera
+
+
+
+
 * [ ] 3 Port charger, 1 port charger
-* [ ]  2 Makita 18v Impact Drivers
-* [ ] 2 Makita 18v Cordless Drills
-* [ ] 4 18v Makita batteries
+
+* [ ]  4 18v Makita batteries
 * [ ]  2 Makita 18v Chargers
 * [ ]  2 Deburrers
 * [ ]  2 sets of philips and flat head screwdrivers
@@ -71,9 +92,7 @@
 * [ ] 80/20 Stock
 * [ ] All yellow/black organizer bins
 * [ ] All yellow and grey totes
-* [ ]  Dry Saw
-* [ ] Driver Station
-* [ ] Driver Laptops
+* [ ] Dry Saw
 * [ ] Power Strips
 * [ ] Gear
 * [ ] Black tool set
@@ -92,10 +111,8 @@
 * [ ] Clamps
 * [ ] Bench Vice
 * [ ] Taps (Ask Owen for Location)
-* [ ] Camera
 * [ ] Steadicam
-* [ ] Soldering iron station
-* [ ] Axis m1054 camera
+
 
 
 
