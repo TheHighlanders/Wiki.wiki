@@ -45,6 +45,17 @@
 * Diverse team background
 
 
+# Bring to events
+* 5 Batteries
+* 3 Port charger, 1 port charger
+* 2 Makita 18v Impact Drivers
+* 2 Makita 18v Cordless Drills
+* 4 18v Makita batteries
+* 2 Makita 18v Chargers
+* 2 Deburrers
+* 2 sets of philips and flat head screwdrivers
+* 2 sets of 
+
 # To Do in general
 * Update wiki from the lapse during build season
 * Plan our collaboration with SpacePark.
