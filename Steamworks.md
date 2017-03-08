@@ -47,6 +47,7 @@
 
 # Bring to events // add to me!
 * [ ] **Tag And Bag Fourm**
+* [ ] **Completed CAW**
 * [ ] Spare robot bag
 * [ ] Game manuals
 * [ ] 5 Batteries
