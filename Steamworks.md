@@ -69,7 +69,6 @@
 * [ ] Paper clips
 
 ### Mechanical
-* [ ] 5 Robot Batteries
 * [ ] 2 Makita 18v Impact Drivers
 * [ ] 2 Makita 18v Cordless Drills
 * [ ] Dual lock 
@@ -132,6 +131,10 @@
 * [ ] Robot Cart
 * [ ] All white cardboard bins
 * [ ] Yellow Gear
+* [ ] 5 Robot Batteries
+* [ ] 3 port robot battery charger
+* [ ] 1 port robot battery charger (one from 2016)
+* [ ] yellow cart for batteries
 
 ### Community Outreach 
 * [ ] Camera 'The dude'
