@@ -116,6 +116,11 @@
 * [ ] Extra Spark and Victor SP motor controllers
 * [ ] Electrical Tape
 * [ ] Extra ethernet switch (100Mb or better)
+* [ ] extra snap action breakers
+* [ ] extra fast burn auto fuses
+* [ ] stink wrap tubing
+* [ ] cable tie adhesive for organization
+
 
 
 
