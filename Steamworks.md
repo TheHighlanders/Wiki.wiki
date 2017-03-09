@@ -47,35 +47,44 @@
 
 
 # Bring to events // add to me!
+### Admin 
+* [ ] Tag And Bag Form
+* [ ] Completed CAW
+* [ ] Spare robot bag
+* [ ] Game manuals
+* [ ] Student School permission slips
+* [ ] Student FRC permission slips
+
 ### Mechanical
-* [ ] 5 Batteries
+* [ ] 5 Robot Batteries
 * [ ] 2 Makita 18v Impact Drivers
 * [ ] 2 Makita 18v Cordless Drills
 * [ ] Dual lock 
+* [ ] Tape // all of it.
 * [ ] Clamps
 * [ ] 2 sets of philips and flat head screwdrivers
 * [ ] PLywood
 * [ ] Black tool set
 * [ ] Dremel
-* [ ] Heat GUn
+* [ ] Heat Gun
 * [ ] Bench Vice
 * [ ] Taps (Ask Owen for Location)
 * [ ] 2 sets of allen wreches
 * [ ] 4 80/20 T-Handle wrenches
 * [ ] Set of T-Hnadle allen wrennches
 * [ ] 2 Deburrers
-* [ ] Ryobi Jigsaw and Circular Saw
+* [ ] 2 Ryobi 18v Battery Chargers
+* [ ] 2 Ryobi 18v Batteries
+* [ ] Ryobi Jigsaw
+* [ ] Ryobi Circular Saw
 * [ ] 80/20 Stock
 * [ ] Dry Saw
 * [ ] Spare Gear Handler Assembly
 * [ ] Movers Dolly
-* [ ] Movels Dolly
+* [ ] Extra Gear Boxes (Esp. Tough Boxes)
+* [ ] Zip Ties
 
-### Admin 
-* [ ] **Tag And Bag Fourm**
-* [ ] **Completed CAW**
-* [ ] Spare robot bag
-* [ ] Game manuals
+
 
 ### Electrical
 * [ ] Soldering iron station
@@ -91,6 +100,10 @@
 * [ ] All yellow/black organizer bins
 * [ ] All yellow and grey totes
 * [ ] Compressed Air
+* [ ] Extra CIM, BAG, Mini CIM, and throttle motors, 
+* [ ] Extra Spark and Victor SP motor controllers
+* [ ] Electrical Tape
+
 
 
 ### Drive Team  
@@ -101,15 +114,20 @@
 * [ ] Gear
 
 ### Community Outreach 
-* [ ] Camera
+* [ ] Camera 'The dude'
+* [ ] Zoom H4 audio Recorder + charger
+* [ ] Camera Charger
+* [ ] Rebel t5
 * [ ] Steadicam
 * [ ] Go-Pro Camera 
 
 ### safety 
 * [ ] Hearing Protection
-* [ ] Battery Clean Up Supplies
+* [ ] Safety Glasses
+* [ ] Battery Clean Up Kit Supplies
 * [ ] Broom
-* [ ] Vacuum
+* [ ] Vacuum (Ryobi, shop vac?)
+* [ ] SDS in Binder
 
 
 # To Do in general
