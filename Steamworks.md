@@ -120,8 +120,10 @@
 
 
 ### Drive Team  
-* [ ] Driver Station
-* [ ] Driver Laptops
+* [ ] Driver Station Board
+* [ ] Driver Station Thinkpad laptop + charger
+* [ ] Vision Dell Laptop + charger
+* [ ] Second battery + charger Vision laptop
 * [ ] Robot Cart
 * [ ] All white cardboard bins
 * [ ] Yellow Gear
@@ -130,10 +132,18 @@
 * [ ] Camera 'The dude'
 * [ ] Zoom H4 audio Recorder + charger
 * [ ] Camera Charger
-* [ ] Rebel t5
-* [ ] Steadicam
-* [ ] Go-Pro Camera 
-* [ ] Hand out gear keychains.
+* [ ] Steadicam // Mr. Moriarty
+* [ ] Go-Pro Camera  // Mr. Moriarty
+* [ ] Hand out gear keychains. 
+* [ ] Rebel t5 (2 x?) // Mr. Moriarty
+
+#### David
+* [ ] 18 - 55mm is STM
+* [ ] 55 - 250mm is ii
+* [ ] 50mm f1.8 STM
+* [ ] Rebel t5i
+* [ ] 3 Batteries + SD card
+
 
 
 
