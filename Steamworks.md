@@ -47,6 +47,16 @@
 
 
 # Bring to events // add to me!
+
+### Safety 
+* [ ] Hearing Protection
+* [ ] Safety Glasses
+* [ ] Battery Clean Up Kit Supplies
+* [ ] Broom
+* [ ] Vacuum (Ryobi, shop vac?)
+* [ ] SDS in Binder
+* [ ] First Aid Kit
+
 ### Admin 
 * [ ] Tag And Bag Form
 * [ ] Completed CAW
@@ -54,6 +64,9 @@
 * [ ] Game manuals
 * [ ] Student School permission slips
 * [ ] Student FRC permission slips
+* [ ] A working USB printer + Paper
+* [ ] Paper Stapler + extra staples
+* [ ] Paper clips
 
 ### Mechanical
 * [ ] 5 Robot Batteries
@@ -85,7 +98,6 @@
 * [ ] Zip Ties
 
 
-
 ### Electrical
 * [ ] Soldering iron station
 * [ ] Axis m1054 camera
@@ -103,6 +115,7 @@
 * [ ] Extra CIM, BAG, Mini CIM, and throttle motors, 
 * [ ] Extra Spark and Victor SP motor controllers
 * [ ] Electrical Tape
+* [ ] Extra ethernet switch (100Mb or better)
 
 
 
@@ -111,7 +124,7 @@
 * [ ] Driver Laptops
 * [ ] Robot Cart
 * [ ] All white cardboard bins
-* [ ] Gear
+* [ ] Yellow Gear
 
 ### Community Outreach 
 * [ ] Camera 'The dude'
@@ -120,14 +133,8 @@
 * [ ] Rebel t5
 * [ ] Steadicam
 * [ ] Go-Pro Camera 
+* [ ] Hand out gear keychains.
 
-### safety 
-* [ ] Hearing Protection
-* [ ] Safety Glasses
-* [ ] Battery Clean Up Kit Supplies
-* [ ] Broom
-* [ ] Vacuum (Ryobi, shop vac?)
-* [ ] SDS in Binder
 
 
 # To Do in general
