@@ -90,7 +90,6 @@
 * [ ] Ryobi Jigsaw
 * [ ] Ryobi Circular Saw
 * [ ] 80/20 Stock
-* [ ] Dry Saw
 * [ ] Spare Gear Handler Assembly
 * [ ] Movers Dolly
 * [ ] Extra Gear Boxes (Esp. Tough Boxes)
