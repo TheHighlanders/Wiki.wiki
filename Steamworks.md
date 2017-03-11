@@ -44,7 +44,11 @@
 * Autonomous Gear delivery via vision control
 * Climbing rope acquisition 
 * Diverse team background
-
+* Involving vocational shops
+* Involving carpentry
+* Build in public space
+* Brought media attention to STEM with Scout
+* 
 
 # Bring to events // add to me!
 
