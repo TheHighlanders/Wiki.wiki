@@ -17,6 +17,7 @@
 * 80/20 we only have one more bar of 10-10
 * Acrylic the ears were a hit let's make like 5-8 sheets this time. 
 * Ssd faster robot laptop boot up
+* possibly use truck / trailer like Uhual to make loading and unloading faster and easier. 
 
 ## Essential
 
