@@ -18,7 +18,7 @@
 * Acrylic the ears were a hit let's make like 5-8 sheets this time. 
 * Ssd faster robot laptop boot up
 * possibly use truck / trailer like Uhual to make loading and unloading faster and easier. 
-
+* look through awards to pick which one we think we might be able to get next time, and then focus on that one with the judges, but still cover other aspects of our team and robot
 ## Essential
 
 ## First 2 hr block
