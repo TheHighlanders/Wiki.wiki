@@ -1,4 +1,4 @@
-# Possible to do list for march 18th. Lets discuss what we want to focus on and sort these into essential and non-essential
+# Possible to do list for march 18th. Lets discuss what we want to focus on and sort these into essential and non-essential. Let's also discuss what we alwant to do in our 6 hours of robot time. 
 
 * Shelving for pit to improve organazation and setup time
 * Lip on cart to prevent things from falling off 
@@ -22,14 +22,7 @@
 
 ## First 2 hr block
 
-
 ## Not essential
-
-* Laser Cut Gear Key Chains
-* Battery Cart
-* T Shirts
-* Team standard
-* Robot Reveal Video
 
 # Tasks for pit reps (Owen, David M., Gabe)
 * Talk to other team's scouting teams
