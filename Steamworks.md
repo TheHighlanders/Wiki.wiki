@@ -1,25 +1,26 @@
-# To Do Prior to March 10th ordered most important to least important
+# Possible to do list for march 18th. Lets discuss what we want to focus on and sort these into essential and non-essential
+
+* Shelving for pit to improve organazation and setup time
+* Lip on cart to prevent things from falling off 
+* Redo driver station board to make lighter
+* Scouting
+* Center auto -- ensure the gear always deflects up. This requires a mechanical change 
+* Shirts -- order last yrs shirts again if they still have the silk screen, or maybe make new ones
+* Limit bunce on gear assembly to ensure robot remains within allowed volume. 
+* Gear deflector to prove the gears hitting our electronics board, and to prove that them getting stuck
+* First aid
+* Battery cleanup kit stored in 5 gal bucket 
+* Laptops -- extra on robot, and extra DS laptop incasd one breaks. The DS one has a semi-broken screen, and the robot one has a broken case which could result in failure 
+* find three batteries that hold a charge for a long time for use with vision processing to lower stress between matches. 
+* Safety glasses. Possibly purchase more comfortable safety glasses for our team. (Uvex 3200S is what I have)
+* Straps for safety glasses 
+* 80/20 we only have one more bar of 10-10
+* Acrylic the ears were a hit let's make like 5-8 sheets this time. 
+* Ssd faster robot laptop boot up
 
 ## Essential
 
-* Bumpers (Jhemmyson)
-* Scouting Google Form + Paper form (Adriana)
-* Driver Station Board (Owen)
-* Replace breaker box with one from David L. (David L.) 
-* Cost Accounting Worksheet (Adriana)
-* Cut out and tie climbing ropes (Unknown)
-* Determine positioning space for rope climber and test it (Unknown)
-* Testing Climbing start to finish (Gabe)
-* Testing gear delivery (Gabe)
-* Confirm Auto driving distances (David M with anyone who knows trig)
-
 ## First 2 hr block
-* Ensure robot batteries are charged (Mr. Petriv)
-* Fit the bumpers (Jhemmyson)
-* tele-op practice gear start to finish (Gabe)
-* tele-op climbing start to finish (Gabe)
-* Auton debugging (time permitting) (Gabe)
-* Drive practice (time permitting) (Gabe)
 
 
 ## Not essential
