@@ -6,7 +6,7 @@
 * First aid kit
 * Scouting
 * Limit bounce on gear assembly to ensure robot remains within allowed volume. 
-* Gear deflector to prevent the gears hitting our electronics board, and to prove that them getting stuck
+* Gear deflector to prevent the gears hitting our electronics board, and to prevent them from getting stuck
 * Battery cleanup kit stored in 5 gal bucket 
 
 ## Non Essential but should have/do // listed highest to lowest priority
