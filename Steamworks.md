@@ -1,4 +1,4 @@
-# Possible to do list for march 18th. Lets discuss what we want to focus on and sort these into essential and non-essential. Let's also discuss what we alwant to do in our 6 hours of robot time. 
+# To do list for march 18th. Let's discuss what we alwant to do in our 6 hours of robot time. 
 
 
 ## Essential // All must be done!
