@@ -20,6 +20,7 @@
 * possibly use truck / trailer like Uhual to make loading and unloading faster and easier. 
 * look through awards to pick which one we think we might be able to get next time, and then focus on that one with the judges, but still cover other aspects of our team and robot
 * Setup charging for vision laptop
+
 ## Essential
 
 ## First 2 hr block
