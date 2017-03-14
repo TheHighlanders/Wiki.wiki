@@ -1,33 +1,37 @@
 # Possible to do list for march 18th. Lets discuss what we want to focus on and sort these into essential and non-essential. Let's also discuss what we alwant to do in our 6 hours of robot time. 
 
-* Shelving for pit to improve organazation and setup time
-* Lip on cart to prevent things from falling off 
-* Redo driver station board to make lighter
+
+## Essential // All must be done!
+
+* First aid kit
 * Scouting
-* Center auto -- ensure the gear always deflects up. This requires a mechanical change 
-* Shirts -- order last yrs shirts again if they still have the silk screen, or maybe make new ones
-* Limit bunce on gear assembly to ensure robot remains within allowed volume. 
+* Limit bounce on gear assembly to ensure robot remains within allowed volume. 
 * Gear deflector to prove the gears hitting our electronics board, and to prove that them getting stuck
-* First aid
 * Battery cleanup kit stored in 5 gal bucket 
+
+## Non Essential but should have / do // listed highest to lowest priority
+
 * Laptops -- extra on robot, and extra DS laptop incasd one breaks. The DS one has a semi-broken screen, and the robot one has a broken case which could result in failure 
-* find three batteries that hold a charge for a long time for use with vision processing to lower stress between matches. 
+* find three batteries that hold a charge for a long time for use with vision processing to lower stress between matches // get Voltage boost / buck converter to charge laptop on field. (Owen)
+* look through awards to pick which one we think we might be able to get next time, and then focus on that one with the judges, but still cover other aspects of our team and robot
+* Center auto -- ensure the gear always deflects up. This requires a mechanical change 
+* Acrylic -- the gears were a hit let's make like 5-8 sheets this time. 
+
+## Non Essential, would be nice // listed highest to lowest priority
+
+* Redo driver station board to make lighter
+* Lip on cart to prevent things from falling off 
+* Shelving for pit to improve organazation and setup time
+* Shirts -- order last yrs shirts again if they still have the silk screen, or maybe make new ones
 * Safety glasses. Possibly purchase more comfortable safety glasses for our team. (Uvex 3200S is what I have)
-* Straps for safety glasses 
+* Straps for safety glasses (we have 2 straps)
 * 80/20 we only have one more bar of 10-10
-* Acrylic the ears were a hit let's make like 5-8 sheets this time. 
 * Ssd faster robot laptop boot up
 * possibly use truck / trailer like Uhual to make loading and unloading faster and easier. 
-* look through awards to pick which one we think we might be able to get next time, and then focus on that one with the judges, but still cover other aspects of our team and robot
-* Setup charging for vision laptop
 
-## Essential
-
-## First 2 hr block
-
-## Not essential
 
 # Tasks for pit reps (Owen, David M., Gabe)
+
 * Talk to other team's scouting teams
 * Talk to judges
 * Fix software bugs
@@ -35,11 +39,15 @@
 * Manage Batteries - keep them charged
 
 # Talking Points for Judges
+
 * SpacePark Collaboration
 * FLL
 * Passive Gear collector
 * Autonomous Gear delivery via vision control
 * Climbing rope acquisition 
+* Team communication model (Wiki for storage of ideas, projects, and tutorials; slack for discussions and reminders)
+* team administrative / leadership model (admin-group in slack, everyone able to discuss)
+* no voting // consensus only
 * Diverse team background
 * Involving vocational shops
 * Involving carpentry
