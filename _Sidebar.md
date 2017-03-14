@@ -16,9 +16,9 @@
 [ScoutLanders](ScoutLanders)  
 [InventoryAssistant](InventoryAssistant)  
   
-[Team Website](Team Website)  
+[Team Website](Team-Website)  
  
 [Costumes](Costumes) 
 
 [About Us](About-Us)   
-[Useful Links](Useful Links)  
+[Useful Links](Useful-Links)  
