@@ -9,7 +9,7 @@
 * Gear deflector to prove the gears hitting our electronics board, and to prove that them getting stuck
 * Battery cleanup kit stored in 5 gal bucket 
 
-## Non Essential but should have / do // listed highest to lowest priority
+## Non Essential but should have/do // listed highest to lowest priority
 
 * Laptops -- extra on robot, and extra DS laptop incasd one breaks. The DS one has a semi-broken screen, and the robot one has a broken case which could result in failure 
 * find three batteries that hold a charge for a long time for use with vision processing to lower stress between matches // get Voltage boost / buck converter to charge laptop on field. (Owen)
