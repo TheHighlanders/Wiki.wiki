@@ -38,7 +38,6 @@ These are the most broad decisions ranging from otherwise uncategorized decision
 * Community Outreach = Ruby
 * Drive Team = Gabe
 * Mechanical = Owen
-* Finance = Dessources
 * Safety = Adriana
 
 ### Admin group
