@@ -1,5 +1,41 @@
 # To do list for march 18th. Let's discuss what we alwant to do in our 6 hours of robot time. 
 
+## ToDo before competitions
+
+* Scout data entry
+
+## mechanical
+* Smaller / Better DS
+
+## Community-Outreach
+* Uniform
+    * Bandana?
+    * Sashes?
+* required to wear a uniform 
+
+## Software
+* Turbo Boost
+
+# jobs at district champs
+Sign up list to know what people are doing?
+
+## field
+* drive team
+* photography
+
+## Bleachers
+
+* Scouts
+* Videographer
+* cheering
+ 
+## pits
+* Mechanical head
+* Organize
+* trash bag
+* we need shelves
+
+
 
 ## Essential // All must be done!
 
