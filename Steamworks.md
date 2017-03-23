@@ -3,7 +3,7 @@
 ## ToDo before competitions
 
 ## mechanical
-* Smaller / Better DS (owen, 3/31)
+* Smaller / Better DS (Owen and gabe, 3/31)
 
 ## Community-Outreach
 * Uniform (ruby, 3/31)
