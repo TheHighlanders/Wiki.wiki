@@ -2,8 +2,6 @@
 
 ## ToDo before competitions
 
-* Scout data entry
-
 ## mechanical
 * Smaller / Better DS
 
@@ -12,6 +10,9 @@
     * Bandana?
     * Sashes?
 * required to wear a uniform 
+* Costco
+* IKEA
+* Shelving
 
 ## Software
 * Turbo Boost
@@ -28,6 +29,7 @@ Sign up list to know what people are doing?
 * Scouts
 * Videographer
 * cheering
+* Scout data entry
  
 ## pits
 * Mechanical head
