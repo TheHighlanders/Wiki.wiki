@@ -12,7 +12,6 @@
 * required to wear a uniform 
 * Snacks
     * Costco (ruby, 4/1)
-    * IKEA (ruby, 4/1)
     * rides ()
 * Shelving
 
