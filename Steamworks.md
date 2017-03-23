@@ -3,15 +3,17 @@
 ## ToDo before competitions
 
 ## mechanical
-* Smaller / Better DS
+* Smaller / Better DS (owen, 3/31)
 
 ## Community-Outreach
-* Uniform
+* Uniform (ruby, 3/31)
     * Bandana?
     * Sashes?
 * required to wear a uniform 
-* Costco
-* IKEA
+* Snacks
+    * Costco (ruby, 4/1)
+    * IKEA (ruby, 4/1)
+    * rides ()
 * Shelving
 
 ## Software
