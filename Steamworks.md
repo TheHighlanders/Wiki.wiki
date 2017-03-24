@@ -1,3 +1,6 @@
+# Table of contents
+* [Before district champs](Steamworks#to-do-for-april-5th)
+* [At district champs](Steamworks#jobs-at-district-champs)
 # To do list for April 5th
 
 ## generic stuff
