@@ -14,6 +14,7 @@
     * Costco (ruby, 4/1)
     * rides ()
 * Shelving for pits? Maybe
+* trash bag for pits. 
 
 ## Software
 * Turbo Boost (Baxter, 4/1) -- Done, needs testing for April 6th?
