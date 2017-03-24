@@ -1,6 +1,4 @@
-# To do list for march 18th. Let's discuss what we alwant to do in our 6 hours of robot time. 
-
-## ToDo before competitions
+# To do list for April 5th
 
 ## mechanical
 * Smaller / Better DS (Owen and gabe, 3/31)
@@ -9,14 +7,16 @@
 * Uniform (ruby, 3/31)
     * Bandana?
     * Sashes?
-* required to wear a uniform 
+* encouraged to wear a uniform 
+
+## generic stuff
 * Snacks
     * Costco (ruby, 4/1)
     * rides ()
-* Shelving
+* Shelving for pits? Maybe
 
 ## Software
-* Turbo Boost (Baxter, 4/1)
+* Turbo Boost (Baxter, 4/1) -- Done, needs testing for April 6th?
 
 # jobs at district champs
 Sign up list to know what people are doing?
