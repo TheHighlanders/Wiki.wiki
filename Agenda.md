@@ -49,7 +49,10 @@ Break up into groups interested in each of the following, do a bit of research. 
     * See #students in Slack.
 
 ### Software
-* Train Baxter more
+* Re write auto gear delivery to be much faster; 1-2 seconds
+    * using motion control (trapezoidal curves?)
+    * using vision for position, and encoder/ gyro for motion
+    * Kalman filters :)
 * Auto ball thrower
 * Kalman filters for position of robot
     * encoder,
