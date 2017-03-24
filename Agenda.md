@@ -5,6 +5,14 @@ See [Steamworks landing page](Steamworks)
 
 ## Offseason:
 
+Break up into groups interested in each of the following, do a bit of research. Come back together and make a decision matrix to determine what we want to focus our resources on. The decision matrix will probably lead directly into the mission statement. Funding will probably also be high on our priority list.
+
+### General
+* Create mission statement
+* Create business plan
+* Should we make a leadership head position for the above type tasks? see [Leadership](Leadership) for more details about what our head positions are already.
+
+
 ### Safety
 * Certification system for tools
     * Training
@@ -13,11 +21,6 @@ See [Steamworks landing page](Steamworks)
     * Plan for any injury that occurs
 * Organization of safety equipment
 * Review email from FRC 467
-
-### General
-* Create mission statement
-* Create business plan
-* Should we make a leadership head position for the above type tasks? see [Leadership](Leadership) for more details about what our head positions are already.
 
 ### Organization
 * Pit shelving
