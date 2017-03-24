@@ -1,25 +1,25 @@
 # To do list for April 5th
 
-## mechanical
+## generic stuff
+* Snacks
+    * Costco (Ruby, 4/1)
+    * Rides ()
+* Shelving for pit? Maybe
+* Trash bag for pit.
+
+## Mechanical
 * Smaller / Better DS (Owen and gabe, 3/31)
 
 ## Community-Outreach
 * Uniform (ruby, 3/31)
     * Bandana?
     * Sashes?
-* encouraged to wear a uniform 
-
-## generic stuff
-* Snacks
-    * Costco (ruby, 4/1)
-    * rides ()
-* Shelving for pits? Maybe
-* trash bag for pits. 
+* Encouraged to wear a uniform 
 
 ## Software
 * Turbo Boost (Baxter, 4/1) -- Done, needs testing for April 6th?
 
-# jobs at district champs
+# Jobs at district champs
 Sign up list to know what people are doing?
 
 ## field
