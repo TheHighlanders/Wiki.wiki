@@ -4,7 +4,7 @@
 
 # To do list for April 5th
 
-## generic stuff
+## Generic
 * Snacks
     * Costco (Ruby, 4/1)
     * Rides ()
