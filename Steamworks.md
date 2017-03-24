@@ -13,8 +13,15 @@
 
 ## Mechanical
 * Smaller / Better DS (Owen and gabe, 3/31)
+* Lip on cart to prevent things from falling off 
+* 80/20 we only have one more bar of 10-10 (not for competition move me to shopping list)
+
+
+## Scouting
+* Further plan scouting.
 
 ## Community-Outreach
+* Acrylic -- the gears were a hit let's make like 5-8 sheets this time. 
 * Uniform (ruby, 3/31)
     * Bandana?
     * Sashes?
@@ -22,6 +29,7 @@
 
 ## Software
 * Turbo Boost (Baxter, 4/1) -- Done, needs testing for April 6th?
+* Laptop -- extra DS laptop incase one breaks. ()
 
 # Jobs at district champs
 Sign up list to know what people are doing?
@@ -38,54 +46,15 @@ Sign up list to know what people are doing?
 * Scout data entry
  
 ## pits
-* Mechanical head
-* Organize
+* Organize the pit for fast and safe access
 * trash bag
 * we need shelves
-
-
-
-## Essential // All must be done!
-
-* First aid kit
-* Scouting
-* Limit bounce on gear assembly to ensure robot remains within allowed volume. 
-* Gear deflector to prevent the gears hitting our electronics board, and to prevent them from getting stuck
-* Battery cleanup kit stored in 5 gal bucket 
-
-## Non Essential but should have/do // listed highest to lowest priority
-
-* Laptops -- extra on robot, and extra DS laptop incasd one breaks. The DS one has a semi-broken screen, and the robot one has a broken case which could result in failure 
-* find three batteries that hold a charge for a long time for use with vision processing to lower stress between matches // get Voltage boost / buck converter to charge laptop on field. (Owen)
-* look through awards to pick which one we think we might be able to get next time, and then focus on that one with the judges, but still cover other aspects of our team and robot
-* Center auto -- ensure the gear always deflects up. This requires a mechanical change 
-* Acrylic -- the gears were a hit let's make like 5-8 sheets this time. 
-
-## Non Essential, would be nice // listed highest to lowest priority
-
-* Redo driver station board to make lighter
-* Lip on cart to prevent things from falling off 
-* Shelving for pit to improve organazation and setup time
-* Shirts -- order last yrs shirts again if they still have the silk screen, or maybe make new ones
-* Safety glasses. Possibly purchase more comfortable safety glasses for our team. (Uvex 3200S is what I have)
-* Straps for safety glasses (we have 2 straps)
-* 80/20 we only have one more bar of 10-10
-* Ssd faster robot laptop boot up
-* possibly use truck / trailer like Uhual to make loading and unloading faster and easier. 
-
-
-# Tasks for pit reps (Owen, David M., Gabe)
-
 * Talk to other team's scouting teams
-* Talk to judges
-* Fix software bugs
 * Fix mechanical things that break
 * Manage Batteries - keep them charged
 
-# Talking Points for Judges
-
+### Judges talking points
 * SpacePark Collaboration
-* FLL
 * Passive Gear collector
 * Autonomous Gear delivery via vision control
 * Climbing rope acquisition 
@@ -97,7 +66,6 @@ Sign up list to know what people are doing?
 * Involving carpentry
 * Build in public space
 * Brought media attention to STEM with Scout
-* 
 
 # Bring to events // add to me!
 
@@ -204,13 +172,6 @@ Sign up list to know what people are doing?
 * [ ] Rebel t5i
 * [ ] 3 Batteries + SD card
 
-
-
-
-# To Do in general
-* Update wiki from the lapse during build season
-* Plan our collaboration with SpacePark.
-* 
 
 
 ## Overall Strategy
