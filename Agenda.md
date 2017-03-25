@@ -23,6 +23,7 @@ Break up into groups interested in each of the following, do a bit of research. 
 * System for handling incidents
     * Plan for any injury that occurs
 * Organization of safety equipment
+* CPR training?
 * Review email from FRC 467
 
 ### Organization
