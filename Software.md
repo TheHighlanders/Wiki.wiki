@@ -15,6 +15,8 @@ Tutorials for setting up your computer for software development, writing robot c
 * [Introduction](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/#mjx-eqn-matrixupdate)
     * An example of what they are good for
     * Some of the math in them
+* [Not assessed No.0](http://www.cl.cam.ac.uk/~rmf25/papers/Understanding%20the%20Basis%20of%20the%20Kalman%20Filter.pdf)
+    * Not assessed
 
 ## Motion control
 * [Introduction](https://performance-motion-devices.s3.amazonaws.com/pdfs/White%20Papers/Mathematics_of_Motion_Control_Profiles.pdf)
@@ -23,8 +25,8 @@ Tutorials for setting up your computer for software development, writing robot c
     * Intro to creating paths,
     * Intro to multi dimensional motion control.
 
-* [https://www.a-m-c.com/experience/technologies/motion-control/overview/](https://www.a-m-c.com/experience/technologies/motion-control/overview/)
-    * Unknown
+* [Not assessed No.1](https://www.a-m-c.com/experience/technologies/motion-control/overview/)
+    * Not assessed
 
 
 ### Archive
