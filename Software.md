@@ -13,11 +13,18 @@ Tutorials for setting up your computer for software development, writing robot c
 ### Current Projects
 ## Kalman Filters
 * [Introduction](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/#mjx-eqn-matrixupdate)
+    * An example of what they are good for
+    * Some of the math in them
 
 ## Motion control
-* [https://performance-motion-devices.s3.amazonaws.com/pdfs/White%20Papers/Mathematics_of_Motion_Control_Profiles.pdf](https://performance-motion-devices.s3.amazonaws.com/pdfs/White%20Papers/Mathematics_of_Motion_Control_Profiles.pdf)
-* [https://docs.google.com/presentation/d/1xjtQ5m3Ay4AYxS_SfloF2n_vWZnCU25aXZuu9A59xPY/pub?start=false&loop=false&delayms=3000&slide=id.g995bd5966_0_47](https://docs.google.com/presentation/d/1xjtQ5m3Ay4AYxS_SfloF2n_vWZnCU25aXZuu9A59xPY/pub?start=false&loop=false&delayms=3000&slide=id.g995bd5966_0_47)
+* [Introduction](https://performance-motion-devices.s3.amazonaws.com/pdfs/White%20Papers/Mathematics_of_Motion_Control_Profiles.pdf)
+    * Overview of what it is.
+* [Use in FRC](https://docs.google.com/presentation/d/1xjtQ5m3Ay4AYxS_SfloF2n_vWZnCU25aXZuu9A59xPY/pub?start=false&loop=false&delayms=3000&slide=id.g995bd5966_0_47)
+    * Intro to creating paths,
+    * Intro to multi dimensional motion control.
+
 * [https://www.a-m-c.com/experience/technologies/motion-control/overview/](https://www.a-m-c.com/experience/technologies/motion-control/overview/)
+    * Unknown
 
 
 ### Archive
