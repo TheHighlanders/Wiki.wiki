@@ -11,66 +11,12 @@ This page details our software both as an archive of past years, and as a set of
 Tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
 
 ### Current Projects
+## Kalman Filters
 
-#### [Autonomous Gear Deliver to Lift](SteamGearAutoDeliver)
-Our team has decided that we must be able to deliver 1 gear to the lift during the first 15 seconds of the match; this gear is worth 60 points.
-
-#### [Data Logger](Data Logger)
-To log details about the robot throughout matches to help diagnose issues.
-
-#### [Possibly Autonomous Gear pickup off of floor.](SteamGearAutoPickup)
-If our team decides to enable our robot to pick gears up off the floor, this could help us improve the efficiency of our robot's cycles -- the time it takes to get a gear and deliver it.
-
-## To Do
-### Agenda for next meeting and beyond 
-#### Adriana 
-
-
-* outline the identified target
-    * draw a rectangle around each bounding rectangle (cntA and cntB)
-    * draw a circle at the calculated position of the lift pin
-* experimentally determine what the threshold for the target should be to minimize false positives.
-* setup Jetson tx1 with python opencv  (investigate CUDA core acceleration in python?) if too slow, install opencv c++ and port python code to c++
-* Possibly use Tableau
-
-#### Baxter
-* init RustyComms.  *Do the previous step first*
-    * make a new drivetrain
-    * migrate AutoGearDelivery
-* TestCode/AutoGearDeliver
-    * Work with David to make this easy to read and use for debugging; not a muddied mess.
-* Use results from TestCode/AutoGearDelivery and improvements to update the package in the robot code
-
-### Daniel
-* TestCode/AutoGearDeliver
-    * Work with David to make this easy to read and use for debugging; not a muddied mess.
-
-* Draw and record contours + other visual aids as we auto deliver gears
-    * To show Axis what we are doing with their cameras. Thanks Axis!
-
-* Possibly overlay a video feed at the driver station with visual aids to help the driver line up the gears for the lift if they need to manually deliver them
-
-* Implement an acceleration limit on the robot to reduce brownouts.
-    * Will be done using a voltage ramp on CAN Talon
-    * Possibly also use a current limit?
-
-### un-assigned projects/ tasks OR needs more electronics that we don't have.
-
-* Intentionally create a CTREE CAN timeout exception (name not exactly correct), and then attempt to prevent it.
-    * Before doing the below, ask our safety captain if this is safe.
-    * maybe this is because a wire is loose; to test, unplug the PDP from CAN while robot is on?
-    
-* implement updating of data logger state throughout the rest of the robot code (1 liners everywhere)
-
-* Interpret logged data and convert to images for analysis
-
-* Add queueing support for state messages so that we don't miss any
-
-* Test DriveTimeCmdDavid and merge into CompetitionReady when it works
-
-* Set up Raspberry Pi to auto start/stop data logging at beginning/end of matches
-
-* Set 3-slider to be a gain on the sensitivity of the joystick
+## Motion control
+[https://performance-motion-devices.s3.amazonaws.com/pdfs/White%20Papers/Mathematics_of_Motion_Control_Profiles.pdf](https://performance-motion-devices.s3.amazonaws.com/pdfs/White%20Papers/Mathematics_of_Motion_Control_Profiles.pdf)
+[https://docs.google.com/presentation/d/1xjtQ5m3Ay4AYxS_SfloF2n_vWZnCU25aXZuu9A59xPY/pub?start=false&loop=false&delayms=3000&slide=id.g995bd5966_0_47](https://docs.google.com/presentation/d/1xjtQ5m3Ay4AYxS_SfloF2n_vWZnCU25aXZuu9A59xPY/pub?start=false&loop=false&delayms=3000&slide=id.g995bd5966_0_47)
+[https://www.a-m-c.com/experience/technologies/motion-control/overview/](https://www.a-m-c.com/experience/technologies/motion-control/overview/)
 
 
 ### Archive
