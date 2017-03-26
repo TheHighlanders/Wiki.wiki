@@ -20,7 +20,7 @@ An introduction to how the FRC system interacts and runs commands.
 Git is more than just a tool for keeping track of a history, it is mainly a tool for working together.
 Git allows teams to work in parallel on projects related to each other, and merge these sub-projects together into larger projects.
 
-### [FRC Vision](FRC Vision)
+### [FRC Vision](FRC-Vision)
 
 An introduction in computer vision as it related to FRC.
 
