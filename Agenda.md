@@ -10,6 +10,7 @@ Break up into groups interested in each of the following, do a bit of research. 
 ### General
 * Create mission statement
 * Create business plan
+* possible study hall before meetings start? 
 * Plan how to do recruitment
     * Clubfair
     * Throughout the year
