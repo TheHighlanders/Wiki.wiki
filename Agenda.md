@@ -1,8 +1,10 @@
 # The Agenda for next week's introduction meeting
 
 ## Next meeting:
-* a secretary for meeting notes
-*
+* Discuss secretary, slack, wiki, meetin notes
+   * what are our goals,
+   * how we can achieve our goals
+* See the below link for tasks. [tasks](Steamworks)
 
 ## Competition season:
 See [Steamworks landing page](Steamworks)
