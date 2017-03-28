@@ -1,5 +1,9 @@
 # The Agenda for next week's introduction meeting
 
+## Next meeting:
+* a secretary for meeting notes
+*
+
 ## Competition season:
 See [Steamworks landing page](Steamworks)
 
