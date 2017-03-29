@@ -1,9 +1,10 @@
 # The Agenda for next week's introduction meeting
 
 ## Next meeting:
-* Discuss secretary, slack, wiki, meetin notes
+* Discuss secretary, slack, wiki, meeting notes
    * what are our goals,
    * how we can achieve our goals
+   * Offseason goals (SpacePark)
 * See the below link for tasks. [tasks](Steamworks)
 
 ## Competition season:
