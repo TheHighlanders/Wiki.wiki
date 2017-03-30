@@ -9,6 +9,7 @@
     * documentation of district championships for Piper article (either interviewed, or write one)
 
 * Offseason projects
+    * see below category for more; what do we want to focus on?
     * interactive presentation of robot at Kennedy school
         * Monday May 22, 30-45 mins (9:15am)
         * ideas
@@ -23,7 +24,6 @@
         * People interested:
             * David Matthews
             *
-    * solar power for outdoor software writing?
 
 * See the below link for tasks. [tasks](Steamworks)
 
@@ -62,6 +62,8 @@ Break up into groups interested in each of the following, do a bit of research. 
 * Powering Jetson tx1
 * Powering laptop
 * Ball thrower
+* solar power for outdoor software writing?
+
 
 ### Mechanical
 * Swerve Drive
