@@ -23,6 +23,8 @@
         * People interested:
             * David Matthews
             *
+    * solar power for outdoor software writing?
+
 * See the below link for tasks. [tasks](Steamworks)
 
 ## Competition season:
