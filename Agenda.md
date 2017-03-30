@@ -8,9 +8,11 @@
 * Discussion of communication, records of plans, etc
    * What are our goals?
    * How we can achieve our goals?
-* Ipdates on tasks needed to be done before districts
+* Updates on tasks needed to be done before districts
     * scouting
     * documentation of district championships for Piper article (either interviewed, or write one)
+    * do we want to make any changes to the robot
+        * ex. to improve the speed / ease of delivering gears?
 
 * Offseason projects
     * see below category for more; what do we want to focus on?
