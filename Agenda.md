@@ -25,11 +25,16 @@
         * what our are next steps?- meet on a sat/sun.... pretty independently motivated, who is our target audience? drones, 
            * talk to them?
            * create something first?
-    * Sentoring at an event for pre-k and k
-        * Ball rolling down hill challenge. @mhoogend For more details
+    * Sentoring at an event for pre-k and k  
+        * Ball rolling down hill challenge.  @mhoogend For more details
+        * Amount of people who show up is unknown
         * People interested:
             * David Matthews
-            *
+            * Adriana Massie 
+            * Daniel Correa 
+            * Baxter Ellard
+            * Ethan
+            * Thomas? 
 
 * See the below link for tasks. [tasks](Steamworks)
 
