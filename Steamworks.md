@@ -5,10 +5,10 @@
 # To do list for April 5th
 
 ## Generic
+* documentation of district championships for Piper article (either interviewed, or write one)
 * Snacks
     * Costco (Ruby, 4/1)
     * Rides ()
-* Shelving for pit? Maybe
 * Trash bag for pit.
 
 ## Mechanical
@@ -77,6 +77,7 @@ Sign up list to know what people are doing?
 * [ ] Vacuum (Ryobi, shop vac?)
 * [ ] SDS in Binder
 * [ ] First Aid Kit
+* [ ] large black trash bags
 
 ### Admin 
 * [ ] Tag And Bag Form
