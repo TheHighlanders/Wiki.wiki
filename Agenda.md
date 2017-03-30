@@ -17,6 +17,7 @@
 * Offseason projects
     * see below category for more; what do we want to focus on?- 
     * interactive presentation of robot at Kennedy school
+    * Release forms 
         * Monday May 22, 30-45 mins (9:15am)- throw candy at them, hatch-launcher, catapult w/ spoon, 
         * ideas
             * Climb rope
