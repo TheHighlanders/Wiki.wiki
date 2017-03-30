@@ -1,16 +1,28 @@
 # The Agenda for next week's introduction meeting
 
 ## Next meeting:
-* Discuss secretary, slack, wiki, meeting notes
-   * what are our goals,
-   * how we can achieve our goals
-* updates on tasks needed to be done before districts
+* Discussion of communication, records of plans, etc
+   * What are our goals?
+   * How we can achieve our goals?
+* Ipdates on tasks needed to be done before districts
     * scouting
     * documentation of district championships for Piper article (either interviewed, or write one)
+
 * Offseason projects
     * interactive presentation of robot at Kennedy school
-    * space park
-    * mentoring at an event for pre-k and k
+        * Monday May 22, 30-45 mins (9:15am)
+        * ideas
+            * Climb rope
+            * Auto delivery a gear
+    * Space park
+        * what our are next steps?
+           * talk to them?
+           * create something first?
+    * Sentoring at an event for pre-k and k
+        * Ball rolling down hill challenge. @mhoogend For more details
+        * People interested:
+            * David Matthews
+            *
 * See the below link for tasks. [tasks](Steamworks)
 
 ## Competition season:
