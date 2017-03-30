@@ -4,7 +4,13 @@
 * Discuss secretary, slack, wiki, meeting notes
    * what are our goals,
    * how we can achieve our goals
-   * Offseason goals (SpacePark)
+* updates on tasks needed to be done before districts
+    * scouting
+    * documentation of district championships for Piper article (either interviewed, or write one)
+* Offseason projects
+    * interactive presentation of robot at Kennedy school
+    * space park
+    * mentoring at an event for pre-k and k
 * See the below link for tasks. [tasks](Steamworks)
 
 ## Competition season:
