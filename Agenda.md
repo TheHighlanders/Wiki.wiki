@@ -1,6 +1,8 @@
 # The Agenda for next week's introduction meeting
 
 ## Next meeting:
+* review the following: ![video](https://files.slack.com/files-pri/T34QRB68K-F4RJMKGH2/targettracking20170125.mp4)
+
 * Discussion of communication, records of plans, etc
    * What are our goals?
    * How we can achieve our goals?
