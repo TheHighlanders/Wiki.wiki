@@ -36,6 +36,8 @@
             * Baxter Ellard
             * Ethan
             * Thomas? 
+    * Safety 
+       * powerpoint about safety and a quiz at the end (Adriana will add stuff here later)
 
 * See the below link for tasks. [tasks](Steamworks)
 
