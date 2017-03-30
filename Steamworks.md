@@ -7,14 +7,22 @@
 ## Generic
 * documentation of district championships for Piper article (either interviewed, or write one)
 * Snacks
-    * Costco (Ruby, 4/1)
+    * request list for snacks from parents 
+        * Add a way for people to subscribe to team site 
+    * Costco (Ruby, 4/1/17)
     * Rides ()
 * Trash bag for pit.
+* Transpiration for tools, robot cart, etc
+* Improve bumpers 
 
 ## Mechanical
-* Smaller / Better DS (Owen and gabe, 3/31)
+* Smaller / Better DS (Owen and Gabe, 3/31/17)
 * Lip on cart to prevent things from falling off 
 * 80/20 we only have one more bar of 10-10 (not for competition move me to shopping list)
+* modifying cart
+    * Adding handles to cart 
+    * Making it easier to aline robot on cart 
+    * replacing wheels? 
 
 
 ## Scouting
@@ -78,6 +86,7 @@ Sign up list to know what people are doing?
 * [ ] SDS in Binder
 * [ ] First Aid Kit
 * [ ] large black trash bags
+* [ ] gloves 
 
 ### Admin 
 * [ ] Tag And Bag Form
