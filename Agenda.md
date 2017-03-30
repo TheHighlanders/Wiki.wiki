@@ -6,23 +6,23 @@
 * review the following: [video](https://files.slack.com/files-pri/T34QRB68K-F4RJMKGH2/targettracking20170125.mp4)
 
 * Discussion of communication, records of plans, etc
-   * What are our goals?
+   * What are our goals? 
    * How we can achieve our goals?
 * Updates on tasks needed to be done before districts
-    * scouting
-    * documentation of district championships for Piper article (either interviewed, or write one)
-    * do we want to make any changes to the robot
-        * ex. to improve the speed / ease of delivering gears?
+    * scouting- better system to input data, Daniel is inputing data/ walking around, Gabe has veto power over alliances, 
+    * documentation of district championships for Piper article (either interviewed, or write one)- David, Adriana, Gabe
+    * do we want to make any changes to the robot- 3D print brackets, changing driving station? (smaller)
+        * ex. to improve the speed / ease of delivering gears?- consistency is key!
 
 * Offseason projects
-    * see below category for more; what do we want to focus on?
+    * see below category for more; what do we want to focus on?- 
     * interactive presentation of robot at Kennedy school
-        * Monday May 22, 30-45 mins (9:15am)
+        * Monday May 22, 30-45 mins (9:15am)- throw candy at them, hatch-launcher, catapult w/ spoon, 
         * ideas
             * Climb rope
             * Auto delivery a gear
     * Space park
-        * what our are next steps?
+        * what our are next steps?- meet on a sat/sun.... pretty independently motivated, who is our target audience? drones, 
            * talk to them?
            * create something first?
     * Sentoring at an event for pre-k and k
