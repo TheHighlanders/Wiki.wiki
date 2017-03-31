@@ -7,8 +7,8 @@
 ## Generic
 * Snacks
     * request list for snacks from parents 
-        * Add a way for people to subscribe to team site 
-
+ * 3D print brackets,
+        * changing driving station? (smaller)
 * Trash bag for pit.
 * Transportation for tools, robot cart, etc
 
@@ -23,7 +23,10 @@
 
 
 ## Scouting
-* Further plan scouting.
+* How is data entry going to happen?
+    * Excel?
+    * Google Sheets?
+    * Libre office?
 
 ## Community-Outreach
 * Acrylic -- the gears were a hit let's make like 5-8 sheets this time. 
@@ -46,9 +49,11 @@ Sign up list to know what people are doing?
 ## Bleachers
 
 * Scouts
+    * Daniel is inputing data/ walking around. 
+    * Gabe has veto power over alliances, 
+
 * Videographer
 * cheering
-* Scout data entry
  
 ## pits
 * Organize the pit for fast and safe access
