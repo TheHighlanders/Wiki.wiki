@@ -9,10 +9,14 @@
    * What are our goals? 
    * How we can achieve our goals?
 * Updates on tasks needed to be done before districts
-    * scouting- better system to input data, Daniel is inputing data/ walking around, Gabe has veto power over alliances, 
-    * documentation of district championships for Piper article (either interviewed, or write one)- David, Adriana, Gabe
-    * do we want to make any changes to the robot- 3D print brackets, changing driving station? (smaller)
-        * ex. to improve the speed / ease of delivering gears?- consistency is key!
+    * scouting
+    * better system to input data.
+    * Daniel is inputing data/ walking around. 
+    * Gabe has veto power over alliances, 
+    * documentation of district championships for Piper article (to be interviewed interviewed) David, Adriana, Gabe
+    * changes to the robot
+        * 3D print brackets,
+        * changing driving station? (smaller)
 
 * Offseason projects
     * see below category for more; what do we want to focus on?- 
@@ -23,10 +27,14 @@
             * Climb rope
             * Auto delivery a gear
     * Space park
-        * what our are next steps?- meet on a sat/sun.... pretty independently motivated, who is our target audience? drones, 
-           * talk to them?
-           * create something first?
-    * Sentoring at an event for pre-k and k  
+        * what our are next steps?
+             * meet on a sat/sun and find out more details from spaceport. 
+        * pretty independently motivated
+        * who is our target audience?
+        * ideas:
+            * drones?
+
+    * Mentoring at an event for pre-k and k  
         * Ball rolling down hill challenge.  @mhoogend For more details
         * Amount of people who show up is unknown
         * People interested:
