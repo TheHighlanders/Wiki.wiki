@@ -20,6 +20,7 @@
 Break up into groups interested in each of the following, do a bit of research. Come back together and make a decision matrix to determine what we want to focus our resources on. The decision matrix will probably lead directly into the mission statement. Funding will probably also be high on our priority list.
 
 ### General
+
 * Create mission statement
 * Create business plan
 * possible study hall before meetings start? 
@@ -30,6 +31,7 @@ Break up into groups interested in each of the following, do a bit of research. 
 * Should we make a leadership head position for the above type tasks? see [Leadership](Leadership) for more details about what our head positions are already.
 
 ### Community Outreach
+
 * interactive presentation of robot at Kennedy school
         * Release forms 
         * Monday May 22, 30-45 mins (9:15am)- throw candy at them, hatch-launcher, catapult w/ spoon, 
