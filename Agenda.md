@@ -33,11 +33,11 @@ Break up into groups interested in each of the following, do a bit of research. 
 ### Community Outreach
 
 * interactive presentation of robot at Kennedy school
-        * Release forms 
-        * Monday May 22, 30-45 mins (9:15am)- throw candy at them, hatch-launcher, catapult w/ spoon, 
-        * ideas
-            * Climb rope
-            * Auto delivery a gear
+    * Release forms 
+    * Monday May 22, 30-45 mins (9:15am)- throw candy at them, hatch-launcher, catapult w/ spoon, 
+    * ideas
+        * Climb rope
+        * Auto delivery a gear
 
 * Space park
     * what our are next steps?
