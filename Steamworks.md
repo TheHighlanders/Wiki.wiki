@@ -1,6 +1,6 @@
 # Table of contents
 * [To Do before district champs](Steamworks#to-do-list-for-april-5th)
-* [To Do after district champs]()
+* [To Do after district champs](Steamworks#to-do-after-district-championships)
 * [Jobs at district champs](Steamworks#jobs-at-district-champs)
 
 
