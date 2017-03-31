@@ -90,6 +90,7 @@ Break up into groups interested in each of the following, do a bit of research. 
 ### Mechanical
 * Swerve Drive
 * Ball thrower
+* Improve bumpers (offseason)
 
 ### Community Outreach
 * FLL ?
