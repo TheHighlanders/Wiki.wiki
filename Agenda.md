@@ -8,44 +8,11 @@
 * Discussion of communication, records of plans, etc
    * What are our goals? 
    * How we can achieve our goals?
+
 * Updates on tasks needed to be done before districts
-    * scouting
-    * better system to input data.
-    * Daniel is inputing data/ walking around. 
-    * Gabe has veto power over alliances, 
     * documentation of district championships for Piper article (to be interviewed interviewed) David, Adriana, Gabe
-    * changes to the robot
-        * 3D print brackets,
-        * changing driving station? (smaller)
 
-* Offseason projects
-    * see below category for more; what do we want to focus on?- 
-    * interactive presentation of robot at Kennedy school
-    * Release forms 
-        * Monday May 22, 30-45 mins (9:15am)- throw candy at them, hatch-launcher, catapult w/ spoon, 
-        * ideas
-            * Climb rope
-            * Auto delivery a gear
-    * Space park
-        * what our are next steps?
-             * meet on a sat/sun and find out more details from spaceport. 
-        * pretty independently motivated
-        * who is our target audience?
-        * ideas:
-            * drones?
-
-    * Mentoring at an event for pre-k and k  
-        * Ball rolling down hill challenge.  @mhoogend For more details
-        * Amount of people who show up is unknown
-        * People interested:
-            * David Matthews
-            * Adriana Massie 
-            * Daniel Correa 
-            * Baxter Ellard
-            * Ethan
-            * Thomas? 
-    * Safety 
-       * powerpoint about safety and a quiz at the end (Adriana will add stuff here later)
+   
 
 * See the below link for tasks. [tasks](Steamworks)
 
@@ -53,6 +20,7 @@
 See [Steamworks landing page](Steamworks)
 
 ## Offseason:
+
 
 Break up into groups interested in each of the following, do a bit of research. Come back together and make a decision matrix to determine what we want to focus our resources on. The decision matrix will probably lead directly into the mission statement. Funding will probably also be high on our priority list.
 
@@ -66,7 +34,49 @@ Break up into groups interested in each of the following, do a bit of research. 
     * At middle schools
 * Should we make a leadership head position for the above type tasks? see [Leadership](Leadership) for more details about what our head positions are already.
 
+### Community Outreach
+* interactive presentation of robot at Kennedy school
+        * Release forms 
+        * Monday May 22, 30-45 mins (9:15am)- throw candy at them, hatch-launcher, catapult w/ spoon, 
+        * ideas
+            * Climb rope
+            * Auto delivery a gear
+
+* Space park
+    * what our are next steps?
+        * meet on a sat/sun and find out more details from spaceport. 
+    * pretty independently motivated
+    * who is our target audience?
+    * ideas:
+        * drones?
+* Mentoring at an event for pre-k and k  
+    * Ball rolling down hill challenge.  @mhoogend For more details
+    * Amount of people who show up is unknown
+    * People interested:
+        * David Matthews
+        * Adriana Massie 
+        * Daniel Correa 
+        * Baxter Ellard
+        * Ethan
+        * Thomas? 
+
+
+* Add a way for people to subscribe to team site 
+* FLL ?
+* Elementary / Middle school Field Trips?
+* Space Park
+* Sponsors
+    * Thank you notes / videos:
+        * Axis Communication
+        * Barrett technology
+        * City of Somerville
+        * Somerville High school
+* Mentors
+    * See #students in Slack.
+
+
 ### Safety
+* powerpoint about safety and a quiz at the end (Adriana will add stuff here later)
 * Certification system for tools
     * Training
     * Review of certification process
@@ -92,18 +102,6 @@ Break up into groups interested in each of the following, do a bit of research. 
 * Ball thrower
 * Improve bumpers (offseason)
 
-### Community Outreach
-* FLL ?
-* Elementary / Middle school Field Trips?
-* Space Park
-* Sponsors
-    * Thank you notes / videos:
-        * Axis Communication
-        * Barrett technology
-        * City of Somerville
-        * Somerville High school
-* Mentors
-    * See #students in Slack.
 
 ### Software
 * Re write auto gear delivery to be much faster; 1-2 seconds
