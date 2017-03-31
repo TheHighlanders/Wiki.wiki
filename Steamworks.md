@@ -81,6 +81,7 @@ Sign up list to know what people are doing?
 * Involving carpentry
 * Build in public space
 * Brought media attention to STEM with Scout
+* Brought media attention to STEM through Somerville Journal article
 
 # Bring to events // add to me!
 
