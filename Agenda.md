@@ -33,9 +33,14 @@ Break up into groups interested in each of the following, do a bit of research. 
 ### Community Outreach
 
 * interactive presentation of robot at Kennedy school
-    * Release forms 
-    * Monday May 22, 30-45 mins (9:15am)- throw candy at them, hatch-launcher, catapult w/ spoon, 
+    * Release forms for videography for chairmans award (need for FIRST FRC; FRC rules different than US law)
+        * show completed video to teachers, get release forms from there.
+            * release forms probably not needed for a crowd shot if each person can not be identified. confirm this
+    * Monday May 22, 30-45 mins (9:15am)
     * ideas
+        * throw candy at them (or gear key chains?)
+            * Hatch opens on rope climb?
+            * catapult with spoon type thing
         * Climb rope
         * Auto delivery a gear
 
