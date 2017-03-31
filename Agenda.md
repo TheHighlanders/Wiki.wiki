@@ -3,21 +3,16 @@
 ## Next meeting:
 * permission slips!!
 
+* See the below link for [tasks](Steamworks) to do before the competition, and at the competition.
+
 * review the following: [video](https://files.slack.com/files-pri/T34QRB68K-F4RJMKGH2/targettracking20170125.mp4)
+    * changes?
+    * 
 
-* Discussion of communication, records of plans, etc
-   * What are our goals? 
-   * How we can achieve our goals?
+* Pack up the goods.
 
-* Updates on tasks needed to be done before districts
-    * documentation of district championships for Piper article (to be interviewed interviewed) David, Adriana, Gabe
+* Piper article (to be interviewed interviewed) David, Adriana, Gabe
 
-   
-
-* See the below link for tasks. [tasks](Steamworks)
-
-## Competition season:
-See [Steamworks landing page](Steamworks)
 
 ## Offseason:
 
