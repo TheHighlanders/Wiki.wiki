@@ -5,15 +5,12 @@
 # To do list for April 5th
 
 ## Generic
-* documentation of district championships for Piper article (either interviewed, or write one)
 * Snacks
     * request list for snacks from parents 
         * Add a way for people to subscribe to team site 
-    * Costco (Ruby, 4/1/17)
-    * Rides ()
+
 * Trash bag for pit.
-* Transpiration for tools, robot cart, etc
-* Improve bumpers 
+* Transportation for tools, robot cart, etc
 
 ## Mechanical
 * Smaller / Better DS (Owen and Gabe, 3/31/17)
