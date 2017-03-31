@@ -9,9 +9,7 @@
     * changes?
     * 
 
-* Pack up the goods.
-
-* Piper article (to be interviewed interviewed) David, Adriana, Gabe
+* Pack up gear for district championships
 
 
 ## Offseason:
