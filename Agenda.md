@@ -9,7 +9,7 @@
     * changes?
     * 
 
-* Pack up gear for district championships
+* Pack up for district championships
 
 
 ## Offseason:
