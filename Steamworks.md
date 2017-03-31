@@ -1,6 +1,8 @@
 # Table of contents
 * [To Do before district champs](Steamworks#to-do-list-for-april-5th)
+* [To Do after district champs]()
 * [Jobs at district champs](Steamworks#jobs-at-district-champs)
+
 
 # To do list for April 5th
 
@@ -38,6 +40,9 @@
 ## Software
 * Turbo Boost (Baxter, 4/1) -- Done, needs testing for April 6th?
 * Laptop -- extra DS laptop incase one breaks. ()
+
+# To Do after District Championships
+* Piper article (to be interviewed interviewed) David, Adriana, Gabe
 
 # Jobs at district champs
 Sign up list to know what people are doing?
