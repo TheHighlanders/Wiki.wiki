@@ -9,10 +9,6 @@
 
 * See the below link for [tasks](Steamworks) to do before the competition, and at the competition.
 
-* review the following: [video](https://files.slack.com/files-pri/T34QRB68K-F4RJMKGH2/targettracking20170125.mp4)
-    * changes?
-    * 
-
 * Pack up for district championships
 
 
