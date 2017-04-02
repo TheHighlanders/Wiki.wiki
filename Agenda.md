@@ -4,7 +4,8 @@
 * permission slips!!
 * What to order from Automation direct
    * [Cable ties?](https://www.automationdirect.com/adc/Shopping/Catalog/Wiring_Solutions/Cable_Ties_-a-_Accessories/Cable_Tie_Mounts_(natural_-a-_black)#start=0&sort=price+asc)
-   *
+   * [Pliers and crimping tools?](https://www.automationdirect.com/adc/Shopping/Catalog/Tools_-a-_Test_Equipment/Pliers,_Stripping_-a-_Crimping_Tools#start=0&sort=price+asc)
+   * 
 
 * See the below link for [tasks](Steamworks) to do before the competition, and at the competition.
 
