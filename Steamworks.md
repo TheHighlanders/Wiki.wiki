@@ -13,6 +13,7 @@
         * changing driving station? (smaller)
 * Trash bag for pit.
 * Transportation for tools, robot cart, etc
+* Redeem rest of vouchers in KOP.
 
 ## Mechanical
 * Smaller / Better DS (Owen and Gabe, 3/31/17)
