@@ -1,6 +1,6 @@
 # Brownouts
 
-The below is duplicated from the [roboRIO User Manual](roboRIO User Manual.pdf).
+The below is duplicated from the [roboRIO User Manual]roboRIO-User-Manual.pdf).
 
 ## Input Voltage Brownout Behavior
 
