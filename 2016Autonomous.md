@@ -59,7 +59,7 @@ When we put the camera on the robot and drove to the peg running target tracking
 Our communications use UDP to send the the X - Y position of the center of the target, it’s height, and width to the roboRIO which controls the motion of the robot. The only problem we had with this was when our robot radio was programed for competition. FRC switched to a new radio this year and still has some bugs. We were able to quickly resolve this issue by switching back to last years radio.
 
 ## Robot motion
-#### See [RustyComms repo](https://www.github.com/TheHighlanders/RustyComms) for code]
+#### See [RustyComms repo](https://www.github.com/TheHighlanders/RustyComms) for code
 
 Of the six paths that the robot can take to deliver a gear to the peg in the autonomous period of the game there are only three unique paths. Given that all the paths are equal in point value, I decided to start by writing software to deliver a gear to the center paths. 
 
