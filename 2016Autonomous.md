@@ -5,11 +5,11 @@ In the FIRST FRC 2017 Steamworks game there are two main ways to score points; t
 
 Robots begin the match touching one of two walls (the gray sections on the left and right of below diagram) each of which are about 20 feet wide. Centered on the field beginning about 9 feet away from each of the walls are regular hexagon shaped towers. On the three adjacent faces closest to the walls there are pegs extending normal from the tower to which robots can deliver gears. Below, in black, are six paths which a robot could follow to deliver a gear to the pegs.
 
-![](2016Autonomous/Screen%20Shot%202017-03-23%20at%2012.53.17.851%202.png)
+[fixMe!](2016Autonomous/Screen%20Shot%202017-03-23%20at%2012.53.17.851%202.png)
 
 On either side of each of these pegs there are two pieces of retroreflective tape. 
 
-![](2016Autonomous/Screen%20Shot%202017-03-23%20at%2012.53.02.339.png)
+[fixMe](2016Autonomous/Screen%20Shot%202017-03-23%20at%2012.53.02.339.png)
 
 Depending on the initial position of the robot the robot will have to travel between 7 and 15 feet in order to deliver a gear. This motion must place the peg reliably within an 6 inch wide area on the front of our robot or the gear will not be delivered. 
 
