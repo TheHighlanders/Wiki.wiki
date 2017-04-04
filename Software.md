@@ -10,7 +10,24 @@ This page details our software both as an archive of past years, and as a set of
 ### [Tutorials](softwaretutorials)
 Tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
 
+
+### Teaching for next year
+
+* Create a modified auto program
+* use data logger to measure health of batteries.
+* Target identification of a new target
+
+
 ### Current Projects
+* Fix data logger
+
+### Future Projects
+## Faster image processing
+
+* how much latency do we really have?
+* where is it from?
+* Lets mitigate it!
+
 ## Kalman Filters
 * [Introduction](http://www.bzarg.com/p/how-a-kalman-filter-works-in-pictures/#mjx-eqn-matrixupdate)
     * An example of what they are good for
