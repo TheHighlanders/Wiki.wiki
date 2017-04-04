@@ -27,9 +27,9 @@ An introduction in computer vision as it related to FRC.
 ### [Sensors](Sensors)
 All about sensors; what they are good and bad at, and how we can use them
 
-#### [Very Simple Robot](Very Simple Robot)
+#### [Very Simple Robot](Very%20Simple%20Robot)
 This is an introduction to using subsystems and commands.
 
-##### [Challenge: Drive back and forth v1](Challenge -- Drive back and forth v1)
-##### [Challenge: Drive back and forth v2](Challenge -- Drive back and forth v2)
-#####[Challenge: Figure-eights!](Challenge -- Figure-eights)
+##### [Challenge: Drive back and forth v1](Challenge%20--%20Drive%20back%20and%20forth%20v1)
+##### [Challenge: Drive back and forth v2](Challenge%20--%20Drive%20back%20and%20forth%20v2)
+#####[Challenge: Figure-eights!](Challenge%20--%20Figure-eights)
