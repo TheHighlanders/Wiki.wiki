@@ -5,11 +5,11 @@ In the FIRST FRC 2017 Steamworks game there are two main ways to score points; t
 
 Robots begin the match touching one of two walls (the gray sections on the left and right of below diagram) each of which are about 20 feet wide. Centered on the field beginning about 9 feet away from each of the walls are regular hexagon shaped towers. On the three adjacent faces closest to the walls there are pegs extending normal from the tower to which robots can deliver gears. Below, in black, are six paths which a robot could follow to deliver a gear to the pegs.
 
-[fixMe!](2016Autonomous/Screen%20Shot%202017-03-23%20at%2012.53.17.851%202.png)
+![](2016Autonomous/field.jpg)
 
 On either side of each of these pegs there are two pieces of retroreflective tape. 
 
-[fixMe](2016Autonomous/Screen%20Shot%202017-03-23%20at%2012.53.02.339.png)
+![](2016Autonomous/targetDrawing.jpg)
 
 Depending on the initial position of the robot the robot will have to travel between 7 and 15 feet in order to deliver a gear. This motion must place the peg reliably within an 6 inch wide area on the front of our robot or the gear will not be delivered. 
 
@@ -36,18 +36,18 @@ For every set of two rectangles recorded by the first abstract level of target i
 
 Below is a screen shot of my initial target identification identifying a mock target.
 
-![](./2016Autonomous/Screen%20Shot%202017-03-28%20at%2009.56.03.045%202.png)
+![](2016Autonomous/identifyVOne.jpg)
 
 Scoring potential targets proved to be difficult. I quickly realized that for each test I needed to return a score independent of the distance the camera is to the target so that the software could equally well detect close and far targets. After this modification I realized that every test was returning a wide range of different scores for real targets. After using mathematica to to try and find a function which would return high values for false positives and low values for real targets, I came across the sigmoidal function. Creating a composite function of this with a linear function enabled me to return low values for probably real targets, and high values for probably false targets. Targets which are more than 30% away from their expected results are immediately rejected. This function provides slopes which allow targets to almost fail one test due to distortion without causing false negatives.
 
 Below is a plot of the function:
 
-![](2016Autonomous/Screen%20Shot%202017-01-27%20at%2013.24.39.423.png)
+![](2016Autonomous/scoreFunc.jpg)
 
 
 In the end I used three tests; checking if they are of similar heights, checking if they are the expected distance apart in the X axis, and checking if they are the expected distance apart in the Y axis. Each of these tests generates a score which is added together to generate a score for each potential target. The lowest scoring potential target with a score under 50 is considered to be the real target. If no potential target matches this requirement then no target is detected for that frame. Below is a screenshot of this tracking.
 
-![](2016Autonomous/Screen%20Shot%202017-03-28%20at%2010.26.40.488.png)
+![](2016Autonomous/identifyVTwo.jpg)
 
 
 When we put the camera on the robot and drove to the peg running target tracking we realized that the peg can sometimes cover one of the target’s breaking it into two squares. This was quickly resolved by modifying the tests for similar size, and changing how we calculate the expected X axis distance of the two target pieces to be based on the larger of the two pieces not the average.
