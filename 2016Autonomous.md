@@ -19,7 +19,8 @@ There are a number of different sensors that we can use on our robot, however ma
 
 My solution had two main aspects; target detection in each frame of the video, and executing robot motion from metadata about the target location. Due to the tendency of computer vision to be computationally expensive, I choose to run the target identification software on a different linux computer and use UDP to send the data to the roboRIO (the robot motion control computer) over ethernet.
 
-## Target identification[^See [https://www.github.com/TheHighlanders/RustyCommsVision](https://www.github.com/TheHighlanders/RustyCommsVision) for code]
+## Target identification
+#### See [RustyCommsVision repo](https://www.github.com/TheHighlanders/RustyCommsVision) for code
 
 Computer vision feature detection is always easier when the features to be detected are very unique in an image. One of the simplest ways to do this is to make them bright. FIRST FRC encourages team to use vision identification by making all of their targets out of retroreflective tape. Retroreflective tape reflects incoming light rays back towards their source. We choose to place a green ring light around our camera. The use of a ring means that the light emitted by the ring will be selectively reflected by the target back towards the camera. This makes the target appear to be much brighter than the background due to the effective selective illumination from the ring light. We choose to use the color green for the same reason it is used in television studios; that is that it is not commonly found indoors.
 
@@ -57,7 +58,8 @@ When we put the camera on the robot and drove to the peg running target tracking
 
 Our communications use UDP to send the the X - Y position of the center of the target, it’s height, and width to the roboRIO which controls the motion of the robot. The only problem we had with this was when our robot radio was programed for competition. FRC switched to a new radio this year and still has some bugs. We were able to quickly resolve this issue by switching back to last years radio.
 
-## Robot motion[^See [https://www.github.com/TheHighlanders/RustyComms](https://www.github.com/TheHighlanders/RustyComms) for code]
+## Robot motion
+#### See [RustyComms repo](https://www.github.com/TheHighlanders/RustyComms) for code]
 
 Of the six paths that the robot can take to deliver a gear to the peg in the autonomous period of the game there are only three unique paths. Given that all the paths are equal in point value, I decided to start by writing software to deliver a gear to the center paths. 
 
