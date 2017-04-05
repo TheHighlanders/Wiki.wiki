@@ -4,7 +4,7 @@
 * [Introduction](#introduction)
 * [Opencv](#opencv)
     * [Python Documentation](#python-tutorials-and-documentation)
-    * [Python installation] (#python-installations)
+    * [Python installation](#python-installations)
 
 - - - 
 
@@ -16,13 +16,15 @@ There are two parts to computer vision in FRC:
 2. Aiming robot
 
 ### Finding Targets
-Our vision repository for finding targets in FRC Steamworks is [RustyCommsVision](https://github.com/TheHighlanders/RustyCommsVision).  Visit [me](2017Autonomous) to read about how our code works.
+Click [here](2017Autonomous) to read about our 2017 Steamworks auto code. 
 
-[Retroflection](Retroflection) makes this fairly easy. Here is a [video](https://www.youtube.com/watch?v=ZNIlhVzC-4g) by FRC 1261 showing a basic approach.
+[Retroflection](Retroflection) makes this fairly easy.
+Here is a [video](https://www.youtube.com/watch?v=ZNIlhVzC-4g) by FRC 1261 showing an approach. 
 
 See [opencv](#opencv) to start working with computer vision.
 
 ### Aiming Robot
+Click [here](2017Autonomous) to read about our 2017 Steamworks auto code. 
 
 Once we know where the target is within our video feed, we need move the robot to interact with the playing field.
 This can either be done by aiming a shooter to fire a projectile at at target, or by moving the robot so that it can fire a projectile in a consistent manner.
