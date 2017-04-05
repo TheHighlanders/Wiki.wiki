@@ -7,10 +7,6 @@
 # To do list for April 5th
 
 ## Generic
-* Snacks
-    * request list for snacks from parents 
- * 3D print brackets,
-        * changing driving station? (smaller)
 * Trash bag for pit.
 * Transportation for tools, robot cart, etc
 * Redeem rest of vouchers in KOP.
