@@ -10,13 +10,21 @@
 
 ## Introduction
 
+Click [here](2017Autonomous) to read about our 2017 Steamworks what our autonomous software does and how it works 
+
+## The below is outdated, and needs work to improvement
+* limitations of vision
+* merging vision with other sensors // sensor fusion
+* remove robot navigation, make own page; vision only for positioning
+* add page on motion control. Even if we are not yet using fancy functions, they are important to know about
+
+
 There are two parts to computer vision in FRC:
 
 1. Finding the targets
 2. Aiming robot
 
 ### Finding Targets
-Click [here](2017Autonomous) to read about our 2017 Steamworks auto code. 
 
 [Retroflection](Retroflection) makes this fairly easy.
 Here is a [video](https://www.youtube.com/watch?v=ZNIlhVzC-4g) by FRC 1261 showing an approach. 
