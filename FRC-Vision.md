@@ -16,7 +16,7 @@ There are two parts to computer vision in FRC:
 2. Aiming robot
 
 ### Finding Targets
-Our vision repository for finding targets in FRC Steamworks is [RustyCommsVision](https://github.com/TheHighlanders/RustyCommsVision).  
+Our vision repository for finding targets in FRC Steamworks is [RustyCommsVision](https://github.com/TheHighlanders/RustyCommsVision).  Visit [me](2017Autonomous) to read about how our code works.
 
 [Retroflection](Retroflection) makes this fairly easy. Here is a [video](https://www.youtube.com/watch?v=ZNIlhVzC-4g) by FRC 1261 showing a basic approach.
 
