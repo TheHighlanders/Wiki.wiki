@@ -109,6 +109,7 @@ Break up into groups interested in each of the following, do a bit of research. 
 * Swerve Drive
 * Ball thrower
 * Improve bumpers (offseason)
+* stock wood and other things for fast prototyping 
 
 
 ### Software
