@@ -28,6 +28,13 @@ Break up into groups interested in each of the following, do a bit of research. 
     * At middle schools
 * Should we make a leadership head position for the above type tasks? see [Leadership](Leadership) for more details about what our head positions are already.
 
+### business
+
+* student lead fundraising of money,
+* student lead budgeting and allocation of money.
+    * heads need to be involved. 
+
+
 ### Community Outreach
 
 * interactive presentation of robot at Kennedy school
@@ -104,17 +111,7 @@ Break up into groups interested in each of the following, do a bit of research. 
 
 
 ### Software
-* Re write auto gear delivery to be much faster; 1-2 seconds
-    * using motion control (trapezoidal curves?)
-    * using vision for position, and encoder/ gyro for motion
-    * Kalman filters :)
-* Auto ball thrower
-* Kalman filters for position of robot
-    * encoder,
-    * Gyro
-    * Accelerometer
-    * Camera
-* Vision low latency, stereo depth map, and more
+See [software](Software). 
 
 
 
