@@ -18,7 +18,8 @@
 Break up into groups interested in each of the following, do a bit of research. Come back together and make a decision matrix to determine what we want to focus our resources on. The decision matrix will probably lead directly into the mission statement. Funding will probably also be high on our priority list.
 
 ### General
-
+ 
+* who is leading meetings?
 * Create mission statement
 * Create business plan
 * possible study hall before meetings start? 
