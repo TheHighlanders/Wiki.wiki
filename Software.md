@@ -4,21 +4,19 @@ This page details our software both as an archive of past years, and as a set of
 ## TOC
 * [Tutorials](#tutorials)
 * [Current Projects](#current-projects)
-* [To Do](#to-do)
 * [Archive](#archive)
-
-### [Tutorials](softwaretutorials)
-Tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
-
 
 ### Teaching for next year
 
+* start weekly meetings
 * Use data logger to measure health of batteries.
 * Autoball shooter, a whole team offseason practice project. 
 
-
 ### Current Projects
 * Fix data logger
+
+### [Tutorials](softwaretutorials)
+Tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
 
 ### Future Projects
 ## Faster image processing
