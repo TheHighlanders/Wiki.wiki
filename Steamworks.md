@@ -8,18 +8,11 @@
 
 ## Generic
 * Trash bag for pit.
-* Transportation for tools, robot cart, etc
 * Redeem rest of vouchers in KOP.
 
 ## Mechanical
-* Smaller / Better DS (Owen and Gabe, 3/31/17)
 * Lip on cart to prevent things from falling off 
 * 80/20 we only have one more bar of 10-10 (not for competition move me to shopping list)
-* modifying cart
-    * Adding handles to cart 
-    * Making it easier to aline robot on cart 
-    * replacing wheels? 
-
 
 ## Scouting
 * How is data entry going to happen?
@@ -46,7 +39,7 @@ Sign up list to know what people are doing?
 
 ## field
 * drive team
-* photography
+* photography (media pass)
 
 ## Bleachers
 
