@@ -13,9 +13,8 @@ Tutorials for setting up your computer for software development, writing robot c
 
 ### Teaching for next year
 
-* Create a modified auto program
-* use data logger to measure health of batteries.
-* Target identification of a new target
+* Use data logger to measure health of batteries.
+* Autoball shooter, a whole team offseason practice project. 
 
 
 ### Current Projects
