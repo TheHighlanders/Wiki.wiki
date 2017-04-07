@@ -108,6 +108,7 @@ Try to get Dean's list award
 
 
 ### Mechanical
+* tool training.  
 * Swerve Drive
 * Ball thrower
 * Improve bumpers (offseason)
