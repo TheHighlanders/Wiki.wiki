@@ -117,6 +117,11 @@ Try to get Dean's list award
 ### Software
 See [software](Software). 
 
+### Scouting
 
+* plan how scouting will work best; data collection, data collation, and data analysis;
+    * automated digitization?
+        * scantron (ask Mr Friedman Abou the one Maloney uses)
+    * an app? 
 
 # Continuing topics, OR details to be filed away into other pages:
