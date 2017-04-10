@@ -1,7 +1,17 @@
 # The Agenda for next week's introduction meeting
 
 ## Next meeting:
-* permission slips!!
+* Finalize who is going to FIRST FRC STL
+* Document budget for STL and where money is coming from for each item
+    * City of Somerville
+    * Parents 
+    * local companies / entities
+* return camera equipment to rm 314
+* Call FIRST to determine when the robot has to arrive 
+* discuss replacing the gear handler
+    * CAD robot
+    * shopping list
+
 
 * What to order from Automation direct
    * [Cable ties?](https://www.automationdirect.com/adc/Shopping/Catalog/Wiring_Solutions/Cable_Ties_-a-_Accessories/Cable_Tie_Mounts_(natural_-a-_black)#start=0&sort=price+asc)
