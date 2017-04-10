@@ -34,11 +34,14 @@ These are the most broad decisions ranging from otherwise uncategorized decision
 ## Roles
 
 * Software = David
+* Scouting = Baxter
 * Electrical = Jiahui
 * Community Outreach = Ruby
 * Drive Team = Gabe
 * Mechanical = Owen
 * Safety = Adriana
+* Finances = ?
+
 
 ### Admin group
 
@@ -67,12 +70,4 @@ These are the most broad decisions ranging from otherwise uncategorized decision
 
 ### Drive team
 
-* Will be done later. 1-2 weeks into build season. 
-#### Tentatively:
-
-
-* Mechanical
-* Electrical
-* Software
-* Finance
-* PR
+* plan for next year. 
