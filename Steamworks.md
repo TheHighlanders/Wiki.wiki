@@ -1,24 +1,13 @@
 # Table of contents
-* [To Do before district champs](Steamworks#to-do-list-for-april-5th)
-* [To Do after district champs](Steamworks#to-do-after-district-championships)
-* [Jobs at district champs](Steamworks#jobs-at-district-champs)
+* [To Do before St. Louis](Steamworks#to-do-list-for-april-5th)
+* [To Do after St. Louis](Steamworks#to-do-after-district-championships)
+* [Jobs at St. Louis](Steamworks#jobs-at-district-champs)
 
 
-# To do list for April 5th
-
-## Generic
+# To do for St. Louis
+## General
 * Trash bag for pit.
-* Redeem rest of vouchers in KOP.
-
-## Mechanical
-* Lip on cart to prevent things from falling off 
-* 80/20 we only have one more bar of 10-10 (not for competition move me to shopping list)
-
-## Scouting
-* How is data entry going to happen?
-    * Excel?
-    * Google Sheets?
-    * Libre office?
+* Piper article (to be interviewed interviewed) David, Adriana, Gabe
 
 ## Community-Outreach
 * Acrylic -- the gears were a hit let's make like 5-8 sheets this time. 
@@ -27,12 +16,20 @@
     * Sashes?
 * Encouraged to wear a uniform 
 
-## Software
-* Turbo Boost (Baxter, 4/1) -- Done, needs testing for April 6th?
-* Laptop -- extra DS laptop incase one breaks. ()
+## Scouting
+    * How are other teams going to access the data?
+    * how are other teams going to enter the data?
+    * what happens when there is duplicate data for 1 match?
 
-# To Do after District Championships
-* Piper article (to be interviewed interviewed) David, Adriana, Gabe
+
+# To do for after St. Louis
+
+## Generic
+* Redeem rest of vouchers in KOP.
+
+## Mechanical
+* 80/20 we only have one more bar of 10-10 (not for competition move me to shopping list)
+
 
 # Jobs at district champs
 Sign up list to know what people are doing?
