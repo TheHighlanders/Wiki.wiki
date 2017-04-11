@@ -33,14 +33,14 @@ These are the most broad decisions ranging from otherwise uncategorized decision
 
 ## Roles
 
-* Software = David
+* Software = David (Senior)
 * Scouting = Baxter
-* Electrical = Jiahui
+* Electrical = Jiahui (Senior)
 * Community Outreach = Ruby
 * Drive Team = Gabe
 * Mechanical = Owen
-* Safety = Adriana
-* Finances = ?
+* Safety = Adriana (Senior)
+* Finances = Thomas
 
 
 ### Admin group
