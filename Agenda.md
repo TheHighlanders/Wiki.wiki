@@ -2,12 +2,9 @@
 
 ## Next meeting:
 * Finalize who is going to FIRST FRC STL
-* Document budget for STL and where money is coming from for each item
-    * City of Somerville
-    * Parents 
-    * local companies / entities
-* return camera equipment to rm 314
-* Call FIRST to determine when the robot has to arrive 
+    * All Team Heads
+    * Drive team
+
 * discuss replacing the gear handler
     * CAD robot
     * shopping list
