@@ -22,7 +22,3 @@
 * Train the team how to act safe
 * Remind us when we make mistakes
 * Keep track of all injuries
-
-### Drive team
-
-* plan for next year. 
