@@ -1,15 +1,13 @@
+## Current Sub Teams 
 
-## Roles
-
-* Software = David (Senior)
+* [Safety](Safety) = Adriana (Senior)
+* [Finances](Finances) = Thomas
+* [Software](Software) = David (Senior)
+* [Mechanical](MechEng) = Owen
 * Scouting = Baxter
 * Electrical = Jiahui (Senior)
 * Community Outreach = Ruby
 * Drive Team = Gabe
-* Mechanical = Owen
-* Safety = Adriana (Senior)
-* Finances = Thomas
-
 
 #### Requirements of head
 
@@ -28,4 +26,3 @@
 ### Drive team
 
 * plan for next year. 
-
