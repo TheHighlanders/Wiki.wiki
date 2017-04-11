@@ -21,18 +21,17 @@
     * how are other teams going to enter the data?
     * what happens when there is duplicate data for 1 match?
 
-
-# To do for after St. Louis
-
 ## Generic
 * Redeem rest of vouchers in KOP.
+
+
+# To do for after St. Louis
 
 ## Mechanical
 * 80/20 we only have one more bar of 10-10 (not for competition move me to shopping list)
 
 
 # Jobs at district champs
-Sign up list to know what people are doing?
 
 ## field
 * drive team
@@ -50,7 +49,6 @@ Sign up list to know what people are doing?
 ## pits
 * Organize the pit for fast and safe access
 * trash bag
-* we need shelves
 * Talk to other team's scouting teams
 * Fix mechanical things that break
 * Manage Batteries - keep them charged
@@ -70,7 +68,6 @@ Sign up list to know what people are doing?
 * Brought media attention to STEM with Scout
 * Brought media attention to STEM through Somerville Journal article
 
-# Bring to events // add to me!
 
 ### Safety 
 * [ ] Hearing Protection
