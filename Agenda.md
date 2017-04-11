@@ -1,14 +1,12 @@
 # The Agenda for next week's introduction meeting
 
 ## Next meeting:
-* Finalize who is going to FIRST FRC STL
-    * All Team Heads
-    * Drive team
+* Permission slips for St. Louis
+* Payment for St. Louis // @mfriedman with questions
 
 * discuss replacing the gear handler
     * CAD robot
     * shopping list
-
 
 * What to order from Automation direct
    * [Cable ties?](https://www.automationdirect.com/adc/Shopping/Catalog/Wiring_Solutions/Cable_Ties_-a-_Accessories/Cable_Tie_Mounts_(natural_-a-_black)#start=0&sort=price+asc)
