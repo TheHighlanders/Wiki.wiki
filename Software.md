@@ -8,12 +8,22 @@ This page details our software both as an archive of past years, and as a set of
 
 ### Teaching for next year
 
-* start weekly meetings
-* Use data logger to measure health of batteries.
-* Autoball shooter, a whole team offseason practice project. 
+* Active gear handler (Thanks FRC 1519!)
+    * Framework code to make it move
+    * Research in what movements it has to accomplish to pick up gears, travel with them, and deposit them
+    * Software to accomplish each of the above movements
+        * Simple joystick input is an option to help test and research for our robot specifically.
+        * Auto movements to improve efficiency and flow to reduce cycle times.
+ 
+* Fix Data Logger
+    * Try logging to a specific IP and PORT
 
-### Current Projects
-* Fix data logger
+* Use data logger to measure health of batteries.
+
+* Auto ball shooter aiming and firing
+    * While still
+    * While moving
+    * How do we cancel this if an error occurs
 
 ### [Tutorials](softwaretutorials)
 Tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
