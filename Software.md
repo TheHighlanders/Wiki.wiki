@@ -8,6 +8,13 @@ This page details our software both as an archive of past years, and as a set of
 
 ### Teaching for next year
 
+* Test and comment RGB code
+
+* Fix Data Logger
+    * Try logging to a specific IP and PORT?
+
+* Use data logger to measure health of batteries.
+
 * Active gear handler (Thanks FRC 1519!)
     * Framework code to make it move
     * Research in what movements it has to accomplish to pick up gears, travel with them, and deposit them
@@ -15,10 +22,7 @@ This page details our software both as an archive of past years, and as a set of
         * Simple joystick input is an option to help test and research for our robot specifically.
         * Auto movements to improve efficiency and flow to reduce cycle times.
  
-* Fix Data Logger
-    * Try logging to a specific IP and PORT
 
-* Use data logger to measure health of batteries.
 
 * Auto ball shooter aiming and firing
     * While still
