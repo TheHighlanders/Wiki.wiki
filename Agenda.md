@@ -16,7 +16,7 @@ make sure to use both washers and tighten one bolt, then add another
 
 **MAKE SURE THEY ARE TIGHT**
 
-use 4 screws to attach plywood with bumpers to 4 posts inside crate
+use 4 screws to attach plywood(square with corners cut out found near sinks in Fabville) with bumpers to 4 posts inside crate
 
 Add all removed phillips head screws
 
