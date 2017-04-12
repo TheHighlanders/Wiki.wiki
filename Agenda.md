@@ -2,7 +2,7 @@
 
 ## Next meeting:
 
-## Things To Do To Crate
+## Things To Do To Crate Before Shipping!
 
 Unscrew all phillips head screws on side with less screws
 
@@ -23,6 +23,8 @@ Add all removed phillips head screws
 add more phillips head screws along side of crate that has less
 
 finish shipping paperwork
+
+## Other stuff.
 
 * Permission slips for St. Louis
 * Payment for St. Louis // @mfriedman with questions
