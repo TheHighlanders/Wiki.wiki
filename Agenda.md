@@ -1,32 +1,10 @@
 # The Agenda for next week's introduction meeting
 
-## Next meeting:
-
-## Things To Do To Crate Before Shipping!
-
-Unscrew all phillips head screws on side with less screws
-
-make sure ratchet straps are tight
-
-use zip ties to attach bumpers to piece of plywood
-
-replace 4 bolts holding movers dolly onto the inside of the crate with new longer bolts
-
-make sure to use both washers and tighten one bolt, then add another
-
-**MAKE SURE THEY ARE TIGHT**
-
-use 4 screws to attach plywood(square with corners cut out found near sinks in Fabville) with bumpers to 4 posts inside crate
-
-Add all removed phillips head screws
-
-add more phillips head screws along side of crate that has less
-
-finish shipping paperwork
 
 ## Other stuff.
 
 * Permission slips for St. Louis
+
 * Payment for St. Louis // @mfriedman with questions
 
 * discuss replacing the gear handler
