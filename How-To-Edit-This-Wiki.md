@@ -7,7 +7,7 @@ To edit this wiki, you can:
 - Click the edit button and edit the markdown online.
 - Clone the git repository; then push changes to make them appear here.
 The git repository can be found at:
-[https://github.com/SHSSRobotics/Wiki.wiki.git](https://github.com/SHSSRobotics/Wiki.wiki.git)
+[https://github.com/TheHighlanders/Wiki.wiki.git](https://github.com/TheHighlanders/Wiki.wiki.git)
 
 
 # Markdown Examples
