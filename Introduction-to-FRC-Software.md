@@ -73,4 +73,4 @@ Command groups are simply a few commands chained to run in series or parallel.
 
  
 
-For a detailed overview, please see [FRC Java Programing.pdf](FRC_Java_Programming.pdf>)
+For a detailed overview, please see [FRC Java Programing.pdf](FRC_Java_Programming.pdf)
