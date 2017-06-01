@@ -4,7 +4,7 @@ The other classes that we use on our robot will be discussed [below](Introductio
 
 ## Table of Contents
 * [Introduction](#main-classes)
-* (Other Resources)(#other-resources)
+* [Other Resources](#other-resources)
 
 ## Main Classes
 ### Subsystems
