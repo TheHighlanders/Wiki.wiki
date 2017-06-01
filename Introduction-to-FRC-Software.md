@@ -2,6 +2,10 @@
 There are two main types of classes that we use on our robot; commands and subsystems.  
 The other classes that we use on our robot will be discussed [below](Introduction-to-FRC-Software#other-classes).
 
+## Table of Contents
+* [Introduction](#main-classes)
+* (Other Resources)(#other-resources)
+
 ## Main Classes
 ### Subsystems
 
@@ -71,6 +75,9 @@ Command groups are simply a few commands chained to run in series or parallel.
 
 
 
- 
+ ## Other Resources
 
-For a detailed overview, please see [FRC Java Programing.pdf](FRC_Java_Programming.pdf)
+* For a detailed overview of WPILIb please see [FRC Java Programing.pdf](FRC_Java_Programming.pdf)
+* For referencing wpilib API please see the [WPILib JavaDocs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+* For referencing java API please see the [Java SE 8 JavaDocs](http://docs.oracle.com/javase/8/docs/api/index.html)
+* 
