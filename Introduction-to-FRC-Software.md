@@ -15,6 +15,7 @@ Subsystems provide a framework for generic actions. These are typically reading 
 - Drivetrain
     - Reads value of Gyroscope,
     - Writes speed of motors
+        - Depending on the type of drive train this subsystem may need to calculate each motor speed from given target rotational and translational velocities. The important thing to remember is that the subsystem is not making the choices it is only executing them.
 
 - Rollers
     - Sets speed of rollers
