@@ -80,4 +80,4 @@ Command groups are simply a few commands chained to run in series or parallel.
 * For a detailed overview of WPILIb please see [FRC Java Programing.pdf](FRC_Java_Programming.pdf)
 * For referencing wpilib API please see the [WPILib JavaDocs](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 * For referencing java API please see the [Java SE 8 JavaDocs](http://docs.oracle.com/javase/8/docs/api/index.html)
-* 
+* If you have any questions about anything feel free to contact David any time at david.matthews@mosaicsystems.com
