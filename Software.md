@@ -6,6 +6,10 @@ This page details our software both as an archive of past years, and as a set of
 * [Current Projects](#current-projects)
 * [Archive](#archive)
 
+
+### [Tutorials](softwaretutorials)
+Tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
+
 ### Teaching for next year
 
 * Test and comment RGB code
@@ -29,8 +33,6 @@ This page details our software both as an archive of past years, and as a set of
     * While moving
     * How do we cancel this if an error occurs
 
-### [Tutorials](softwaretutorials)
-Tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
 
 ### Future Projects
 ## Faster image processing
