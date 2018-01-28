@@ -13,3 +13,7 @@
 [Some Firmware Updates](https://wpilib.screenstepslive.com/s/currentCS/m/cs_hardware/l/216217-updating-and-configuring-pneumatics-control-module-and-power-distribution-panel)  
 [Status Light Reference USEFUL FOR DEBUGGING](https://wpilib.screenstepslive.com/s/currentCS/m/cs_hardware/l/144972-status-light-quick-reference)  
 [General Troubleshooting](https://wpilib.screenstepslive.com/s/currentCS/m/cs_hardware/l/599754-robot-preemptive-troubleshooting)  
+
+## General Resources
+The Compass Alliance is a collection of FRC resources
+[The Compass Alliance](https://www.thecompassalliance.org/build-a-robot-resources)
