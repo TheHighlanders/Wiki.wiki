@@ -15,5 +15,5 @@
 [General Troubleshooting](https://wpilib.screenstepslive.com/s/currentCS/m/cs_hardware/l/599754-robot-preemptive-troubleshooting)  
 
 ## General Resources
-The Compass Alliance is a collection of FRC resources
+The Compass Alliance is a collection of FRC resources  
 [The Compass Alliance](https://www.thecompassalliance.org/build-a-robot-resources)
