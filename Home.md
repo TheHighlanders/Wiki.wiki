@@ -2,32 +2,32 @@
 
 ## This wiki will:
 
-- Detail our plans for all projects,
-- Provide a history as to what we have done.
-- Be a resource for new members learning the FRC software,
+- Be a resource for new members 
+- Provide a history as to what we have done
 
 This wiki follows wikipedia's model of: **Be Bold!**
+***Go for it!*** If you are in doubt of whether you should make a [change](How%20To%20Edit%20This%20Wiki); make the change. Input is very valuable!
 
-***Go for it!*** If you are in doubt of whether you should make a [change](How%20To%20Edit%20This%20Wiki); make the change.
-Your input is very valuable!
-Our best ideas have come from collaboration!
-This is a space to help facilitate our collaboration.
-
-
-### [Safety](Safety)
-Rules and regulations regarding safety
-
-### [Steamworks!](Steamworks)
-The home page for our Steamworks season
-
+## Subteams
+Below are resources and projects for the following subteams:
 ### [Software](SoftwareTutorials)
 Software projects and resources
+
+### [Electrical](Electrical)
+Electrical resources and info
 
 ### [Mechanical Eng](MechEng)
 MechEng projects and resources
 
+### [Strategy](Strategy)
+Overall FRC Strategy.
+
 ### [Sponsors](Sponsors)
 Our amazing sponsors and other related resources
 
-### [Strategy](Strategy)
-Overall FRC Strategy.
+### [Safety](Safety)
+Rules and regulations regarding safety
+
+### Older Seasons
+#### [Steamworks!](Steamworks)
+The home page for our Steamworks season
