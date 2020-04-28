@@ -23,7 +23,9 @@ Commands use many methods to define a robot's action. When a programmer creates 
 * **end()**: This has the code for what the robot should do after _isFinished()_ returns true. This method is also called when the command is interrupted.
 
 ## OI,Constants,RobotContainer,and Robot  
-In command based under the robot package, you are given 4 files called RobotContainer,Constants,Robot, and Main. However Main should not be changed and should be left alone. 
+In command based under the robot package, you are given 4 files called RobotContainer,Constants,Robot, and Main. 
+
+**However Main should not be changed and should be left alone.**
 
 ### OI
 The OI (Operator Interface) is a class where you declare and get information from other operator interface devices such as joystick, xbox controllers, and wii remotes.
@@ -31,18 +33,19 @@ The OI (Operator Interface) is a class where you declare and get information fro
 OI was changed in WPILib's 2020 update. However we create a new file for OI instead, which is why the file is still there in our 2020 code. 
 
 ### Constants
-Constants was called RobotMap in years previous to 2020, which is why in later code there is a file called RobotMap. While the name is different, the purpose is the same. RobotMap sets up mapping for device ports and is a good place to declare constant variables. The team uses it for physical wiring of the robot. We use the Constants file to set up motor controllers and buttons on the control panel.
+Constants was called RobotMap in years previous to 2020, which is why in later code there is a file called RobotMap. While the name is different, the purpose is the same. RobotMap sets up mapping for device ports and is a good place to declare constant variables. The team uses it for physical wiring of the robot. We use the Constants file to set up [motor controllers](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/control-system-hardware.html?highlight=Motor%20Controllers#motor-controllers) and buttons on the control panel.
 
 ### RobotContainer
 This is where a lot of the robot code is declared. The robot's subsystems and commands are defined in RobotContainer, along with OI devices, and commands, and mapping buttons to commands.
 
 ### Robot
-Robot runs the control of when commands are run and it will always run first. It also stores the information from Subsystems and in the OI. It also sets up the robot for each part of the game (autonomous, and teleop) as well as disable, enable, and test. 
+Robot runs the control of when commands are run and it will always run first. It also stores the information from Subsystems and in the OI. It also sets up the robot for each part of the game (Autonomous, and Teleop) as well as Enable, Disable, and Test. 
 
 ## Other Resources
 
-* Overview of WPILib (Note this was last updated in 2017 so some information may be out of date):  [FRC Java Programing.pdf](FRC_Java_Programming.pdf)
 * WPILib API: [WPILib JavaDocs](https://docs.wpilib.org/en/latest/index.html)
+* Overview of WPILib (Note this was last updated in 2017 so some information may be out of date):  [FRC Java Programing.pdf](FRC_Java_Programming.pdf)
 * Java API: [Java SE 8 JavaDocs](http://docs.oracle.com/javase/8/docs/api/index.html)
+* Java Basics: [Codecademy](https://www.codecademy.com/catalog/language/java) 
 
 If you have any questions about anything feel free to ask questions in the #software channel on Slack
