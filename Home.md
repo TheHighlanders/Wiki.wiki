@@ -17,9 +17,6 @@ This is a space to help facilitate our collaboration.
 ### [Safety](Safety)
 Rules and regulations regarding safety
 
-### [Leadership](Leadership)
-Details about how leadership works on *The Highlanders*
-
 ### [Steamworks!](Steamworks)
 The home page for our Steamworks season
 
