@@ -1,19 +1,15 @@
 # Software Tutorials
-## TOC
-* [Setting Up Your Development Environment](#setting-up-your-development-environment)
-* [Introduction to FRC Software](#introduction-to-frc-software)
-* [Git](#using-git)
-* [FRC Vision](#frc-vision)
-* [Sensors](#sensors)
+This page includes different types of resources/tutorials to learn software for FRC. If you have any questions, feel free to send a message in #software on Slack. 
 
+### Learning Java
+There are many resources out there to learn Java, the programming language our team uses to program. 
+A good, free resource that is commonly used by the team is [Codecademy](https://www.codecademy.com/catalog/language/java) 
 
 ### [Setting Up Your Development Environment](Setting%20Up%20Your%20Software%20Development%20Environment)
-Eclipse, Git, WPI FRC Plugins, etc.
-
+How to get VSCode, Github, WPILib FRC Plugins set up.
 
 ### [Introduction to FRC Software](Introduction%20to%20FRC%20Software)
-
-An introduction to how the FRC system interacts and runs commands.
+An introduction to code structure and how it works
 
 ### [Using Git](Git)
 
@@ -26,7 +22,4 @@ An introduction in computer vision as it related to FRC.
 
 ### [Sensors](Sensors)
 All about sensors; what they are good and bad at, and how we can use them
-
-#### [Very Simple Robot](Very%20Simple%20Robot)
-This is an introduction to using subsystems and commands.
 
