@@ -20,7 +20,7 @@ Rules and regulations regarding safety
 ### [Steamworks!](Steamworks)
 The home page for our Steamworks season
 
-### [Software](Software)
+### [Software](SoftwareTutorials)
 Software projects and resources
 
 ### [Mechanical Eng](MechEng)
