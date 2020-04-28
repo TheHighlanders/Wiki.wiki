@@ -1,37 +1,21 @@
 # Setting Up Your Software Development Environment
 
-## WPI Stuff
-You will need to get eclipse and install the WPI FRC Plugins. See the following page from WPI on how to do this. [https://wpilib.screenstepslive.com/s/4485/m/13503/l/599679-installing-eclipse-c-java](https://wpilib.screenstepslive.com/s/4485/m/13503/l/599679-installing-eclipse-c-java)
+### WPILib and VSCode
+First you will need to get VSCode and the WPILib FRC Plugins. The following page from WPILib explains how to get VSCode and the WPILib FRC Plugins. [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html)
 
-## Team 6201 Specific stuff
+### Github Desktop
+To contribute to the team's Github, you will need to download Github Desktop. Github Desktop works with Mac and Windows. Instructions to download Github Desktop can be found here [https://desktop.github.com/](https://desktop.github.com/)
+If you do not have a Github account, make sure you create one. It is free to create an account. You can create an account with the following link [https://github.com/join?source=header-home](https://github.com/join?source=header-home)
 
-### Getting needed Programs
-You will need git: [https://git-scm.com/downloads](https://git-scm.com/downloads)
+### FRC Driver Station
+In order to drive the robot, you will need the FRC Driver Station. This is not required, however if you want to download it you can. **You can only download the FRC Driver Station if you have Windows.** Instructions to download the FRC Driver Station can be found here [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/frc-game-tools.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/frc-game-tools.html)
 
-With Windows:
+## Getting the team's code on your computer
+(Images will be added later)
+To get the team's code on your computer, open up Github Desktop. Then go to file > Clone Repository.
+A smaller screen will pop up. Go to the tab that has "URL". The URL of the repository for the current FRC season will go here. 
+If you want to get the code/repository for the 2020 season, you would put [https://github.com/TheHighlanders/Infinite-Recharge-2020](https://github.com/TheHighlanders/Infinite-Recharge-2020)   
 
-*  You will also need tortoisegit. [https://tortoisegit.org/download](https://tortoisegit.org/download)
+For the local path, create a folder somewhere on your laptop. It does not matter where you put the folder or what you name it, however it will help if it's somewhere easy to find. After you create a folder, go back to Github Desktop and click on "Choose". Then you find your folder or put the path in the text box. Once you are done, click "Clone".
 
-With Mac:
-
-* If you have a program you like, please list it here.
-
-With Linux:
-
-* If you have a program you like, please list it here.
-
-### Getting our FRC software on your computer
-
-Windows:
-
-* Here is a quick video showing how to do this: 
-
-
-[![FRC 6201 Software Development Environment](http://img.youtube.com/vi/GHth6qCBZ5g/0.jpg)](https://youtu.be/GHth6qCBZ5g "FRC 6201")
-
-Mac:
-
-* Please refer to Windows on how to do this; OR email dmatthewsshs@gmail.com for help.
-
-#### Notes
-* If you can record your screen, it would be great to get operating specific videos.
+If you run into any issues, feel free to send a message in #software on Slack and we will be happy to help
