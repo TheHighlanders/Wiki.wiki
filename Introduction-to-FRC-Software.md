@@ -6,6 +6,7 @@ There are also different types of classes such as Robot class, RobotContainer cl
 
 ## Subsystems and Commands
 **Subsystems** are what defines the the capabilities of each mechanism on the robot. Some examples are intakes, ball shooter, and drive train
+
 **Commands** are the operation of the robot, utilizing the capabilities that are in the subsystems. 
 An example is: If your robot code has a subsystem for a ball shooter, the program would have a command for shooting the balls called Shoot that ejects the game piece.  
 
