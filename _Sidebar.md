@@ -1,7 +1,7 @@
 [Home](Home)  
 
 [Software Resources/Tutorials](softwaretutorials)
-
+[Electrical](Electrical)
 [Useful Links](Useful-Links) 
      
 [Shopping request form](https://docs.google.com/forms/d/e/1FAIpQLSdR5QuD609lnjdkIJbFv5WDqe_9OcKkF4mnnim4nz57qvfo5Q/viewform)  
