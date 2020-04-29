@@ -19,9 +19,6 @@ Electrical and Mechanical resources and info
 ### [Strategy](Strategy)
 Overall FRC Strategy.
 
-### [Sponsors](Sponsors)
-Our amazing sponsors and other related resources
-
 ### [Safety](Safety)
 Rules and regulations regarding safety
 
