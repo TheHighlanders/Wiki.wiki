@@ -10,7 +10,7 @@ This wiki follows wikipedia's model of: **Be Bold!**
 
 ## Subteams
 Below are resources and projects for the following subteams:
-### [Software](SoftwareTutorials)
+### [Software](https://github.com/TheHighlanders/Wiki/wiki/Software)
 Software projects and resources
 
 ### [Hardware](Hardware)
