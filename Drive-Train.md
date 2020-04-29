@@ -100,4 +100,5 @@ Designing
 Make sure the inside gear dimeter will fit in the shafts
 Look at the outside diameter to replace gears and make sure it fits 
 Most common FIRST gear is 200P
-	
+
+[Types of Drive-Trains](https://seamonsters-2605.github.io/sketches/mecanum/)
