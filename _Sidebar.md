@@ -1,11 +1,14 @@
 [Home](Home)  
 
-[Software Resources/Tutorials](softwaretutorials)
-[Electrical](Electrical)
+[About Us](About-Us)  
+
+[Software](https://github.com/TheHighlanders/Wiki/wiki/Software)
+
+[Hardware](Hardware)
 
 [Useful Links](Useful-Links) 
+
+
      
-
-
-[About Us](About-Us)   
+ 
  
