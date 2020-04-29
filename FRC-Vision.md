@@ -1,56 +1,30 @@
 # FRC Vision
+When we talk about vision, we are referring to camera vision, which is using camera on the robot. Vision is used often in FRC. It can be used to help drivers navigate the field, and it can also be used during autonomous/teleop to track targets to score points. 
+The first time the team used vision tracking in autonomous was in 2017 game Steamworks.  Since then, we use vision tracking for autonomous. 
 
-## Table of Contents
-* [Introduction](#introduction)
-* [Opencv](#opencv)
-    * [Python Documentation](#python-tutorials-and-documentation)
-    * [Python installation](#python-installations)
+#### RetroReflective tape
+Each year there is strips of RetroReflective tape near targets on the field. The tape acts as an object to track during the game. By using a green LED ring and putting it on the camera, we are able to detect the RetroReflective tape better.
+By using programs such as GRIP, we are able to track the target and use that information to move/align the robot autonomously 
 
-- - - 
+## GRIP
+[GRIP](https://wpiroboticsprojects.github.io/GRIP/#/) (Graphically Represented Image Processing) is an application for creating and deploying computer vision algorithms for FIRST Robots teams. GRIP makes the process of creating a vision tracking program easier by having a simple layout, which is mainly clicking, dragging and sliding values. 
+After 2017, we moved over to GRIP to create our autonomous vision tracking. 
+We were successfully able to create a program that lines up the robot to the target for the 2020 game Infinite Recharge. 
 
-## Introduction
+Our 2017 vision code was successful but complex. We didn't use GRIP, instead we used straight up openCV, which is an open source computer vision library, and Python. 
+To learn more about our 2017 vision code, you can [click here](2017Autonomous)
 
-Click [here](2017Autonomous) to read about our 2017 Steamworks what our autonomous software does and how it works 
+## Network tables 
+Network tables allow you to communicate to your roboRIO from an off board co-processor. 
+More information on Network tables can be found [here](https://docs.wpilib.org/en/latest/docs/software/networktables/networktables-intro.html)
 
-## The below is outdated, and needs work to improvement
-* limitations of vision
-* merging vision with other sensors // sensor fusion
-* remove robot navigation, make own page; vision only for positioning
-* add page on motion control. Even if we are not yet using fancy functions, they are important to know about
+### 2020 Align Code breakdown
+Our 2020 Align Code was mainly written by our member, Adriana, using GRIP and Network tables. The code found the RetroReflective tape and aligned the robot to the center of the tape. This helped us shoot the powercells (balls) in the goal. This code was used in autonomous and teleop. 
 
+We used GRIP to generate code that isolated the RetroReflective tape in the camera feed. The generated code was then edited so we could take the image from the camera feed and use that to send information to the robot. This was done by getting putting a bounding box on the image and then sending that information into Network tables. This code did not run on the roboRIO, it ran on an off board co-processor which was a Raspberry Pi. 
+More information on how this was done can be found [here](https://docs.wpilib.org/en/latest/docs/software/vision-processing/raspberry-pi/index.html)
 
-There are two parts to computer vision in FRC:
+The vision code can be found [here](https://github.com/TheHighlanders/2020-Vision-/blob/master/src/main/java/JavaPipeLine.java) and the changes made are in lines 74 to 114
 
-1. Finding the targets
-2. Aiming robot
+To get the robot to align, the Network tables where sent over to the robot code. A simplified example can be found [here](https://github.com/TheHighlanders/Infinite-Recharge-2020/blob/Align-Branch/2020BABYYODA/src/main/java/frc/robot/commands/AlignCmd.java). 
 
-### Finding Targets
-
-[Retroflection](Retroflection) makes this fairly easy.
-Here is a [video](https://www.youtube.com/watch?v=ZNIlhVzC-4g) by FRC 1261 showing an approach. 
-
-See [opencv](#opencv) to start working with computer vision.
-
-### Aiming Robot
-Click [here](2017Autonomous) to read about our 2017 Steamworks auto code. 
-
-Once we know where the target is within our video feed, we need move the robot to interact with the playing field.
-This can either be done by aiming a shooter to fire a projectile at at target, or by moving the robot so that it can fire a projectile in a consistent manner.
-
-In FRC Steamworks, we will be positioning a gear on a spike with this data. This will either be done by a combination of driving the robot, and possibly fine tuning by moving a gear deliver subsystem. Current designs [here](SteamGearDeposition)
-
-## Opencv
-
-openCV is an open source computer vision library.
-
-To use opencv, you probably will want to use Python or C++. Java does not have a way to easily display images to the screen. This is essential for debugging.
-
-### Python Tutorials and documentation
-* [docs.opencv.org](http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_tutorials.html)
-
-
-### Python installations
-
-* [Ubuntu 16.04](http://www.pyimagesearch.com/2016/10/24/ubuntu-16-04-how-to-install-opencv/) // This has been tested and works
-* [macOS](http://www.pyimagesearch.com/2015/06/15/install-opencv-3-0-and-python-2-7-on-osx/) // Untested
-* [Windows](http://docs.opencv.org/3.0-beta/doc/py_tutorials/py_setup/py_setup_in_windows/py_setup_in_windows.html#install-opencv-python-in-windows) // Untested
