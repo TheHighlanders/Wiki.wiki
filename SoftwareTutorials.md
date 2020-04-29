@@ -16,10 +16,4 @@ An introduction to code structure and how it works
 Git is more than just a tool for keeping track of a history, it is mainly a tool for working together.
 Git allows teams to work in parallel on projects related to each other, and merge these sub-projects together into larger projects.
 
-### [FRC Vision](FRC-Vision)
-
-An introduction in computer vision as it related to FRC.
-
-### [Sensors](Sensors)
-All about sensors; what they are good and bad at, and how we can use them
 
