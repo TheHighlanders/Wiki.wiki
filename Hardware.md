@@ -1,7 +1,7 @@
 Our team has combined Electrical and mechanical into one subteam which we call Hardware. This page has tutorials and resources for beginners and goes into some detail about the team's pass projects 
 
 # Electrical
-### Tutorials and resources for beginners 
+### Tutorials and resources 
 [Intro to basic FRC electronics](Electrical): This page covers the basic electronics that are on a FRC robot
 
 [Pneumatics](Pneumatics): This page covers Pneumatics and how they work
@@ -12,7 +12,7 @@ Our team has combined Electrical and mechanical into one subteam which we call H
 
 # Mechanical
 
-### Tutorials and resources for beginners 
+### Tutorials and resources 
 [Drive trains](Drive-Train): This page covers the different types of Drive trains in FRC 
 
 
