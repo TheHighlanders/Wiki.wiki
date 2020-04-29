@@ -13,11 +13,8 @@ Below are resources and projects for the following subteams:
 ### [Software](SoftwareTutorials)
 Software projects and resources
 
-### [Electrical](Electrical)
-Electrical resources and info
-
-### [Mechanical Eng](MechEng)
-MechEng projects and resources
+### [Hardware](Hardware)
+Electrical and Mechanical resources and info
 
 ### [Strategy](Strategy)
 Overall FRC Strategy.
