@@ -1,5 +1,5 @@
-# Software Tutorials
-This page includes different types of resources/tutorials to learn software for FRC. If you have any questions, feel free to send a message in #software on Slack. 
+# Getting Started
+This page has different links explaining how to get started. Here you will find how to learn java, setting up your computer and an intro to FRC software. If you have any questions, feel free to send a message in #software on Slack. 
 
 ### Learning Java
 There are many resources out there to learn Java, the programming language our team uses to program. 
