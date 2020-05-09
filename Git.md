@@ -1,3 +1,5 @@
+Git is more than just a tool for keeping track of a history, it is mainly a tool for working together. Git allows teams to work in parallel on projects related to each other, and merge these sub-projects together into larger projects.
+
 # Git
 ## How git works
 Git is a distributed version control tool, developed for the development of the linux kernel -- the underlying software of all Linux operating systems.
