@@ -21,7 +21,3 @@ Overall FRC Strategy.
 
 ### [Safety](Safety)
 Rules and regulations regarding safety
-
-### Older Seasons
-#### [Steamworks!](Steamworks)
-The home page for our Steamworks season
