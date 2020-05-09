@@ -1,4 +1,4 @@
-Our team has combined Electrical and mechanical into one subteam which we call Hardware. This page has tutorials and resources for beginners and goes into some detail about the team's pass projects 
+Our team has combined Electrical and mechanical into one subteam which we call Hardware. This page has tutorials and resources for beginners and goes into some detail about the team's past projects 
 
 # Electrical
 ### Tutorials and resources 
