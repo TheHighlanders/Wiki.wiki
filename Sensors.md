@@ -47,12 +47,12 @@ For information on the software for this sensor, click [here](https://docs.wpili
 
 For information on the hardware for this sensor, click [here](https://docs.wpilib.org/en/latest/docs/hardware/sensors/encoders-hardware.html#encoders-hardware)
 
-## Digital Inputs
+### Digital Inputs
 Digital Inputs are any sensor that can be connected to the roboRIO. An example that is commonly used on the team is the Limit Switch. The roboRIO can support 10 digital inputs. Digital inputs only have two states which are "high" and "low". The roboRIO will default the sensor to "high". 
 
 For information on the hardware for these types of sensors, click [here](https://docs.wpilib.org/en/latest/docs/hardware/sensors/digital-inputs-hardware.html#digital-inputs-hardware)
 
 For information on the hardware for these types of sensors, click [here](https://docs.wpilib.org/en/latest/docs/software/sensors/digital-inputs-software.html#digital-inputs-software)
 
-## Cameras
+### Cameras
 Cameras do count as sensors because we can use them to detect vision targets. We also used them to see and navigate the field during a match. 
