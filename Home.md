@@ -5,8 +5,8 @@
 - Be a resource for new members 
 - Provide a history as to what we have done
 
-This wiki follows wikipedia's model of: **Be Bold!**
-***Go for it!*** If you are in doubt of whether you should make a [change](How%20To%20Edit%20This%20Wiki); make the change. Input is very valuable!
+If you want to make a helpful change or edit, go for it! 🎉  If you are not sure on how to use Markdown or make a change, check the page [here](How%20To%20Edit%20This%20Wiki)
+
 
 ## Subteams
 Below are resources and projects for the following subteams:
