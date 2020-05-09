@@ -3,6 +3,10 @@ This page has tutorials and resources and goes into some detail about the team's
 ## Tutorials and Resources 
 [Getting Started](https://github.com/TheHighlanders/Wiki/wiki/Software:-Getting-Started): This page has tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
 
+[Using Git and Github](Git)
+Git is more than just a tool for keeping track of a history, it is mainly a tool for working together.
+Git allows teams to work in parallel on projects related to each other, and merge these sub-projects together into larger projects.
+
 [Introduction to FRC Software](https://github.com/TheHighlanders/Wiki/wiki/Introduction-to-FRC-Software): This page gives an introduction to the structure of FRC programming and how it works
 
 [FRC Vision](FRC-Vision): An introduction in computer vision as it related to FRC.
