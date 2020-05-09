@@ -11,9 +11,3 @@ How to get VSCode, Github, WPILib FRC Plugins set up.
 ### [Introduction to FRC Software](Introduction%20to%20FRC%20Software)
 An introduction to code structure and how it works
 
-### [Using Git](Git)
-
-Git is more than just a tool for keeping track of a history, it is mainly a tool for working together.
-Git allows teams to work in parallel on projects related to each other, and merge these sub-projects together into larger projects.
-
-
