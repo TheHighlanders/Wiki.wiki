@@ -1,4 +1,4 @@
-# Setting Up Your Software Development Environment
+This page has links and tutorials for setting up your computer for software development.
 
 ### WPILib and VSCode
 First you will need to get VSCode and the WPILib FRC Plugins. The following page from WPILib explains how to get VSCode and the WPILib FRC Plugins. [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html)
