@@ -1,8 +1,7 @@
 This page has tutorials and resources and goes into some detail about the team's pass projects as well as possible future projects. 
 
 ## Tutorials and Resources 
-### Learning Java
-There are many resources out there to learn Java, the programming language our team uses to program. 
+**Learning Java**:There are many resources out there to learn Java, the programming language our team uses to program. 
 A good, free resource that is commonly used by the team is [Codecademy](https://www.codecademy.com/catalog/language/java) 
 
 [Setting Up Your Development Environment](Setting%20Up%20Your%20Software%20Development%20Environment)
