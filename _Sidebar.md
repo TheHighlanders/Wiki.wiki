@@ -1,7 +1,7 @@
 [Home](Home)  
 
 [Software](https://github.com/TheHighlanders/Wiki/wiki/Software)
-* [Getting Started](https://github.com/TheHighlanders/Wiki/wiki/softwaretutorials)
+* [Getting Started](https://github.com/TheHighlanders/Wiki/wiki/Software:-Getting-Started)
 * [Intro to FRC Software](https://github.com/TheHighlanders/Wiki/wiki/Introduction-to-FRC-Software)
 
 [Hardware](Hardware)
