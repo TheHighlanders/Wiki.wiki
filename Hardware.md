@@ -4,6 +4,9 @@ Our team has combined Electrical and mechanical into one subteam which we call H
 ### Tutorials and resources 
 [Intro to basic FRC electronics](Electrical): This page covers the basic electronics that are on a FRC robot
 
+[Sensors](Sensors): This page covers the main sensors used on the team. It includes definitions of each sensor and basic terms. 
+(**Note**: This page does include some software links but if you are trying to learn about the hardware, you can ignore them) 
+
 [Pneumatics](Pneumatics): This page covers Pneumatics and how they work
 
 [What are Brownouts](Brownouts): This page covers what a Brownout in FRC is
