@@ -7,7 +7,8 @@ This page has tutorials and resources and goes into some detail about the team's
 
 [FRC Vision](FRC-Vision): An introduction in computer vision as it related to FRC.
 
-[Sensors](Sensors): All about sensors; what they are good and bad at, and how we can use them
+[Sensors](Sensors): This page covers the main sensors used on the team. It includes definitions of each sensor and basic terms. 
+(**Note**: This page does include some hardware links but if you are trying to learn about the software, you can ignore them) 
 
 
 ## Past Projects 
