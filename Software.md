@@ -1,15 +1,13 @@
 This page has tutorials and resources and goes into some detail about the team's pass projects as well as possible future projects. 
 
 ## Tutorials and Resources 
-**Learning Java**:There are many resources out there to learn Java, the programming language our team uses to program. 
+**Learning Java**: There are many resources out there to learn Java, the programming language our team uses to program. 
 A good, free resource that is commonly used by the team is [Codecademy](https://www.codecademy.com/catalog/language/java) 
 
-[Setting Up Your Development Environment](Setting%20Up%20Your%20Software%20Development%20Environment)
+[Setting Up Your Development Environment](Setting%20Up%20Your%20Software%20Development%20Environment): 
 This page has tutorials for setting up your computer for software development. Which is how to get VSCode, Github, WPILib FRC Plugins set up.
 
-[Using Git and Github](Git)
-Git is more than just a tool for keeping track of a history, it is mainly a tool for working together.
-Git allows teams to work in parallel on projects related to each other, and merge these sub-projects together into larger projects.
+[Using Git and Github](Git): This page covers what is Git and Github
 
 [Introduction to FRC Software](https://github.com/TheHighlanders/Wiki/wiki/Introduction-to-FRC-Software): This page gives an introduction to the structure of FRC programming and how it works
 
