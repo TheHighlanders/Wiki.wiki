@@ -5,9 +5,7 @@ This page has tutorials and resources and goes into some detail about the team's
 A good, free resource that is commonly used by the team is [Codecademy](https://www.codecademy.com/catalog/language/java) 
 
 [Setting Up Your Development Environment](Setting%20Up%20Your%20Software%20Development%20Environment)
-How to get VSCode, Github, WPILib FRC Plugins set up.
-
-[Getting Started](https://github.com/TheHighlanders/Wiki/wiki/Software:-Getting-Started): This page has tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
+This page has tutorials for setting up your computer for software development. Which is how to get VSCode, Github, WPILib FRC Plugins set up.
 
 [Using Git and Github](Git)
 Git is more than just a tool for keeping track of a history, it is mainly a tool for working together.
