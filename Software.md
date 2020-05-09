@@ -1,7 +1,7 @@
 This page has tutorials and resources and goes into some detail about the team's pass projects as well as possible future projects. 
 
 ## Tutorials and Resources 
-[Getting Started](softwaretutorials): This page has tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
+[Getting Started](https://github.com/TheHighlanders/Wiki/wiki/Software:-Getting-Started): This page has tutorials for setting up your computer for software development, writing robot code using WPILib, and using git.
 
 [Introduction to FRC Software](https://github.com/TheHighlanders/Wiki/wiki/Introduction-to-FRC-Software): This page gives an introduction to the structure of FRC programming and how it works
 
