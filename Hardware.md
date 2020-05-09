@@ -18,6 +18,7 @@ Our team has combined Electrical and mechanical into one subteam which we call H
 ### Tutorials and resources 
 [Drive trains](Drive-Train): This page covers the different types of Drive trains in FRC 
 
+[CAD resources](https://github.com/TheHighlanders/Wiki/wiki/CAD-Resources): This page covers CAD Resources (NOT UP TO DATE)
 
 ### Past projects 
 2017 FRC Steamworks Build Season
