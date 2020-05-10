@@ -1,54 +1,39 @@
-# Strategy Overview from a presentation in 2016
+# This is a work in progress. It's not done!
 
-* Introduction to Design and Competition Strategies
-* Expand our knowledge base // new resources, technology, and strategy.
-* Expand our capabilities // technology, etc.
-* Jumpstart our build season
-* Get newcomers up to speed
+# Intro
+Strategy is important because it is the main key to success. You can have a mediocre robot but a good strategy and still have success. Strategy can be strategy for the build season and it can be strategy for the competition. This page will mainly focus on strategy during the build season and during the competition. 
 
+# Kickoff - Build Season
+**Make sure everyone is reading the game manual**
 
-NUTRONS meet’s twice a week and in summers.
+# Build Season
+**FRC No.4334 (2012)**
+* Could play some defense, and feed high goal for other teams.
 
-* Pre season // training
-* Post season // veterans, other fun projects.
+**FRC No.1114 (2008)**
+* Very simple robot!
+* Best ball handler
+* Fastest robot
 
+**FRC No.610 (2013)**
+* Average looking robot.
+* Extremely well driven
+	* 7 cycles // 30 disks in regionals.
+	* Very well practiced.
+* Added features as the season progressed.
+* Added a simple 10 point climber
 
-## What is Success? // today’s focus is On-Field Success
-* Inspiration is a goal of all FIRST teams.
-### Can lead to:
-* Enhance team pride
-* Expand base of talent
-	* new students
-	* new mentors
-	* more involved parents
-* Building momentum // get your team exposed
-	* local media
-	* attracts potential sponsors
-### Setting goals
-* Set achievable goals and stretch goals
-	* Small tangible steps
-	* 0.0015% of FRC teams won the Championship...
-### Progression of Steps...
-* Being chosen for an elimination alliance (top %65)
-* Ranking in the top 8, and choosing an alliance (top %20)
-* making it to the finals (top ~15%)
-* Winning an event (top ~8%)
-* Winning a judged award
-	* Preparation and training can help your chances
-	* Rookies have access to specific Rookie awards (worth a lot of points and can help get into the District Championship)
-### An example goal for our team.
-* Manage our time and our goals.
-	* See Pneumatic attempt
-* Finish ping pong ball launcher
-* Safety
-
-
-## Celebrate Failure // don’t criticize, work on how to improve.
-* We will all fail to reach our goal at some points. Analyze these for how we can do better.
-	* Poor strategic decisions
-	* Poor execution of ideas
-	* Plain old bad luck
-* Greet this with a smile, and use this as fuel to push even harder.
+# Where to start?
+* Evaluate yourself
+	* Know your limits
+	* You know yourself the best
+	* Be honest
+* Come Prepared
+	* Drive Practice?
+	* Watch other events
+	* Playbook, or planned ideas
+* Dedicated Strategy Team
+	* Scouting Team works with Strategy with Coach works with Drive team
 
 # Breaking Down “The Game” - Day 1:
 * Is a whole seminar in itself...
@@ -110,10 +95,6 @@ What our are abilities?
 		* How do these intertwine?
 			* Low-bar and Scaling the tower both can’t be 1’s.
 			* How can we grow into these goal?
-	* Ex Nutrons 2016.
-		* 1. Drive
-		* 2. Go under low bar
-		* 3. Etc.
 	* Do basic things really well, not everything okay.
 		* have a plan how to get better as the competitions proceed.
 * Specifically what does our robot **need** todo.
@@ -147,18 +128,92 @@ Can we actually achieve the things our robot is required to do?
 	* Often not.
 * More times than not, the BEST robots are the simple, effective ones.
 
-### COTS // Commercial Off-The-Shelf
-* Items able to be commonly purchased from vendors
-* Like anything, there are good and bad COTS times
-* Focus on critical components
-* Spend less time constructing intermediate systems that can create weak points
 
-### Other COTS Tips
-* Pay attention to KOP Vouchers!
-	* You get Free stuff
-* FIRST Choice
-	* Every team is allocated Points for a special AndyMark Website every year- More *free* Stuff
+# Competition 
 
+## Before your competition
+### Plan and organize!
+It is very helpful to spend the meeting before your competition organizing your tools and planning what you are bringing to a competition and what isn't. 
+If you have spares, they should be easy to find. Finding spares last minute can be stressful. It might be helpful to plan a pit layout
+
+### Pick who is a Driver and Operator
+There are a few things that should be figured out way before your competition. Drive team should be figured out sooner than later so you can start driver practice early. Driver practice is very important! You can have an amazing robot but if no one can drive it well, your team wouldn't do well. Driver practice is not only for the driver, it is also for your operator. An operator is a second driver that doesn't drive, it controls another part of the robot such as an intake or an outtake or a climber. It should be figured out who is the operator sooner than later as well so they can get practice. 
+
+### Scouting
+Scouting is when you have a group of team members take notes on robots and their performance during competitions. The team members who are scouting are commonly called scouts or scouters. The information they collect is very important and can help you create a strategy before a match and create a list of teams to pick during alliance selection.
+
+Even though we have survived competitions without scouting, it is still very important and how scouting is going to work during a competition should be figured out. In the past we have created a sheet that scouters fill out during a match and once the match was done, they gave the paper to someone who would take that info and put it in a spread sheet. In recent years, we did group scouting with The Green Alliance. However that wasn't available to us in 2020 so we just made up a list which wasn't the best way of creating a pick list but it was something. 
+
+### Pit Crew
+A pit crew is a group of people who stay in the pits and help fix the robot in case something breaks. Having a good pit crew can make or break an event just as easily as drive team can. 
+They should be the only people in the pits including a safety captain and maybe one or two people who can talk to judges. 
+
+## During your competition
+During a competition, there is a lot going on. Discuss amongst Drive Team, Strategy, and Scouting about **Everyone’s** course of action
+
+### Driver(s) 
+STAY CALM. Do your jobs and stick to the strategy
+
+### Drive Coach
+Anything can happen during a match. Sometimes your robot breaks, or another robot breaks or the other alliance does something that changes your strategy completely. Therefore,They should also be prepared to change the strategy during the match and communicate it to everyone. This includes alliance partners and the human players. 
+
+### Scouting
+Keep notes on each team in each match!
+* Good robots + hard to work with means don’t bother.
+* Create a pick list.
+
+## Pre-Match
+* Decide On a team to talk to both partners at the same time.
+* For the alliances. Come together as all three teams.
+	* As a team, Discuss TEAM strategy
+		* Divide up what each team will work on.
+			* Wording is important.
+			* Don’t be selfish.
+		* Be open to change, don’t just give in
+		* Walk through all phases of the game.
+
+## Post Match
+* Debrief!
+	* Focus on both good & bad
+	* Always look for ways to improve
+* Stay hydrated and healthy
+* Take advantage of breaks
+* Get ready to repeat.
+-----------------------------------------------------------------------------------------------
+
+# Strategy Overview from a presentation in 2016
+
+
+## What is Success? // today’s focus is On-Field Success
+* Inspiration is a goal of all FIRST teams.
+### Can lead to:
+* Enhance team pride
+* Expand base of talent
+	* new students
+	* new mentors
+	* more involved parents
+* Building momentum // get your team exposed
+	* local media
+	* attracts potential sponsors
+
+### Setting goals
+* Set achievable goals and stretch goals
+	* Small tangible steps
+	* 0.0015% of FRC teams won the Championship...
+### Possible team goals
+* Being chosen for an elimination alliance (top %65)
+* Ranking in the top 8, and choosing an alliance (top %20)
+* making it to the finals (top ~15%)
+* Winning an event (top ~8%)
+* Winning a judged award
+	* Preparation and training can help your chances
+
+## Celebrate Failure // don’t criticize, work on how to improve.
+* We will all fail to reach our goal at some points. Analyze these for how we can do better.
+	* Poor strategic decisions
+	* Poor execution of ideas
+	* Plain old bad luck
+* Greet this with a smile, and use this as fuel to push even harder.
 
 # Big Takeaways...
 * Brainstorm!!!
@@ -170,76 +225,6 @@ Can we actually achieve the things our robot is required to do?
 
 - - -
 
-# At match strategy.
-## Why strategy is important.
-Strategy is the Key to Success
-- - -
-Good Strategy+Mediocre Robot
-vs.
-Great robot+Mediocre Strategy
-- - - 
-Good Strategy+Good Robot= WIN
-
-## Where to Start?
-
-* Evaluate yourself
-	* Know your limits
-	* You know yourself the best
-	* Be honest
-* Come Prepared
-	* Drive Practice?
-	* Watch other events
-	* Playbook, or planned ideas
-* Dedicated Strategy Team
-	* Scouting Team works with Strategy with Coach works with Drive team
-
-## Keep notes on each team in each match!
-* Good robots + hard to work with means don’t bother.
-* Create a pick list.
-
-
-## Pre-Match
-* Discuss amongst Drive Team, Strategy, and Scouting about **Everyone’s** course of action
-	* This will change every match depending on partners
-* Decide On a team to talk to both partners at the same time.
-* For the alliances. Come together as all three teams.
-	* As a team, Discuss TEAM strategy
-		* Divy up what each team will work on.
-			* Wording is important.
-			* Don’t be selfish.
-		* Be open to change, don’t just give in
-		* Walk through all phases of the game.
-
-## During the Match
-* Drivers - **stay calm**. Do your jobs, stick to the strategy.
-	* Don’t freak out! This is really bad.
-* Coach
-	* You are the Driver’s eyes and ears to the other robots
-	* You have to maintain communication between alliance partners (and your human player)
-	* Time Updates - They can’t see the clock
-		* Count down the last few seconds.
-		* Update every 5 - 10 seconds.
-	* Know your “playbook”
-	* Be prepared to change the strategy and communicate it.
-		* if an alliance team does not break the rock wall. Tell your driver, “Do the rock wall“
-
-## Post - Match
-* Debrief!
-	* If you have a match video right away, watch it!
-	* Focus on both good & bad
-	* Always look for ways to improve
-* Stay hydrated and healthy
-* Take advantage of breaks
-	* Albeit short ones...
-* Get ready to repeat.
-
-
-## Drive team selection
-Don’t be on both robot repair and drive team if at all possible.  
-Teach other members
- 
-
-
 ## Take-aways
 * Set well-founded goals for your team
 * Be honest with yourselves
@@ -250,30 +235,6 @@ Teach other members
 * Use COTS items as a method to simplify and add reliability to your designs 
 * The “Easy“ approach may require the most “Conjones”
 
-
-# FRC No.4334 (2012)
-* Could play some defense, and feed high goal for other teams.
-
-# FRC No.1114 (2008)
-* Very simple robot!
-* Best ball handler
-* Fastest robot
- - - -
-* Got here from design analysis.
-	* Very few costume parts.
-	* Few things could break.
-	* Finished 2 weeks early in build season.
-		* A simple robot can be amazing.
-
-
-# FRC No.610 (2013)
-* Average looking robot.
-* Extremely well driven
-	* 7 cycles // 30 disks in regionals.
-	* Very well practiced.
-* Added features as the season progressed.
-* Added a simple 10 point climber
-* 
 # Common Themes
 * Focus on core aspects:
 	* Simple
@@ -287,10 +248,6 @@ Teach other members
 * Minimize the useless wasted time,
 	* Have homework, Good communication, and get the homework done!
 	* Don’t meet everyday
-* Have a minimalist robot for software
-	* A plywood drivetrain?
-		* For practice on the robot + vision
-
 
 
 # Other Resources
