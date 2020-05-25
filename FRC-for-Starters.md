@@ -7,14 +7,14 @@ There are a lot of acronyms that are commonly used in the FRC community. This ca
 #### FIRST
 FIRST stands for For Inspiration and Recognition for Science and Technology. FIRST is the name of the nonprofit organization that runs the program. You can learn more about FIRST on their website [https://www.firstinspires.org/](https://www.firstinspires.org/)
 
-### FRC, FTC, FLL, FLLjr
+### FRC, FTC, FLL
 There are four different levels of FIRST that people can join in. The following levels are FRC,FTC,FLL,and FLLjr. 
 
-FRC stands for FIRST Robotics Competition. It is what you are competing in! You can find out more info [here]()
+* FRC stands for FIRST Robotics Competition. It is what you are competing in! You can find out more information [here](https://www.firstinspires.org/robotics/frc)
 
-FTC stands for FIRST Tech Challenge. You can find out more info [here]()
+* FTC stands for FIRST Tech Challenge. You can find out more information [here](https://www.firstinspires.org/robotics/ftc/)
 
-FLL and FLLjr. FLL stands for FIRST Lego League. You can find out more info [here]()
+* FLL stands for FIRST Lego League. You can find out more information [here](https://www.firstinspires.org/robotics/fll). 
 
 ### GP
 GP stands for Gracious Professionalism. Gracious Professionalism is part of the ethos of FIRST. According to the FIRST website, "It’s a way of doing things that encourages high-quality work, emphasizes the value of others, and respects individuals and the community."
