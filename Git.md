@@ -36,4 +36,4 @@ There are three main concepts that are commonly used when using Github. They are
 * **Branches**: Branches are different version of the code that are created by the user. Someone can create a copy of the master branch or other branches on the same repository. 
 
 ### Master Branch  
-When you first create a repository, there is a default branch called Master. It is strongly recommended that code that has been tested and works goes in Master. Code that hasn't been tested,and does not work yet should be put in another branch. Doing this allows you to always have a copy of the code that works. This can be very helpful and life saving during competitions.
+When you first create a repository, there is a default branch called Master. It is strongly recommended that code that has been tested and works goes in Master. **Code that hasn't been tested,and does not work yet should be put in another branch. NOT Master!** Creating different branches when you want to make a change allows you to always have a copy of the code that works. This can be very helpful and life saving during competitions.
