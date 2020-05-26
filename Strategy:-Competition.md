@@ -1,7 +1,7 @@
 # Intro
 Strategy is important because it is the main key to success. You can have a mediocre robot but a good strategy and still have a successful competition. Strategy can be strategy for the build season and it can be strategy for the competition. This page will mainly focus on strategy during the competition. 
 
-## Before your competition
+# Before your competition
 ### Plan and organize!
 It is very helpful to spend the meeting before your competition organizing your tools and planning what you are bringing to a competition and what isn't. 
 If you have spares, they should be easy to find. Finding spares last minute can be stressful. It might be helpful to plan a pit layout
@@ -17,7 +17,7 @@ They should be the only people in the pits including a safety captain and maybe 
 ### Scouting
 Scouting is when you have a group of team members take notes on robots and their performance during competitions. The scouting team works with the Drive coach and Drive team. The team members who are scouting are commonly called scouts or scouters. The information they collect is very important and can help you create a strategy before a match and create a list of teams to pick during alliance selection.
 
-## During your competition
+# During the competition
 During a competition, there is a lot going on. Discuss amongst Drive Team, Strategy, and Scouting about **Everyone’s** course of action
 
 ### Drive Coach
