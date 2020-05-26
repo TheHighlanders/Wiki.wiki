@@ -12,6 +12,7 @@ Our team has combined Electrical and mechanical into one subteam which we call H
 [What are Brownouts](Brownouts): This page covers what a Brownout in FRC is
 
 ### Past projects 
+Currently, there are no past projects
 
 # Mechanical
 
