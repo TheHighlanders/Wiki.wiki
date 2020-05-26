@@ -87,3 +87,6 @@ Design for Simplicity
 
 # Pick Your Driver and Operator 
 There are a few things that should be figured out way before your competition. Drive team should be figured out sooner than later so you can start driver practice early. Driver practice is very important! You can have an amazing robot but if no one can drive it well, your team wouldn't do well. Driver practice is not only for the driver, it is also for your operator. An operator is a second driver that doesn't drive, it controls another part of the robot such as an intake or an outtake or a climber. It should be figured out who is the operator sooner than later as well so they can get practice. 
+
+# Scouting 
+Even though we have survived competitions without scouting, it is still very important and how scouting is going to work during a competition should be figured out. In the past we have created a sheet that scouters fill out during a match and once the match was done, they gave the paper to someone who would take that info and put it in a spread sheet. In recent years, we did group scouting with The Green Alliance. However that wasn't available to us in 2020 so we just made up a list which wasn't the best way of creating a pick list but it was something. 
