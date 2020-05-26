@@ -20,7 +20,14 @@ aware of those around you. Don't run when carrying sharp tools. When putting the
 Make sure to keep the battery charging station clean and neat. Place your battery charger in an area where cooling air can freely circulate around the charger. Battery chargers can fail without proper ventilation. Do not charge the battery more than the manufacture's maximum recommended rate. 
 When the battery is charging make sure there isn't any signs of battery leakage or cracks in the case. 
  
-If the battery does leak, 
+If the battery does leak. The FIRST Safety Manual notes to do the following:
+1. Neutralize it by pouring the sodium bicarbonate on all wetted surfaces. The bicarbonate of soda itself is not dangerous, and will react with the acid in the electrolyte leaving a safe residue that can be disposed of in a conventional manner such as rinsing with water.
+2. Follow emergency handling instructions of the MSDS and notify Mentor.
+3. Put on the gloves before handling the battery.
+4. Place the battery in a leak-proof container for removal.
+5. Be sure to neutralize any acid on the gloves before removing and storing them.
+6. Seek medical attention if skin came into contact with any chemicals.
+7. Properly dispose of the battery, which is now a hazardous material.
 
 
 
