@@ -1,3 +1,5 @@
+# Not done
+
 # Intro
 Strategy is important because it is the main key to success. You can have a mediocre robot but a good strategy and still have a successful competition. Strategy can be strategy for the build season and it can be strategy for the competition. This page will mainly focus on strategy during the build season. 
  
