@@ -1,14 +1,14 @@
 # Welcome!
-This page will serve as a quick run down on what FRC is,what to expect once the robot building starts, what will you learn, and more. 
+This page will serve as a quick run down on what FRC is, what to expect once the robot building starts, what will you learn, and more. 
 This page will also give you a quick explanation of the team so you are all caught up. 
 
 # Robotics and acronyms
-There are a lot of acronyms that are commonly used in the FRC community. This can get confusing to those who are new to FRC. The following below explains what these acronyms are and what do they mean.
+There are a lot of acronyms that are commonly used in the FIRST and FRC community. This can get confusing to those who are new to FRC. The following below explains what these acronyms are and what do they mean.
 #### FIRST
-FIRST stands for For Inspiration and Recognition for Science and Technology. FIRST is the name of the nonprofit organization that runs the program. You can learn more about FIRST on their website [https://www.firstinspires.org/](https://www.firstinspires.org/)
+FIRST stands for For Inspiration and Recognition for Science and Technology. FIRST is the name of the nonprofit organization that runs the competitions. You can learn more about FIRST on their website [https://www.firstinspires.org/](https://www.firstinspires.org/)
 
 ### FRC, FTC, FLL
-There are four different levels of FIRST that people can join in. The following levels are FRC,FTC,FLL,and FLLjr. 
+There are four different levels of FIRST that people can join. The levels are FRC,FTC,FLL,and FLLjr. 
 
 * FRC stands for FIRST Robotics Competition. It is what you are competing in! You can find out more information [here](https://www.firstinspires.org/robotics/frc)
 
@@ -20,7 +20,7 @@ There are four different levels of FIRST that people can join in. The following 
 GP stands for Gracious Professionalism. Gracious Professionalism is part of the ethos of FIRST. According to the FIRST website, "It’s a way of doing things that encourages high-quality work, emphasizes the value of others, and respects individuals and the community."
 
 ### TBA
-TBA stands for The Blue Alliance. It is a website for finding team information and match videos and results from FRC. The Blue Alliance is an app for Apple and Android devices as well. It is very helpful to have this downloaded on your phone. Sometimes The Blue Alliance is called "Blue Alliance".
+TBA stands for The Blue Alliance. It is a website for finding team information and match videos and results from FRC. The Blue Alliance is an app for Apple and Android devices as well. It is very helpful to have this downloaded on your phone since The Blue Alliance also contains match schedules. 
 
 ### NE or NE FIRST
 NE stands for New England. NE FIRST stands for New England FIRST. Our team is in the NE FIRST district along with the other states in the New England region. 
@@ -38,7 +38,7 @@ FRC = FIRST Robotics Competition
 
 The Highlanders = That's our team name. The team picked its name in 2016 when we first started. 
 
-Our team has a[website](https://thehighlanders6201.weebly.com/), [Twitter](https://twitter.com/frc6201), [Instagram](https://www.instagram.com/frc6201/), and Facebook. Following us on these platforms is no needed, however it is nice to familiarize yourself with these so you know what information to give people if they would like to know more about our team.
+Our team has a [website](https://thehighlanders6201.weebly.com/), [Twitter](https://twitter.com/frc6201), [Instagram](https://www.instagram.com/frc6201/), and Facebook. Following us on these platforms is not needed, however it is nice to familiarize yourself with these so you know what information to give people if they would like to know more about our team.
 You can also learn more about the team but looking at the team's [Blue Alliance page](https://www.thebluealliance.com/team/6201).
 
 # Seasons
@@ -46,7 +46,7 @@ FRC is broken up into different seasons. They are:
 
 * **Preseason**: There is no real date for when preseason starts. For our team, our preseason starts around the same time school starts. We spend our preseason trying to get new members, teaching them, and getting them ready for the build season.
 
-* **Build season**: Unlike the Preseason, Build season does have a start date. Build Season starts on January 5th. This date is also known as kickoff. Kickoff is when every FRC team watches a live stream that reveals what the game for the year will be. Build season does not have an official end. Build season used to end 6 weeks after January 5th. At the end, teams would have put their robot in a big plastic bag, and were not allowed to work on the robot anymore until their first competition. This was called Bag day. FIRST did removed bag day for the 2020 season. This means build season ends the day before your competition. 
+* **Build season**: Unlike the Preseason, Build season does have a start date. Build Season starts on January 5th. This date is also known as kickoff. Kickoff is when every FRC team watches a live stream that reveals what the game for the year will be. Build season does not have an official end. Build season used to end 6 weeks after January 5th. At the end, teams would have put their robot in a big plastic bag, and were not allowed to work on the robot anymore until their first competition. This was called Bag day. FIRST did removed bag day for the 2020 season. This means build season ends the day before your first competition. 
 
 * **Competition season**: Competition season can be described as a series of weeks where FRC competitions take place.  
 All teams have two competitions that they compete in. In the NE district, if your team does well in those two competitions and ranks into the top 64 your team goes to the NE DCMP. If your team does well and gets into the top 33, your team goes to Worlds Championship,which takes place in Detroit, Michigan. If your team does not advance past your first two competitions, your competition season is basically over. However you can still get involved and watch matches on NE FIRST's twitch or FIRST's twitch. Our team may have few meeting during this time if we do not advance. 
