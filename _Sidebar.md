@@ -12,4 +12,8 @@
 * [Electrical](https://github.com/TheHighlanders/Wiki/wiki/Hardware#electrical)
 * [Mechanical](https://github.com/TheHighlanders/Wiki/wiki/Hardware#mechanical)
 
- 
+[Strategy](Strategy)
+
+[Outreach](Outreach)
+
+[Safety](Safety)
