@@ -21,5 +21,9 @@ Electrical and Mechanical resources and info
 ### [Strategy](Strategy)
 Overall FRC Strategy.
 
+### [Outreach](Outreach)
+Outreach resources for awards, sponsorships, etc.
+**WILL BE UPDATED WITH A REAL PAGE SOON**
+
 ### [Safety](Safety)
 Rules and regulations regarding safety
