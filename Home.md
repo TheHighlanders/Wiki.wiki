@@ -16,14 +16,13 @@ Below are resources and projects for the following subteams:
 Software projects and resources
 
 ### [Hardware](Hardware)
-Electrical and Mechanical resources and info
+Electrical and Mechanical resources and information 
 
 ### [Strategy](Strategy)
-Overall FRC Strategy.
+FRC Strategy resources and information 
 
 ### [Outreach](Outreach)
 Outreach resources for awards, sponsorships, etc.
-**WILL BE UPDATED WITH A REAL PAGE SOON**
 
 ### [Safety](Safety)
-Rules and regulations regarding safety
+Rules, information, and resources regulations regarding safety
