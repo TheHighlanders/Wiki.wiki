@@ -1,4 +1,3 @@
-# FRC Vision
 When we talk about vision, we are referring to camera vision, which is using camera on the robot. Vision is used often in FRC. It can be used to help drivers navigate the field, and it can also be used during autonomous/teleop to track targets to score points. 
 The first time the team used vision tracking in autonomous was in 2017 game Steamworks.  Since then, we use vision tracking for autonomous. 
 
