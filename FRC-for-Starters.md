@@ -67,7 +67,7 @@ Outreach is getting sponsors, and getting awards for the team. More info will be
 # Robotics and acronyms
 There are a lot of acronyms that are commonly used in the FIRST and FRC community. This can get confusing to those who are new to FRC. The following below explains what these acronyms are and what do they mean.
 
-**FIRST**: FIRST stands for For Inspiration and Recognition for Science and Technology. FIRST is the name of the nonprofit organization that runs the competitions. You can learn more about FIRST on their website [https://www.firstinspires.org/](https://www.firstinspires.org/)
+**FIRST**: FIRST stands for For Inspiration and Recognition for Science and Technology. 
 
 **FLL.jr, FLL, FTC, FRC**
 * FLL.jr stands for FIRST Lego League jr
