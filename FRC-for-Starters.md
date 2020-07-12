@@ -1,6 +1,6 @@
 # Welcome!
 This page will serve as a quick run down on what FRC is, what to expect once the robot building starts, what will you learn, and more. 
-This page will also give you a quick explanation of the team so you are all caught up. 
+It will also give you a quick explanation of the team so you are all caught up. 
 
 # What is FIRST?
 FIRST (For the Inspiration and Recognition of Science and Technology) is a nonprofit organization that was founded by Dean Kamen in 1989. FIRST was created to get students from ages K - 12 involved in and excited about STEM. FIRST is made up of four different programs: 
