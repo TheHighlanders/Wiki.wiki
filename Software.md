@@ -1,28 +1,28 @@
-This page has tutorials and resources and goes into some detail about the team's pass projects as well as possible future projects. 
+This page has tutorials and resources for software. This page also goes into some detail about the team's past projects as well as possible future projects. 
 
 ## Tutorials and Resources 
-**Learning Java**: There are many resources out there to learn Java, the programming language our team uses to program. 
-A good, free resource that is commonly used by the team is [Codecademy](https://www.codecademy.com/catalog/language/java) 
+**Learning Java**: There are many resources out there to learn Java, the programming language our team uses to program the robot. 
+A good, free resource for learning Java that is commonly used by the team is [Codecademy](https://www.codecademy.com/catalog/language/java). Codecademy goes over all the basics and it is great for those who have little to no programming experience. 
 
 [Setting Up Your Development Environment](Setting%20Up%20Your%20Software%20Development%20Environment): 
-This page has tutorials for setting up your computer for software development. Which is how to get VSCode, Github, WPILib FRC Plugins set up.
+This page explains how to set up your computer for programming. This includes installing VSCode, Github, and the WPILib FRC Plugin.
 
-[Using Git and Github](Git): This page covers what is Git and Github
+[Using Git and Github](Git): 
+This page covers what is Git and Github
 
-[Introduction to FRC Software](https://github.com/TheHighlanders/Wiki/wiki/Introduction-to-FRC-Software): This page gives an introduction to the structure of FRC programming and how it works
+[Introduction to FRC Software](https://github.com/TheHighlanders/Wiki/wiki/Introduction-to-FRC-Software): 
+This page gives an introduction to the structure of FRC programming and how it works
 
-[FRC Vision](FRC-Vision): An introduction in computer vision as it related to FRC.
+[FRC Vision](FRC-Vision): An introduction in computer vision in FRC.
 
 [Sensors](Sensors): This page covers the main sensors used on the team. It includes definitions of each sensor and basic terms. 
-(**Note**: This page does include some hardware links but if you are trying to learn about the software, you can ignore them) 
-
+(**Note**: This page does include some hardware links but you can ignore them) 
 
 ## Past Projects 
-In 2017 the team created a robot that shoots candy and/or marshmallows. This was the team's first time using Pneumatics. The code for that is [here](https://github.com/Adrianamm/FluffFestCode_Adriana)
+In 2017 the team created a robot that shoots candy and/or marshmallows. This was the team's first time using Pneumatics. The code for this robot can be found [here](https://github.com/Adrianamm/FluffFestCode_Adriana)
 
 **Previous Competitions**
 - [2017 Steamworks - Autonomous](2017Autonomous)
-- [2016 Stronghold - History of Software On Our Team](History%20of%20Team%206201)
 
 ## Possible Future Projects
 **Motion control**
