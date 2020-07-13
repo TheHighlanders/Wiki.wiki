@@ -1,9 +1,5 @@
 # Welcome to FRC team 6201’s wiki!
-
-## This wiki will:
-
-- Be a resource for new members 
-- Provide a history as to what we have done
+This wiki is a resource for new members. This wiki will also provide some history to past projects and what the team has done before in the past.
 
 If you want to make a helpful change or edit, go for it! 🎉  If you are not sure on how to use Markdown or make a change, check the page [here](How%20To%20Edit%20This%20Wiki)
 
@@ -13,7 +9,7 @@ If you are new to FRC and 6201, this page goes over the basics to what you need 
 ## Subteams
 Below are resources and projects for the following subteams:
 ### [Software](https://github.com/TheHighlanders/Wiki/wiki/Software)
-Software projects and resources
+Software resources and information 
 
 ### [Hardware](Hardware)
 Electrical and Mechanical resources and information 
