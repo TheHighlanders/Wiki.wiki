@@ -1,21 +1,21 @@
 This page has tutorials and resources for software. This page also goes into some detail about the team's past projects as well as possible future projects. 
 
 ## Tutorials and Resources 
-**Learning Java**: There are many resources out there to learn Java, the programming language our team uses to program the robot. 
+**Learning Java**: There are many resources out there for learning Java, the programming language our team uses to program the robot. 
 A good, free resource for learning Java that is commonly used by the team is [Codecademy](https://www.codecademy.com/catalog/language/java). Codecademy goes over all the basics and it is great for those who have little to no programming experience. 
 
 [Setting Up Your Development Environment](Setting%20Up%20Your%20Software%20Development%20Environment): 
-This page explains how to set up your computer for programming. This includes installing VSCode, Github, and the WPILib FRC Plugin.
+How to set up your computer for programming. This includes installing VSCode, Github, and the WPILib FRC Plugin.
 
 [Using Git and Github](Git): 
-This page covers what is Git and Github
+What is Git and Github
 
 [Introduction to FRC Software](https://github.com/TheHighlanders/Wiki/wiki/Introduction-to-FRC-Software): 
-This page gives an introduction to the structure of FRC programming and how it works
+An introduction to the structure of FRC programming and how it works
 
 [FRC Vision](FRC-Vision): An introduction in computer vision in FRC.
 
-[Sensors](Sensors): This page covers the main sensors used on the team. It includes definitions of each sensor and basic terms. 
+[Sensors](Sensors): An introduction to sensors. It includes definitions of each sensor and basic terms. 
 (**Note**: This page does include some hardware links but you can ignore them) 
 
 ## Past Projects 
