@@ -1,14 +1,14 @@
 This page has links and tutorials for setting up your computer for software development.
 
 ### WPILib and VSCode
-First you will need to get VSCode and the WPILib FRC Plugins. The following page from WPILib explains how to get VSCode and the WPILib FRC Plugins. [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html)
+First you will need to get VSCode and the WPILib FRC Plugin. The following page from WPILib explains how to get VSCode and the WPILib FRC Plugin. [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html)
 
 ### Github Desktop
-To contribute to the team's Github, you will need to download Github Desktop. Github Desktop works with Mac and Windows. Instructions to download Github Desktop can be found here [https://desktop.github.com/](https://desktop.github.com/)
+To contribute to the team's Github, you will need to download Github Desktop. Github Desktop works with Windows and Apple. Instructions to download Github Desktop can be found here [https://desktop.github.com/](https://desktop.github.com/)
 If you do not have a Github account, make sure you create one. It is free to create an account. You can create an account with the following link [https://github.com/join?source=header-home](https://github.com/join?source=header-home)
 
 ### FRC Driver Station
-In order to drive the robot, you will need the FRC Driver Station. This is not required, however if you want to download it you can. **You can only download the FRC Driver Station if you have Windows.** Instructions to download the FRC Driver Station can be found here [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/frc-game-tools.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/frc-game-tools.html)
+In order to drive the robot, you will need the FRC Driver Station. This is not required, however if you want to download it you can. **Note: You can only download the FRC Driver Station if you have Windows.** Instructions to download the FRC Driver Station can be found here [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/frc-game-tools.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/frc-game-tools.html)
 
 ## Getting the team's code on your computer
 (Images will be added later)
