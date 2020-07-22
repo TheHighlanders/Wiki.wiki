@@ -60,7 +60,7 @@ The frame is the middle parts that make up the drive train.
 # Different Types of Drive trains
 
 ## Kit of Parts drive train
-Before we go into different drive trains, we should cover the most simple and reliable drive train which is the Kit of Parts drive train. It is also referred to as the KOP drive train, KOP or a kit bot. The KOP drive train is basically a kit that all teams get each year. The Kit includes everything needed to build the drive train, expect the CIM motors. It also has instructions on how to put the drive train together, and the different dimensions you can build so that the robot fits the legal frame perimeter. You can make changes to the drive train as needed. 
+Kit of Parts Drive team, also referred to as the KOP drive train, KOP or a kit bot, is a simple kit that all teams get each year. The Kit includes everything needed to build the drive train, expect the CIM motors. It also has instructions on how to put the drive train together, and the different dimensions you can build so that the robot fits the legal frame perimeter. You can make changes to the drive train as needed.
 
 Remember, the KOP drive train is **not** cut down to the legal FRC drive train frame perimeter. As a team, you pick how you cut down the drive train so that the frame is within the legal frame perimeter.
 
@@ -78,7 +78,7 @@ The type of drive train you use can be decided by a number of factors. Some are:
 * What you want your robot to in the game. Do you want to be a defense bot and be difficult to get pushed around? Or do you want to move across the field quickly and effectively?
 
 ### Tank Drive
-Tank drive is usually made up of 4,6, or 8 traction wheels. It also has a center drop which means all wheels are never touching the ground at the same time. This center drop can be removed by changing or removing wheels. In 2018, we removed the center drop by replacing the middle wheel with a smaller wheel. You usually see 4 or 6 CIM motors on this type of drive train.
+Tank drive is usually made up of 4,6, or 8 traction wheels. It also has a center drop which means all wheels are never touching the ground at the same time. This center drop can be removed by changing or removing wheels. In 2018, we removed the center drop by replacing the middle wheel with a smaller wheel. You usually see 4 or 6 CIM motors on this type of drive train. The KOP drive train is an example of Tank Drive
 
 ### Holonomic Drive(H-Drive)
 This [video](https://www.youtube.com/watch?v=zsfX4-jnDaA) from VEX team 1217 demonstrates H-drive 
