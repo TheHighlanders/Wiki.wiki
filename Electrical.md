@@ -78,9 +78,8 @@ To learn more about best wiring practices, you can read more about it on [WPILib
 
 
 ## Resources
+[FRC 1678's 2016 Fall Workshops - Robot Wiring](https://www.youtube.com/watch?v=LWMRDBBXYmI)
 
-www.andymark.com
+[WPILib's Electrical Basics](https://docs.wpilib.org/en/stable/)
 
-www.vexrobotics.com
-
-www.digikey.com
+[WPILib's Wiring Best Practices](https://docs.wpilib.org/en/stable/docs/hardware/hardware-basics/wiring-best-practices.html)
