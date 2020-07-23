@@ -16,10 +16,10 @@ An introduction to the structure of FRC programming and how it works
 [FRC Vision](FRC-Vision): An introduction in computer vision in FRC.
 
 [Sensors](Sensors): An introduction to sensors. It includes definitions of each sensor and basic terms. 
-(**Note**: This page does include some hardware links but you can ignore them) 
+(**Note**: This page does include links with information for Hardware but you can ignore it if you want) 
 
 ## Past Projects 
-In 2017 the team created a robot that shoots candy and/or marshmallows. This was the team's first time using Pneumatics. The code for this robot can be found [here](https://github.com/Adrianamm/FluffFestCode_Adriana)
+In 2017 the team created a robot that shoots candy and/or marshmallows. This was the team's first time using pneumatics. The code for this robot can be found [here](https://github.com/Adrianamm/FluffFestCode_Adriana)
 
 **Previous Competitions**
 - [2017 Steamworks - Autonomous](2017Autonomous)
