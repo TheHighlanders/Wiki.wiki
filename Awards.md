@@ -46,8 +46,7 @@ Awards in the Machine, Creativity, and Innovation category and in the Team Attri
 
 ## Know your team!
 Knowing your team doesn't mean you should know every detail from when the team first started to now. It means you should know the basics such as what outreach events does the team participate in, about how people are on the team, what does the robot do, etc. 
-NOT DONE
-It is good to go through the hand outs before the competition.  
+If you are active on the team and do your work, you should be all set. However, It is good to go through the hand outs before the competition.  
 
 ### Hands-outs
 Creating hand outs is a great way to display information to the judges. 
@@ -57,9 +56,9 @@ Our team always has the following handouts during competitions:
 * Competition Robot info handout: This handout is normally a one page, double sided handout quickly but effectively outlining the robot's main mechanisms and what it does during autonomous 
 * Competition Robot Packet: A packet that goes into greater detail about the robot's mechanisms, electronics, and the software
 
+# The Competition
 During the competition, there will be judges that will approach your team's pit and ask you a few questions. The judges will be wearing blue polo and will probably have a clip board. 
-
-
+Judges do not judge your team on the first day of competition, which is set up day. They talk to your team during the following 2 days of competitions. 
 
 # 6201 and Awards
 In 6201's history, we have won the following awards:
