@@ -19,7 +19,7 @@ Currently, there are no past projects
 ### Tutorials and resources 
 [Drive trains](Drive-Train): This page covers the different types of drive trains in FRC 
 
-[CAD resources](https://github.com/TheHighlanders/Wiki/wiki/CAD-Resources): This page covers CAD Resources (NOT UP TO DATE)
+[CAD resources](https://github.com/TheHighlanders/Wiki/wiki/CAD-Resources): This page covers the basics of Fusion 360, the software the team uses to build robot parts
 
 ### Past projects 
 2017 FRC Steamworks Build Season
