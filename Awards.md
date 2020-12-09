@@ -59,21 +59,3 @@ Our team always has the following handouts during competitions:
 # The Competition
 During the competition, there will be judges that will approach your team's pit and ask you a few questions. The judges will be wearing blue polo and will probably have a clip board. 
 Judges do not judge your team on the first day of competition, which is set up day. They talk to your team during the following 2 days of competitions. 
-
-# 6201 and Awards
-In 6201's history, we have won the following awards:
-
-Infinite Recharge: 2020
-* Engineering Inspiration - SE MASS event in Bridgewater,MA
-
-Deep space: 2019
-* Team Spirit Award: NE District - Greater Boston event in Revere, MA
-
-Steamworks: 2017
-* Creativity Award: NE District - SE MASS event in Bridgewater,MA
-* Gracious Professionalism Award: NE District - Greater Boston event in Revere, MA
-* Creativity Award: World Championship in St.Louis, MO
-
-Stronghold: 2016
-* Highest Rookie Seed: North Shore Event in Reading, MA
-* Rookie Inspiration Award: UMass- Dartmouth Event in North Dartmouth, MA
