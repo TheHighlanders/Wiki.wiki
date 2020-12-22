@@ -30,8 +30,8 @@ On the left of each folder or part, you will notice an eyeball. Clicking on the 
 ## Moving around in your build space
 In Fusion 360 you can move the object around and see the different parts of your design. There are different ways to do this.
 (I'll add stuff here later)
-When using a computer mouse, you can click on the scroll button and move the mouse around 
-Shift and clicking the scroll button lets you rotate around your design
-You will notice that there is a cube on the upper right in your design space. You can click on the Top of the cube to see the top of your design, the bottom of the cube to see the bottom, etc. On the upper left of the cube, there is a house. Clicking on the house will bring the view back to the home (or default) view 
+* When using a computer mouse, you can click on the scroll button and move the mouse around 
+* Shift and clicking the scroll button lets you rotate around your design
+* You will notice that there is a cube on the upper right in your design space. You can click on the Top of the cube to see the top of your design, the bottom of the cube to see the bottom, etc. On the upper left of the cube, there is a house. Clicking on the house will bring the view back to the home (or default) view 
 
 If you want to see a video version of what was talked about below, the video  I (Adriana) like to refer to is [Team Small Robot's video ](https://youtu.be/Fs_T8mkXci4?t=246). You can watch from 4:06-8:47 and ignore the fact that it's combat robotics not FIRST Robotics
