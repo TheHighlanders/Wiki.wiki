@@ -8,6 +8,9 @@ In the FIRST Community there are a lot of helpful websites and resources. Below 
 * [FullCircle FRC](http://fullcirclefrc.org/): A collection of resources for those who are new to to the FIRST Robotics Competition
 * [NASA Robotics Alliance](https://robotics.nasa.gov/frc-resources/): A collection of FRC resources that was created by the NASA Robotics Alliance
 
+## Software
+* [WPILib Documentation](https://docs.wpilib.org/en/stable/): Documentation on everything and anything programming. 
+
 ## Imagery/Outreach
 * [Canva](canva.com/): A free website where you can make designs. On 6201 this website is used to make all judge handouts and sponsor packets
 * [GIMP](https://www.gimp.org/): A free & Open Source image editor. On 6201 this is used to make the team's themed logos, Twitter header, and more
