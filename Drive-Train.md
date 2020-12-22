@@ -1,20 +1,21 @@
 A drive train is a mechanism made out of a system of motors, gear boxes, and wheels that allows the robot to move. They are very important because if the drive train isn't built well or correctly, the robot might have issues driving or might not be able to drive at all. 
 This page will go over the basics, what our team uses as a drive train, and the different types of drive trains that you can build in FRC. 
-Information in this page is mainly from 125's [presentation](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=22&cad=rja&uact=8&ved=2ahUKEwj0lMG-vqbpAhVkmuAKHQNHDW0QFjAVegQICxAQ&url=https%3A%2F%2Fstatic1.squarespace.com%2Fstatic%2F586e6c73b3db2bba412e767c%2Ft%2F59f7e2fc2774d142a1ed2d91%2F1509417729212%2FDrivetrain%2B2017.pdf&usg=AOvVaw01CrgffpBMxAQnuLe0q3bK) on drive trains, and Adriana. 
+Information in this page is mainly from 125's [presentation](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=22&cad=rja&uact=8&ved=2ahUKEwj0lMG-vqbpAhVkmuAKHQNHDW0QFjAVegQICxAQ&url=https%3A%2F%2Fstatic1.squarespace.com%2Fstatic%2F586e6c73b3db2bba412e767c%2Ft%2F59f7e2fc2774d142a1ed2d91%2F1509417729212%2FDrivetrain%2B2017.pdf&usg=AOvVaw01CrgffpBMxAQnuLe0q3bK) on drive trains, and Adriana (an alum/mentor on our team). 
 
 # What makes up a Drive train
-There are many parts that go into a drive train such as motors, gearboxes, the frame, etc. Some of these parts can be brought from companies such as Andymark,BaneBots, and VEXpro. The companies' websites also offer free CAD files for a lot of parts, which is helpful if you CAD your robot.
+There are many parts that go into a drive train such as motors, gearboxes, the frame, etc. Some of these parts can be brought from companies such as Andymark, BaneBots, and VEXpro. The companies' websites also offer free CAD files for a lot of parts, which is helpful if you CAD your robot.
 
 ## Motors and Gearboxes
 ### Motors
-Drive trains use motors to move the robot. The most commonly used motor in FIRST for drive trains is the CIM motor. CIM motors are good to use for drive trains because they are powerful, and durable. The CIM motor is also good to use because there are plenty of COTS gearboxes. We have always used CIM motors for our drive trains.
+Drive trains use motors to move the robot. The most commonly used motor for drive trains in FIRST is the CIM motor. CIM motors are good to use for drive trains because they are powerful, and durable. They are also good to use because there are plenty of COTS gearboxes that can work with CIM motors. 
+We have always used CIM motors for our drive trains.
 
 There are also other types of motors used for drive trains. There is the Mini CIM, which is like the CIM motor but much smaller and less powerful.
 
 For more information on motors, you can read The Blue Alliance's blog post [Behind the Design | Understanding Motor and Gearbox Design](https://blog.thebluealliance.com/2013/06/24/behind-the-design-understanding-motor-and-gearbox-design/) 
 
 #### Motor Curves
-Motor curves are the data that comes with the motor. You can find the motor curve of any motor by going to the website where you brought the motor. The data is shown in graph form and the data that comes with it is important. It can give you a lot of information on the motor.  
+Motor curves are the data that comes with the motor. You can find the motor curve of any motor by going to the website where you brought it. The data is shown in graph form and the data that comes with it is important. It can give you a lot of information on the motor.  
 Motor Curves are the most valuable tool in designing a drive train. Learning about the motor curves is a great idea. It will be helpful in the long run. 
 The following image shows a Motor Curve of a 775Pro.
 
