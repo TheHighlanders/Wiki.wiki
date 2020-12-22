@@ -1,4 +1,4 @@
-FRC teams are given a set of electronics that have to be used in order to compete in the competition. This set of electronics is called the Control System. However, there are many different electronics that teams can buy as well. This page provides a simple explanation of the electronics that go on a FRC robot, mainly the ones that are given to teams. This page is also a summary of WPILib's document. For the full documentation, [click here](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/control-system-hardware.html)
+FRC teams are given a set of electronics that have to be used in order to compete. This set of electronics is called the Control System. However, there are many different electronics that teams can buy as well. This page provides a simple explanation of the electronics that go on a FRC robot, mainly the ones that are given to teams. This page is also a summary of WPILib's document. For the full documentation, [click here](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/control-system-hardware.html)
 
 ## Electronics used on a FRC robot
 ### roboRIO
