@@ -34,7 +34,7 @@ The OI (Operator Interface) is a class where you declare and get information fro
 OI was changed in WPILib's 2020 update. However we create a new file for OI instead, which is why the file is still there in our 2020 code. 
 
 ### Constants
-Constants was called RobotMap in years previous to 2020, which is why in later code there is a file called RobotMap. While the name is different, the purpose is the same. RobotMap sets up mapping for device ports and is a good place to declare constant variables. The team uses it for physical wiring of the robot. We use the Constants file to set up [motor controllers](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/control-system-hardware.html?highlight=Motor%20Controllers#motor-controllers) and buttons on the control panel.
+Constants was called RobotMap in years previous to 2020, which is why in later code there is a file called RobotMap. While the name is different, the purpose is the same. Constants sets up mapping for device ports and is a good place to declare constant variables. The team uses it for physical wiring of the robot. We use the Constants file to set up [motor controllers](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/control-system-hardware.html?highlight=Motor%20Controllers#motor-controllers) and buttons on the control panel.
 
 ### RobotContainer
 This is where a lot of the robot code is declared. The robot's subsystems and commands are defined in RobotContainer, along with OI devices, and commands, and mapping buttons to commands.
