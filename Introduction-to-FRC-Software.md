@@ -49,4 +49,4 @@ Robot runs the control of when commands are run and it will always run first. It
 * Java API: [Java SE 8 JavaDocs](http://docs.oracle.com/javase/8/docs/api/index.html)
 * Java Basics: [Codecademy](https://www.codecademy.com/catalog/language/java) 
 
-If you have any questions about anything feel free to ask questions in the #software channel on Slack
+If you have any questions about anything feel free to ask questions in the #software channel on Slack or message Adriana (a programming mentor/alum) on Slack
