@@ -9,3 +9,4 @@ This page covers information about strategy during competitions
 ## Past Projects 
 
 ## Possible Future Projects
+* Currently we do not have an effective way of scouting, so possible future project is finding a way to effectively scout during competitions 
