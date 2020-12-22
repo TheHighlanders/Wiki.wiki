@@ -8,11 +8,11 @@ There are also different types of classes such as Robot class, RobotContainer cl
 **Subsystems** are what defines the the capabilities of each mechanism on the robot. Some examples are intakes, ball shooter, and drive train
 
 **Commands** are the operation of the robot, utilizing the capabilities that are in the subsystems. 
-An example is: If your robot code has a subsystem for a ball shooter, the program would have a command for shooting the balls called Shoot that ejects the game piece.  
+An example is: If your robot code has a subsystem for a ball shooter, the program would have a command for shooting the balls called Shoot that shoot the game piece.  
 
 ### How Subsystems Work
 Subsystems have methods where you can declare the hardware that will be used by the commands i.e Motors, encoders, pneumatic or other sensors. Ultimately, these methods are then used to control various mechanism on the robot.
-If the robot has a climbing mechanism, you will need to create a method inside the subsystem file. An example method name is climb; this would be recognized in the code as _public void()_. Inside of _public void()_, you put the code that makes the robot climb.
+If the robot has a climbing mechanism, you will need to create a method inside the subsystem file. An example method name is climb. This would be recognized in the code as _public void()_. Inside of _public void()_, you put the code that makes the robot climb.
 The subsystems should not include actions that happen over time i.e raising an elevator. Those happen in the command. 
 
 
