@@ -4,6 +4,8 @@ Safety is very important in FIRST. So important that there is a Safety Award and
 # Safety Captain 
 Safety Captain is a role that is highly recognized in FIRST. The role of a Safety Captain is to make sure their team and others are maintaining safe practice during build season and during the competitions. 
 
+During competitions, judges for the safety award will ask to talk to a team's Safety Captain. The Safety Captain should be prepared to answer questions about how the team handles safety
+**I'll add more later**
 
 # Tools Safety
 Tool Safety is important to go over. If you realize that a tool is broken or unsafe, please tell the safety captain or a mentor. Don't use it. 
