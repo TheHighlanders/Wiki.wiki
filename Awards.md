@@ -3,6 +3,7 @@ In FIRST, there are a series of awards that teams can win for their robot and fo
 # What Are Awards
 FIRST has a lot of awards that teams can win.
 The awards are broken into the following category:
+THIS LIST IN NOT CORRECT FOR 2021!!!
 (As of July 15,2020)
 
 ### Machine, Creativity, and Innovation 
