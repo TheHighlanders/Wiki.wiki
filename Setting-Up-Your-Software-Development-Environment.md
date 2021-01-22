@@ -3,6 +3,8 @@ This page has links and tutorials for setting up your computer for software deve
 ### WPILib and VSCode
 First you will need to get VSCode and the WPILib FRC Plugin. The following page from WPILib explains how to get VSCode and the WPILib FRC Plugin. [https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html](https://docs.wpilib.org/en/latest/docs/getting-started/getting-started-frc-control-system/wpilib-setup.html)
 
+**Note**: If you have VSCode already, you still need to follow the instructions. WPILib uses their own version of VSCode which you get when you follow the steps in the link
+
 ### Github Desktop
 To contribute to the team's Github, you will need to download Github Desktop. Github Desktop works with Windows and Apple. Instructions to download Github Desktop can be found here [https://desktop.github.com/](https://desktop.github.com/)
 If you do not have a Github account, make sure you create one. It is free to create an account. You can create an account with the following link [https://github.com/join?source=header-home](https://github.com/join?source=header-home)
